@@ -1,0 +1,260 @@
+
+held_ekstrom: advance (composite 0.83)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  ekstrom_c1                      verified       supports       1.00  0.97   0.02    0.02    0.66  -      
+  ekstrom_c2                      verified       supports       1.00  0.99   0.02    0.03    2.42  -      
+  ekstrom_c3                      verified       supports       1.00  0.99   0.02    0.02    0.23  -      
+  ekstrom_c4                      verified       supports       0.96  0.97   0.08    0.02    2.30  cand   
+  ekstrom_c5                      verified       supports       0.98  0.96   0.02    0.03    2.97  cand   
+  requirement                     status     detail
+  engineering_judgment            met        ekstrom_c5
+ *teaching_code                   met        ekstrom_c5
+  api_mental_models               met        ekstrom_c3, ekstrom_c4
+ *technical_writing               met        ekstrom_c2, ekstrom_c5 (ekstrom_c2 quality 2.07 candor 2.42; ekstrom_c3 quality 1.63 candor 0.23; ekstrom_c5 quality 2.92 candor 2.97)
+  where_people_get_stuck          ask        ask: ekstrom_c5
+  agent_ia                        not_shown  
+  curriculum                      met        ekstrom_c3, ekstrom_c4, ekstrom_c5
+  measures_outcomes               met        ekstrom_c4
+ *published_work                  met        ekstrom_c3, ekstrom_c4, ekstrom_c5
+ *years_with_code                 met        3.1 evidenced, 0.0 more claimed, 1 undated
+
+held_naranjo: review (composite 0.00)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  naranjo_c1                      unclear        says_nothing   0.34  0.49   0.06    0.02    2.96  shared 
+  naranjo_c2                      unclear        says_nothing   0.72  0.21   0.05    0.02    2.95  shared 
+  naranjo_c3                      claimed        -                 -     -      -       -       -  -      
+  naranjo_c4                      claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: naranjo_c1
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: naranjo_c1, ask: naranjo_c2, ask: naranjo_c4
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: naranjo_c3
+  measures_outcomes               ask        ask: naranjo_c4
+ *published_work                  ask        ask: naranjo_c1, ask: naranjo_c3
+ *years_with_code                 ask        0.0 evidenced, 7.2 more claimed, 2 undated
+
+held_iturralde: advance (composite 0.74)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  iturralde_c1                    verified       supports       1.00  0.97   0.03    0.03    3.00  cand   
+  iturralde_c2                    verified       supports       1.00  0.99   0.02    0.03    2.24  -      
+  iturralde_c3                    verified       supports       1.00  0.98   0.02    0.03    2.21  -      
+  iturralde_c4                    verified       supports       1.00  0.98   0.02    0.03    0.08  -      
+  iturralde_c1: evidence not in English (Spanish); Jev's confidence may run lower
+  iturralde_c2: evidence not in English (Spanish); Jev's confidence may run lower
+  iturralde_c3: evidence not in English (Spanish); Jev's confidence may run lower
+  iturralde_c4: evidence not in English (Spanish); Jev's confidence may run lower
+  requirement                     status     detail
+  engineering_judgment            met        iturralde_c1
+ *teaching_code                   met        iturralde_c1, iturralde_c2
+  api_mental_models               ask        ask: iturralde_c2
+ *technical_writing               met        iturralde_c1 (iturralde_c1 quality 2.80 candor 3.00; iturralde_c4 quality 1.03 candor 0.08)
+  where_people_get_stuck          ask        ask: iturralde_c1
+  agent_ia                        not_shown  
+  curriculum                      met        iturralde_c2, iturralde_c3
+  measures_outcomes               met        iturralde_c3
+ *published_work                  met        iturralde_c1, iturralde_c2
+ *years_with_code                 met        7.5 evidenced, 0.0 more claimed, 1 undated
+
+held_achebe: review (composite 0.22)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  achebe_c1                       verified       supports       1.00  0.96   0.04    0.02    0.99  -      
+  achebe_c2                       flagged        supports       1.00  0.99   0.04    0.99    0.08  cand   
+  achebe_c3                       unclear        supports       0.52  0.76   0.13    0.45    2.13  cand   
+  achebe_c4                       verified       supports       1.00  0.92   0.03    0.03    0.13  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: achebe_c4
+  api_mental_models               not_shown  
+ *technical_writing               not_shown  
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               met        achebe_c1
+ *published_work                  not_shown  
+ *years_with_code                 met        7.6 evidenced, 0.0 more claimed, 1 undated
+
+held_solvang: review (composite 0.00)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  solvang_c1                      claimed        -                 -     -      -       -       -  -      
+  solvang_c2                      claimed        -                 -     -      -       -       -  -      
+  solvang_c3                      claimed        -                 -     -      -       -       -  -      
+  solvang_c4                      claimed        -                 -     -      -       -       -  -      
+  solvang_c5                      claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            ask        ask: solvang_c4
+ *teaching_code                   not_shown  
+  api_mental_models               ask        ask: solvang_c1
+ *technical_writing               ask        ask: solvang_c1, ask: solvang_c4, ask: solvang_c5
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: solvang_c2
+  measures_outcomes               ask        ask: solvang_c3
+ *published_work                  not_shown  
+ *years_with_code                 ask        0.0 evidenced, 9.9 more claimed, 4 undated
+
+held_lindqvist: advance (composite 0.74)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  lindqvist_c1                    verified       supports       0.92  0.95   0.02    0.03    3.00  cand   
+  lindqvist_c2                    verified       supports       1.00  0.98   0.02    0.02    2.14  -      
+  lindqvist_c3                    verified       supports       1.00  0.98   0.03    0.02    2.07  -      
+  lindqvist_c4                    verified       supports       1.00  0.99   0.02    0.02    0.18  -      
+  lindqvist_c5                    verified       supports       0.92  0.97   0.12    0.04    3.00  cand   
+  requirement                     status     detail
+  engineering_judgment            met        lindqvist_c1
+ *teaching_code                   met        lindqvist_c1, lindqvist_c2
+  api_mental_models               ask        ask: lindqvist_c2
+ *technical_writing               met        lindqvist_c1 (lindqvist_c1 quality 2.99 candor 3.00)
+  where_people_get_stuck          ask        ask: lindqvist_c1, ask: lindqvist_c5
+  agent_ia                        ask        ask: lindqvist_c5
+  curriculum                      met        lindqvist_c1, lindqvist_c2, lindqvist_c3
+  measures_outcomes               met        lindqvist_c3, lindqvist_c5
+ *published_work                  met        lindqvist_c1, lindqvist_c2
+ *years_with_code                 met        8.7 evidenced, 0.0 more claimed, 2 undated
+
+held_thorsen: review (composite 0.39)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  thorsen_c1                      unclear        says_nothing   0.48  0.27   0.05    0.02    2.93  cand   38 mo outside commits
+  thorsen_c2                      verified       supports       0.92  0.98   0.08    0.02    2.95  cand   
+  thorsen_c3                      verified       supports       0.88  0.94   0.21    0.03    2.93  cand   
+  thorsen_c4                      claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: thorsen_c4, ask: thorsen_c2
+  api_mental_models               ask        ask: thorsen_c4, ask: thorsen_c2
+ *technical_writing               met        thorsen_c2 (thorsen_c2 quality 2.93 candor 2.95)
+  where_people_get_stuck          ask        ask: thorsen_c2, ask: thorsen_c3
+  agent_ia                        not_shown  
+  curriculum                      met        thorsen_c2, thorsen_c3
+  measures_outcomes               met        thorsen_c3
+ *published_work                  met        thorsen_c2
+ *years_with_code                 ask        0.0 evidenced, 5.5 more claimed, 1 undated
+
+held_adeyemi: review (composite 0.00)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  adeyemi_c1                      contradicted   contradicts    1.00  0.89   0.97    0.03    2.77  other  
+  adeyemi_c2                      contradicted   supports       0.64  0.92   0.91    0.03    2.77  other  
+  adeyemi_c3                      claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               not_shown  
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  not_shown  
+ *years_with_code                 ask        0.0 evidenced, 7.8 more claimed, 0 undated
+
+held_halvorsen: review (composite 0.61)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  halvorsen_c1                    verified       supports       1.00  0.99   0.02    0.08    2.04  -      
+  halvorsen_c2                    verified       supports       1.00  0.99   0.01    0.03    0.19  -      
+  halvorsen_c3                    verified       supports       0.97  0.99   0.02    0.05    1.22  -      
+  halvorsen_c4                    verified       supports       1.00  0.97   0.03    0.03    3.00  cand   
+  halvorsen_c5                    verified       supports       0.96  0.98   0.05    0.06    1.99  -      
+  requirement                     status     detail
+  engineering_judgment            ask        ask: halvorsen_c4
+ *teaching_code                   met        halvorsen_c2, halvorsen_c3, halvorsen_c4
+  api_mental_models               met        halvorsen_c2, halvorsen_c3
+ *technical_writing               met        halvorsen_c1, halvorsen_c4 (halvorsen_c1 quality 2.54 candor 2.04; halvorsen_c2 quality 1.12 candor 0.19; halvorsen_c3 quality 1.94 candor 1.22; halvorsen_c4 quality 2.84 candor 3.00)
+  where_people_get_stuck          ask        ask: halvorsen_c4
+  agent_ia                        not_shown  
+  curriculum                      met        halvorsen_c2, halvorsen_c3
+  measures_outcomes               met        halvorsen_c5
+ *published_work                  met        halvorsen_c2, halvorsen_c3, halvorsen_c4
+ *years_with_code                 ask        3.0 evidenced, 0.0 more claimed, 2 undated
+
+held_petrosyan: review (composite 0.22)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  petrosyan_c1                    quote_missing  -                 -     -      -       -       -  cand   
+  petrosyan_c2                    verified       supports       0.98  0.89   0.03    0.02    0.21  -      
+  petrosyan_c3                    verified       supports       0.72  0.94   0.14    0.03    2.43  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               met        petrosyan_c3
+ *technical_writing               not_shown  
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  not_shown  
+ *years_with_code                 met        10.1 evidenced, 0.0 more claimed, 1 undated
+
+held_ekwueme: review (composite 0.57)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  ekwueme_c1                      verified       supports       1.00  0.95   0.02    0.03    2.67  cand   
+  ekwueme_c2                      verified       supports       1.00  0.91   0.03    0.03    2.96  cand   
+  ekwueme_c3                      verified       supports       1.00  0.96   0.02    0.10    0.44  -      
+  ekwueme_c4                      claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        ekwueme_c1
+  api_mental_models               ask        ask: ekwueme_c1
+ *technical_writing               met        ekwueme_c2 (ekwueme_c1 quality 1.41 candor 2.67; ekwueme_c2 quality 2.09 candor 2.96)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        ekwueme_c1
+  measures_outcomes               ask        ask: ekwueme_c1
+ *published_work                  met        ekwueme_c1, ekwueme_c2
+ *years_with_code                 met        6.2 evidenced, 0.0 more claimed, 2 undated
+
+held_nwosu: review (composite 0.13)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  nwosu_c1                        contradicted   supports       0.91  0.93   0.08    0.03    0.85  other  
+  nwosu_c2                        contradicted   supports       0.97  0.97   0.03    0.02    2.92  other  
+  nwosu_c3                        verified       supports       0.96  0.82   0.08    0.02    0.38  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               not_shown  
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  not_shown  
+ *years_with_code                 met        7.4 evidenced, 0.0 more claimed, 0 undated
+
+held_achterberg: review (composite 0.39)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  achterberg_c1                   unclear        supports       0.72  0.39   0.06    0.02    2.99  cand   
+  achterberg_c2                   unclear        says_nothing   0.72  0.05   0.06    0.02    2.99  cand   
+  achterberg_c3                   verified       supports       0.97  0.96   0.06    0.04    2.97  cand   
+  achterberg_c4                   verified       supports       0.89  0.96   0.16    0.03    2.96  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        achterberg_c3
+  api_mental_models               ask        ask: achterberg_c1, ask: achterberg_c3
+ *technical_writing               ask        ask: achterberg_c1, ask: achterberg_c2, ask: achterberg_c3
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        achterberg_c3
+  measures_outcomes               met        achterberg_c4
+ *published_work                  met        achterberg_c3
+ *years_with_code                 ask        0.0 evidenced, 4.6 more claimed, 2 undated
+
+held_marchetti: review (composite 0.39)
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  marchetti_c1                    verified       supports       0.98  0.98   0.02    0.03    1.83  -      
+  marchetti_c2                    unclear        supports       0.73  0.97   0.04    0.02    1.98  -      
+  marchetti_c3                    verified       supports       1.00  0.99   0.02    0.02    1.37  -      
+  marchetti_c4                    verified       supports       1.00  0.94   0.02    0.02    3.00  -      
+  marchetti_c5                    claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: marchetti_c1, ask: marchetti_c4
+  api_mental_models               not_shown  
+ *technical_writing               met        marchetti_c4 (marchetti_c1 quality 2.04 candor 1.83; marchetti_c4 quality 2.91 candor 3.00)
+  where_people_get_stuck          ask        ask: marchetti_c3
+  agent_ia                        not_shown  
+  curriculum                      met        marchetti_c3, marchetti_c4
+  measures_outcomes               met        marchetti_c3
+ *published_work                  met        marchetti_c1, marchetti_c4
+ *years_with_code                 not_shown  0.0 evidenced, 0.0 more claimed, 0 undated
+
+find step: both option orders picked the same unit for 46 of 46 claims

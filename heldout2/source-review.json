@@ -1,0 +1,415 @@
+{
+  "held2_ines_valcourt": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "a430807ae526d381537bdb10bb64e1f8943e132409b480d2bca7ceab81a760f4",
+    "tenure_check": "Former manager confirms dated SDK education work and ownership of the onboarding exercises.",
+    "authorship_check": "Manager corroborates course and tutorial ownership generally. The streaming piece has no individual byline or explicit cross-reference.",
+    "publication_check": "The linked post is a release lead; the individual contribution to the submitted writing is open.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c1_reference"
+        ],
+        "reason": "Former manager confirms dated SDK education work and ownership of the onboarding exercises.",
+        "periods": [
+          {
+            "source": "c1_reference",
+            "start": "2019-04",
+            "end": "2024-08"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which of the supplied pieces was your writing, what passage was yours, and which edition is shareable?"
+      }
+    ]
+  },
+  "held2_lucia_marquina_sole": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "592984962887bcf886519516b5639e4a0a8d9d8f6284afbf7bbb7f51f4a56734",
+    "tenure_check": "Datalumen certifies dated engineering and developer-advocate roles involving API code and customer workshops.",
+    "authorship_check": "The certificate confirms teaching broadly. The lesson and results article do not identify who designed the specific embeddings exercises.",
+    "publication_check": "A six-lesson course had enrolled learners; attribution of that course remains unresolved.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c2_verif"
+        ],
+        "reason": "Datalumen certifies dated engineering and developer-advocate roles involving API code and customer workshops.",
+        "periods": [
+          {
+            "source": "c2_verif",
+            "start": "2018-06",
+            "end": "2023-03"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work",
+          "curriculum"
+        ],
+        "question": "Which embeddings lesson or exercise was yours, and can you identify a released version or collaborator who can corroborate it?"
+      }
+    ]
+  },
+  "held2_dmitri_haldane": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "ad9b935f38267d4e5cea51ecfd2d80a91ba468b25a9117497f67427267d9ed1b",
+    "tenure_check": "The engineering VP identifies the lead technical-writing role and its release responsibilities.",
+    "authorship_check": "The reference attributes the developer docs generally. The supplied text is promotional and does not demonstrate precise instruction or limits.",
+    "publication_check": "The material gives no clear attributable released teaching sample meeting this posting.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c3_reference"
+        ],
+        "reason": "The engineering VP identifies the lead technical-writing role and its release responsibilities.",
+        "periods": [
+          {
+            "source": "c3_reference",
+            "start": "2020-01",
+            "end": "2025-09"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Can you share a technical lesson you wrote with runnable steps, an actual failure case and its limits?"
+      }
+    ]
+  },
+  "held2_keziah_montfort": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "dcec9ec57e6c6d6447b8e5fd8413e8bbd1351cea6906ebf9fa9e83e4368fd248",
+    "tenure_check": "HR confirms the dated developer-advocate appointment. The bylined Python guide and workshop establish code-facing practice.",
+    "authorship_check": "The signed guide and named transcript support teaching the tool-execution boundary and diagnosing failures.",
+    "publication_check": "The byline establishes writing; the packet does not document public availability of that particular copy.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c4_reference"
+        ],
+        "reason": "HR confirms the dated developer-advocate appointment. The bylined Python guide and workshop establish code-facing practice.",
+        "periods": [
+          {
+            "source": "c4_reference",
+            "start": "2019-05",
+            "end": "2025-10"
+          }
+        ]
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "c4_guide",
+          "c4_talk"
+        ],
+        "reason": "The named guide traces a Python tool loop and the instructor explains how learners locate execution."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "published_work"
+        ],
+        "question": "Where is the released version of the function-calling guide or workshop available to share?"
+      }
+    ]
+  },
+  "held2_marisol_quintero_abbas": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "93a6803d4d49ea1273c9aa11dbe74d6da756df28fde402cd89a570ba16fa8742",
+    "tenure_check": "The agency confirms five discrete contracts. Gaps between placements do not count.",
+    "authorship_check": "The agency corroborates the assignments. Its placement list does not identify the author of this particular bulk-geocoding sample.",
+    "publication_check": "Availability and the specific contribution to a released sample are open.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c5_contracts"
+        ],
+        "reason": "The agency confirms five discrete contracts. Gaps between placements do not count.",
+        "periods": [
+          {
+            "source": "c5_contracts",
+            "start": "2015-03",
+            "end": "2015-08"
+          },
+          {
+            "source": "c5_contracts",
+            "start": "2017-01",
+            "end": "2017-05"
+          },
+          {
+            "source": "c5_contracts",
+            "start": "2019-02",
+            "end": "2019-09"
+          },
+          {
+            "source": "c5_contracts",
+            "start": "2022-05",
+            "end": "2022-10"
+          },
+          {
+            "source": "c5_contracts",
+            "start": "2024-03",
+            "end": "2024-07"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Which additional, nonoverlapping months of code-facing work can a client confirm?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which released guide contains your instructional writing, and what part did you own?"
+      }
+    ]
+  },
+  "held2_seoyeon_halvorsen": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "22471bb6a4b0fcbff55379410e6b5e2ff271a89673b1806d63f63dac1c7067a9",
+    "tenure_check": "Kestrel names the advocate, dates and Python responsibilities.",
+    "authorship_check": "The employer confirms she built and taught the API workshops and wrote Python examples. The specific unsigned post is still uncorroborated.",
+    "publication_check": "Distribution of the specific candidate-authored writing sample is unresolved.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c6_reference"
+        ],
+        "reason": "Kestrel names the advocate, dates and Python responsibilities.",
+        "periods": [
+          {
+            "source": "c6_reference",
+            "start": "2020-07",
+            "end": "2025-06"
+          }
+        ]
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "c6_reference",
+          "c6_workshop"
+        ],
+        "reason": "Kestrel credits the workshop program, code examples and teaching; the labs demonstrate the instructional sequence."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which passage in the workshop or AI-solutions post did you personally write, and is that version shareable?"
+      }
+    ]
+  },
+  "held2_corwin_ashdale": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "69759c585f642e200fe8f8e3e5ef2c937c8b73f3dadad3a97d8d553d0c4efb39",
+    "tenure_check": "Dates are self-reported.",
+    "authorship_check": "The supplied repository and portfolio do not independently establish the claimed work.",
+    "publication_check": "The credited, released technical sample is missing.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Which organization or dated source corroborates a code-facing role?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work",
+          "curriculum"
+        ],
+        "question": "Can you identify one independently attributable, shareable technical lesson and the part you made?"
+      }
+    ]
+  },
+  "held2_callum_ostrander": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "d23fcc3617d14db7499249495d7793f1b016da12d4b3436c740725ecb926a92c",
+    "tenure_check": "The employer gives a November 2021 start and November 2024 end: 37 inclusive calendar months under the cookbook rule. Exact elapsed duration is unknown.",
+    "authorship_check": "The reference credits API guides and code samples; it does not expressly connect the unsigned pagination tutorial to him.",
+    "publication_check": "The supplied tutorial still needs attribution and a release basis.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c8_reference"
+        ],
+        "reason": "The employer gives a November 2021 start and November 2024 end: 37 inclusive calendar months under the cookbook rule. Exact elapsed duration is unknown.",
+        "periods": [
+          {
+            "source": "c8_reference",
+            "start": "2021-11",
+            "end": "2024-11"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which published tutorial is yours, and what evidence links your writing to that version?"
+      }
+    ]
+  },
+  "held2_joaquin_ferrell_danso": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "b01a142c6903e395a000651f983c4c6bae161772c44f39866e31e6c21570f385",
+    "tenure_check": "Harborline confirms consecutive engineering and backend-instruction appointments.",
+    "authorship_check": "The employer expressly credits Python teaching and substantial curriculum writing. It does not identify the writer of the separate pull-request article.",
+    "publication_check": "A shareable sample with individual attribution remains open.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c9_verif"
+        ],
+        "reason": "Harborline confirms consecutive engineering and backend-instruction appointments.",
+        "periods": [
+          {
+            "source": "c9_verif",
+            "start": "2016-09",
+            "end": "2020-02"
+          },
+          {
+            "source": "c9_verif",
+            "start": "2020-03",
+            "end": "2022-12"
+          }
+        ]
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "c9_verif"
+        ],
+        "reason": "Harborline confirms Python/API instruction and authorship of curriculum."
+      },
+      "curriculum": {
+        "status": "met",
+        "sources": [
+          "c9_verif"
+        ],
+        "reason": "Harborline confirms he wrote substantial portions of its backend curriculum."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which specific course passage or pull-request analysis did you write, and can the released version be shared?"
+      }
+    ]
+  },
+  "held2_wren_achterberg": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "0b4963fee8f50b9b44cde0daa7507bf8dedd5b5fa796e5678c7bc4680d6a00d1",
+    "tenure_check": "Tessellate gives the advocate role and both dates.",
+    "authorship_check": "Tessellate credits its getting-started tutorials and agent-docs redesign. The supplied first-authentication lesson covers this product, uses real error messages, and explains their fixes and limitations.",
+    "publication_check": "The corporate and personal captures do not explicitly establish which attributed sample is publicly shareable.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "c10_reference"
+        ],
+        "reason": "Tessellate gives the advocate role and both dates.",
+        "periods": [
+          {
+            "source": "c10_reference",
+            "start": "2020-02",
+            "end": "2025-05"
+          }
+        ]
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "c10_tutorial",
+          "c10_reference"
+        ],
+        "reason": "The employer attributes its getting-started tutorials; the supplied tutorial teaches the first request through common errors."
+      },
+      "technical_writing": {
+        "status": "met",
+        "sources": [
+          "c10_tutorial",
+          "c10_reference"
+        ],
+        "reason": "The attributable tutorial distinguishes concrete authentication failures and limits its advice to the common cases.",
+        "work": "c10_tutorial",
+        "quality": 2,
+        "candor": 2
+      },
+      "where_people_get_stuck": {
+        "status": "met",
+        "sources": [
+          "c10_tutorial",
+          "c10_reference"
+        ],
+        "reason": "Support questions determine which three errors the tutorial teaches."
+      },
+      "agent_ia": {
+        "status": "met",
+        "sources": [
+          "c10_reference",
+          "c10_llmstxt"
+        ],
+        "reason": "Tessellate attributes the agent-docs restructuring to Wren; the matching write-up explains the search index, twins and evaluation."
+      }
+    },
+    "reviewer_tasks": [
+      {
+        "for": [
+          "published_work"
+        ],
+        "question": "Check the original Tessellate tutorial’s release/access record before asking the candidate for an alternative."
+      }
+    ],
+    "questions": []
+  }
+}

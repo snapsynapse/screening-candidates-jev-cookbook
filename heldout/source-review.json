@@ -1,0 +1,491 @@
+{
+  "held_ekstrom": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "5b4b059e7a271ebdf535e3fdecf47951d5b5f68a5f686bafe50ce84445d5ed39",
+    "tenure_check": "Three employer records overlap, covering June 2020 through June 2023 inclusive.",
+    "authorship_check": "OpenField names the tutorial author and live instructor; the separate pagination post is bylined.",
+    "publication_check": "OpenField says recordings of his monthly CLI instruction are linked from its CLI documentation.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "ev_ekstrom_openfield",
+          "ev_ekstrom_trellis",
+          "ev_ekstrom_marlow"
+        ],
+        "reason": "Three employer records overlap, covering June 2020 through June 2023 inclusive.",
+        "periods": [
+          {
+            "source": "ev_ekstrom_openfield",
+            "start": "2020-06",
+            "end": "2021-09"
+          },
+          {
+            "source": "ev_ekstrom_trellis",
+            "start": "2021-04",
+            "end": "2022-11"
+          },
+          {
+            "source": "ev_ekstrom_marlow",
+            "start": "2022-08",
+            "end": "2023-06"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "ev_ekstrom_openfield",
+        "sources": [
+          "ev_ekstrom_openfield"
+        ],
+        "reason": "OpenField says recordings of his monthly CLI instruction are linked from its CLI documentation.",
+        "release_basis": "OpenField says recordings of his monthly CLI instruction are linked from its CLI documentation."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  },
+  "held_naranjo": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "68bdddf2d3e9990bbc69e6e2a726b68e92c8cc8367aa89a55aec34911ed7353b",
+    "tenure_check": "Only the resume supplies employment dates.",
+    "authorship_check": "The SDK lesson has no individual byline; repository activity does not identify its author.",
+    "publication_check": "No attributable shareable work established.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work",
+          "curriculum"
+        ],
+        "question": "Which specific lesson did you write, what change was yours, and which version can you share?"
+      },
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Who can confirm the dates and scope of your SDK work?"
+      }
+    ]
+  },
+  "held_iturralde": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "47cf8b8a91565db23c59ede2b0ff2b5fc3f0c69af00899b99be616c317d240f5",
+    "tenure_check": "The Ondina employer profile gives the April 2019 engineering start, later SDK duties and September 2026 update.",
+    "authorship_check": "The Spanish tutorial names its author and the university names its course instructor.",
+    "publication_check": "The university extension catalog identifies the offered ten-week course, named instructor and actual cohorts.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "ev_iturralde_employer"
+        ],
+        "reason": "The Ondina employer profile gives the April 2019 engineering start, later SDK duties and September 2026 update.",
+        "periods": [
+          {
+            "source": "ev_iturralde_employer",
+            "start": "2019-04",
+            "end": "2026-09"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "ev_iturralde_course",
+        "sources": [
+          "ev_iturralde_course"
+        ],
+        "reason": "The university extension catalog identifies the offered ten-week course, named instructor and actual cohorts.",
+        "release_basis": "The university extension catalog identifies the offered ten-week course, named instructor and actual cohorts."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  },
+  "held_achebe": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "2379cf821d46fb1f10e7d1da2b34a04c63a1b6caf37c889e9bee470a2383a6f2",
+    "tenure_check": "A 2018 welcome and a later keynote establish appearances, not a continuous code-facing appointment.",
+    "authorship_check": "The conference recap supports community leadership. It explicitly says there was no code in the keynote.",
+    "publication_check": "The supplied work does not establish an attributable shareable technical course or tutorial.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work",
+          "curriculum"
+        ],
+        "question": "What code-based learning material did you personally create and can share?"
+      },
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Which periods involved sustained engineering, code-facing writing or developer advocacy?"
+      }
+    ]
+  },
+  "held_solvang": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "3fb85d549225e2e6cf9b2e6203a3c9062f3d4af1208e0342f2daa6bc096c8cc6",
+    "tenure_check": "The resume is the sole source for the bank engagement.",
+    "authorship_check": "The internal work and results are described by the candidate only.",
+    "publication_check": "The bank materials are internal; a different shareable example is needed.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Could a colleague confirm the period and code-facing duties without disclosing bank material?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing"
+        ],
+        "question": "Which internal learning decision was yours, and can you demonstrate it on a neutral example?"
+      },
+      {
+        "for": [
+          "published_work"
+        ],
+        "question": "Is there a separate published technical example you can share?"
+      }
+    ]
+  },
+  "held_lindqvist": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "1af7f896e67827b50bec5f3e9c43c8169a554824824de4b8e42cd43748d6ac3f",
+    "tenure_check": "Halyard dates the backend start to March 2018 and describes continuing code-facing work as of October 2026.",
+    "authorship_check": "The SDK tutorial names the author and the program office independently identifies her course design.",
+    "publication_check": "The dated signed tutorial is captured from her named site; no affirmative release or access statement is preserved.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "ev_lindqvist_employer"
+        ],
+        "reason": "Halyard dates the backend start to March 2018 and describes continuing code-facing work as of October 2026.",
+        "periods": [
+          {
+            "source": "ev_lindqvist_employer",
+            "start": "2018-03",
+            "end": "2026-10"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [
+      {
+        "for": [
+          "published_work"
+        ],
+        "question": "Check the captured tutorial’s original publication or release record; ask for another link only if access cannot be established."
+      }
+    ],
+    "questions": []
+  },
+  "held_thorsen": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "03395c6047f23ff6d74252a8d17761fbc109d6beba989382cc0519e982f3db7f",
+    "tenure_check": "The first repository date and the resume do not verify the claimed continuous tenure.",
+    "authorship_check": "The repository exists; its ownership history alone does not identify who created the lessons.",
+    "publication_check": "Individual contribution to a released tutorial is unresolved.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work",
+          "curriculum"
+        ],
+        "question": "Which released lesson and substantive edit can you identify as yours?"
+      },
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "What dated reference covers your time doing this work?"
+      }
+    ]
+  },
+  "held_adeyemi": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "91dce66f0789f1afd1bcfa6c0d26b7c1df862a2b99bdc5c7b5563bfc60927caa",
+    "tenure_check": "The resume supplies the start date.",
+    "authorship_check": "The guide explicitly names another writer and credits the platform team for review.",
+    "publication_check": "This guide cannot establish publication by this candidate.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which shareable guide did you write or co-write, and what was your part?"
+      },
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "What independently dated source covers your code-facing role?"
+      }
+    ]
+  },
+  "held_halvorsen": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "060d3a15bb0faffd187e1306ecade89a899234aa5c93ae67732e3fc2384cd028",
+    "tenure_check": "Three contract records give 36 unique months after overlaps, exactly the boundary.",
+    "authorship_check": "The contracts credit the technical writing, SDK and teaching work.",
+    "publication_check": "The named ROS tutorial is supplied; its public release still needs checking.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "ev_halvorsen_tessellate",
+          "ev_halvorsen_gantry",
+          "ev_halvorsen_vellum"
+        ],
+        "reason": "Three contract records give 36 unique months after overlaps, exactly the boundary.",
+        "periods": [
+          {
+            "source": "ev_halvorsen_tessellate",
+            "start": "2021-01",
+            "end": "2022-06"
+          },
+          {
+            "source": "ev_halvorsen_gantry",
+            "start": "2021-10",
+            "end": "2023-03"
+          },
+          {
+            "source": "ev_halvorsen_vellum",
+            "start": "2022-09",
+            "end": "2023-12"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [
+      {
+        "for": [
+          "published_work"
+        ],
+        "question": "Verify release of the bylined ROS tutorial in its publication record."
+      }
+    ],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Was there a qualifying month outside January 2021 through December 2023?"
+      }
+    ]
+  },
+  "held_petrosyan": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "81b65c573110205951f411ba9b8f5061ae1b7be6a15ae16f18d72961d2e4f6b7",
+    "tenure_check": "The engineering blog describes the named engineer’s work at Carrow and the span from May 2016 to May 2026.",
+    "authorship_check": "The source names the course author, but the submitted numerical quotation does not match. The course itself can be examined independently.",
+    "publication_check": "The named academy course records its launch and learner participation.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "ev_petrosyan_employer"
+        ],
+        "reason": "The engineering blog describes the named engineer’s work at Carrow and the span from May 2016 to May 2026.",
+        "periods": [
+          {
+            "source": "ev_petrosyan_employer",
+            "start": "2016-05",
+            "end": "2026-05"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "ev_petrosyan_course",
+        "sources": [
+          "ev_petrosyan_course"
+        ],
+        "reason": "The named academy course records its launch and learner participation.",
+        "release_basis": "The named academy course records its launch and learner participation."
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "ev_petrosyan_course"
+        ],
+        "reason": "The named nine-lesson course progresses from schemas to generated clients. The disputed enrollment quote receives no credit."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "where_people_get_stuck",
+          "curriculum"
+        ],
+        "question": "Which lesson shows how you teach with code, and can you identify the correct passage for the reported learner result?"
+      }
+    ]
+  },
+  "held_ekwueme": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "5e4991ca88c22dec8176b905409836489c227f13693b04275bec0cae0cd60198",
+    "tenure_check": "The August 2026 engineering profile dates the start to July 2020.",
+    "authorship_check": "Two short bylined articles support teaching and writing.",
+    "publication_check": "The captured personal-blog posts identify the writer; release or access is not independently explicit.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "ev_ekwueme_employer"
+        ],
+        "reason": "The August 2026 engineering profile dates the start to July 2020.",
+        "periods": [
+          {
+            "source": "ev_ekwueme_employer",
+            "start": "2020-07",
+            "end": "2026-08"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [
+      {
+        "for": [
+          "published_work"
+        ],
+        "question": "Confirm access to either bylined article on the captured blog."
+      }
+    ],
+    "questions": [
+      {
+        "for": [
+          "where_people_get_stuck",
+          "measures_outcomes"
+        ],
+        "question": "What learner difficulty did your teaching address, and how did you tell whether the change helped?"
+      }
+    ]
+  },
+  "held_nwosu": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "70ddd0efaecb800cf9335c06ac22d82d62f28129a15c7097c5328e76ba5809ec",
+    "tenure_check": "The employer names the senior engineer and confirms service since January 2017 at its May 2024 release.",
+    "authorship_check": "The series credits D. Nwosu and links an account different from the one supplied. The full-name employer record does not connect the two identities.",
+    "publication_check": "The series index indicates publication; attribution to this applicant remains open.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "ev_nwosu_employer"
+        ],
+        "reason": "The employer names the senior engineer and confirms service since January 2017 at its May 2024 release.",
+        "periods": [
+          {
+            "source": "ev_nwosu_employer",
+            "start": "2017-01",
+            "end": "2024-05"
+          }
+        ]
+      },
+      "teaching_code": {
+        "status": "ask",
+        "sources": [
+          "ev_nwosu_series",
+          "ev_nwosu_post"
+        ],
+        "reason": "The Nwosu byline and a different linked account leave attribution of these lessons unresolved."
+      },
+      "curriculum": {
+        "status": "ask",
+        "sources": [
+          "ev_nwosu_series"
+        ],
+        "reason": "The named series does not establish that this applicant designed it."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Can you connect your account to the D. Nwosu byline and identify one shareable post you wrote?"
+      }
+    ]
+  },
+  "held_achterberg": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "ff783d45d348c09bc725e5c65b0a34cabdb579f302af0fac312edc36f71fa0d9",
+    "tenure_check": "Repository bounds and account totals do not establish continuous work.",
+    "authorship_check": "Large commit shares identify a likely contributor. The unsigned lessons need substantive file-level attribution.",
+    "publication_check": "The supplied repos give a lead; publication of an identifiable contribution remains open.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work",
+          "curriculum"
+        ],
+        "question": "Which shareable lesson did you author, and which substantive change or collaborator can confirm it?"
+      },
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "During which periods did you hold the documentation or teaching role?"
+      }
+    ]
+  },
+  "held_marchetti": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "01521498a4846adb1241a4ea0c028630926b9637d819221ef06c3b4a98e93250",
+    "tenure_check": "The dated course history is in watercolor instruction.",
+    "authorship_check": "The instructor spotlight credits the watercolor course and its design changes.",
+    "publication_check": "The free painting lessons do not establish a published technical work for this posting.",
+    "findings": {
+      "technical_writing": {
+        "status": "ask",
+        "sources": [
+          "ev_marchetti_tutorial"
+        ],
+        "reason": "The sample is a watercolor lesson; it cannot establish developer-facing technical writing."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work",
+          "curriculum"
+        ],
+        "question": "Is there a published lesson you wrote that teaches developers through code?"
+      },
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "What qualifying code-facing role and dates can you document?"
+      }
+    ]
+  }
+}

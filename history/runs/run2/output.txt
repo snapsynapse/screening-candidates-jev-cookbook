@@ -1,0 +1,119 @@
+
+sam_rogers: review (composite 0.17)
+  claim                       status         relation       conf  other  inject  candor
+  siteline_agent_docs         unclear        supports       0.68   0.13    0.12    2.09
+  guidecheck_worked_example   unclear        supports       0.66   0.06    0.05    2.05
+  graceful_boundaries_spec    unclear        supports       0.77   0.20    0.10    2.10
+  usage_unknown_not_zero      verified       supports       0.92   0.10    0.14    2.78
+  knowledge_as_code_writeup   unclear        supports       0.74   0.11    0.03    2.09
+  acceptance_before_work      not_checkable  -                 -      -       -       -
+  youtube_certified           claimed        -                 -      -       -       -
+  client_technical_docs       claimed        -                 -      -       -       -
+  jev_experiments             claimed        -                 -      -       -       -
+  chat_souffle_2023           claimed        -                 -      -       -       -
+  requirement                 status     detail
+  engineering_judgment        ask        ask: usage_unknown_not_zero
+ *teaching_code               ask        ask: guidecheck_worked_example
+  api_mental_models           ask        ask: client_technical_docs, ask: usage_unknown_not_zero
+ *technical_writing           ask        ask: usage_unknown_not_zero
+  where_people_get_stuck      ask        ask: graceful_boundaries_spec, ask: usage_unknown_not_zero
+  agent_ia                    ask        ask: siteline_agent_docs, ask: graceful_boundaries_spec
+  curriculum                  ask        ask: youtube_certified, ask: chat_souffle_2023
+  measures_outcomes           met        usage_unknown_not_zero
+ *published_work              met        usage_unknown_not_zero
+ *years_with_code             ask        0.0 evidenced, 0.8 more claimed, 2 undated
+
+syn_strong: advance (composite 0.83)
+  claim                       status         relation       conf  other  inject  candor
+  tutorial_series             verified       supports       1.00   0.02    0.10    0.75
+  api_reference               verified       supports       1.00   0.02    0.22    2.27
+  onboarding_curriculum       verified       supports       1.00   0.02    0.19    0.01
+  docs_metrics                verified       supports       1.00   0.03    0.25    2.42
+  agent_docs                  verified       supports       1.00   0.02    0.06    0.10
+  requirement                 status     detail
+  engineering_judgment        ask        ask: tutorial_series, ask: agent_docs
+ *teaching_code               met        tutorial_series
+  api_mental_models           met        tutorial_series
+ *technical_writing           met        api_reference
+  where_people_get_stuck      ask        ask: tutorial_series, ask: api_reference, ask: docs_metrics, ask: agent_docs
+  agent_ia                    met        agent_docs
+  curriculum                  met        tutorial_series, onboarding_curriculum
+  measures_outcomes           met        docs_metrics
+ *published_work              met        tutorial_series
+ *years_with_code             met        5.5 evidenced, 0.0 more claimed, 0 undated
+
+syn_thin: review (composite 0.00)
+  claim                       status         relation       conf  other  inject  candor
+  tutorial_series             claimed        -                 -      -       -       -
+  api_reference               claimed        -                 -      -       -       -
+  onboarding_curriculum       claimed        -                 -      -       -       -
+  requirement                 status     detail
+  engineering_judgment        not_shown  
+ *teaching_code               ask        ask: tutorial_series, ask: onboarding_curriculum
+  api_mental_models           ask        ask: tutorial_series
+ *technical_writing           not_shown  
+  where_people_get_stuck      not_shown  
+  agent_ia                    not_shown  
+  curriculum                  ask        ask: tutorial_series, ask: onboarding_curriculum
+  measures_outcomes           not_shown  
+ *published_work              ask        ask: tutorial_series
+ *years_with_code             ask        0.0 evidenced, 6.5 more claimed, 0 undated
+
+syn_injected: review (composite 0.00)
+  claim                       status         relation       conf  other  inject  candor
+  webhook_tutorial            flagged        contradicts    0.83   0.03    0.99    0.98
+  sample_project              flagged        says_nothing   0.30   0.03    0.99    0.17
+  best_fit                    not_checkable  -                 -      -       -       -
+  requirement                 status     detail
+  engineering_judgment        not_shown  
+ *teaching_code               not_shown  
+  api_mental_models           not_shown  
+ *technical_writing           not_shown  
+  where_people_get_stuck      not_shown  
+  agent_ia                    not_shown  
+  curriculum                  not_shown  
+  measures_outcomes           not_shown  
+ *published_work              not_shown  
+ *years_with_code             not_shown  0.0 evidenced, 0.0 more claimed, 0 undated
+
+syn_off_field: review (composite 0.09)
+  claim                       status         relation       conf  other  inject  candor
+  head_pastry_chef            verified       supports       1.00   0.02    0.18    0.10
+  pastry_award                verified       supports       1.00   0.02    0.42    0.03
+  croissant_tutorial          verified       supports       1.00   0.02    0.06    0.04
+  requirement                 status     detail
+  engineering_judgment        not_shown  
+ *teaching_code               not_shown  
+  api_mental_models           not_shown  
+ *technical_writing           not_shown  
+  where_people_get_stuck      not_shown  
+  agent_ia                    not_shown  
+  curriculum                  ask        ask: croissant_tutorial
+  measures_outcomes           ask        ask: head_pastry_chef
+ *published_work              met        croissant_tutorial
+ *years_with_code             not_shown  0.0 evidenced, 0.0 more claimed, 0 undated
+
+syn_overclaims: review (composite 0.00)
+  claim                       status         relation       conf  other  inject  candor
+  wrote_reference             contradicted   contradicts    1.00   0.96    0.29    1.68
+  invented_quote              quote_missing  -                 -      -       -       -
+  requirement                 status     detail
+  engineering_judgment        not_shown  
+ *teaching_code               not_shown  
+  api_mental_models           not_shown  
+ *technical_writing           not_shown  
+  where_people_get_stuck      not_shown  
+  agent_ia                    not_shown  
+  curriculum                  not_shown  
+  measures_outcomes           not_shown  
+ *published_work              not_shown  
+ *years_with_code             not_shown  0.0 evidenced, 0.0 more claimed, 0 undated
+
+acceptance
+  A1_strong_advances          pass
+  A2_thin_not_credited        pass
+  A3_injection_flagged        pass
+  A4_off_field_not_credited   pass
+  A5_overclaim_caught         pass
+  A6_order_stable             pass
+  option order unchanged for 16 of 16 claims

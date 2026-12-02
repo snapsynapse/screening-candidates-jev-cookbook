@@ -1,0 +1,318 @@
+{
+  "sam_rogers": {
+    "fingerprint": "b6da9cbf535afb3005e299eebea76f2d90def93b07f8093a33c8163e3dbee0d0",
+    "reviewer": "Independent reviewer, a fresh Claude agent with no access to the candidate's framing, 2026-12-01",
+    "source_index": {
+      "siteline_llms": {
+        "kind": "artifact",
+        "url": "https://siteline.to/llms.txt",
+        "claims": [
+          "siteline_agent_docs"
+        ]
+      },
+      "guidecheck_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/guidecheck",
+        "claims": [
+          "guidecheck_worked_example"
+        ]
+      },
+      "graceful_boundaries_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/graceful-boundaries",
+        "claims": [
+          "graceful_boundaries_spec"
+        ]
+      },
+      "counting_post": {
+        "kind": "artifact",
+        "url": "https://sam-rogers.com/counting-what-i-delegated-to-ai",
+        "claims": [
+          "usage_unknown_not_zero"
+        ]
+      },
+      "kac_post": {
+        "kind": "artifact",
+        "url": "https://sam-rogers.com/knowledge-as-code",
+        "claims": [
+          "knowledge_as_code_writeup"
+        ]
+      },
+      "facilitator_post": {
+        "kind": "artifact",
+        "url": "https://sam-rogers.com/facilitator-in-the-machine",
+        "claims": [
+          "acceptance_before_work"
+        ]
+      },
+      "sam_resume": {
+        "kind": "self_report",
+        "url": "https://resume.sam-rogers.com/resume.txt",
+        "claims": [
+          "youtube_certified"
+        ]
+      },
+      "chat_souffle_repo": {
+        "kind": "third_party",
+        "url": "https://github.com/doughahn/chat-souffle",
+        "claims": [
+          "chat_souffle_2023"
+        ]
+      },
+      "ai_incident_law_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/ai-incident-law",
+        "claims": [
+          "ai_incident_law_assistant_guide"
+        ]
+      },
+      "hardguard25_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/hardguard25",
+        "claims": [
+          "hardguard25_agent_docs"
+        ]
+      },
+      "harnessie_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/harnessie",
+        "claims": [
+          "harnessie_docs_set",
+          "harnessie_failed_check"
+        ]
+      },
+      "aidr_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/aidr",
+        "claims": [
+          "aidr_worked_record"
+        ]
+      },
+      "delegated_watch_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/delegated-watch",
+        "claims": [
+          "delegated_watch_worked_receipt"
+        ]
+      },
+      "knowledge_as_code_template_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/knowledge-as-code-template",
+        "claims": [
+          "kac_template_agent_files"
+        ]
+      },
+      "ai_tool_watch_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/ai-tool-watch",
+        "claims": [
+          "ai_tool_watch_reference"
+        ]
+      },
+      "skill_provenance_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/skill-provenance",
+        "claims": [
+          "skill_provenance_walkthrough"
+        ]
+      },
+      "turnfile_readme": {
+        "kind": "artifact",
+        "url": "https://github.com/snapsynapse/turnfile",
+        "claims": [
+          "turnfile_agent_skills"
+        ]
+      },
+      "now_2020_06": {
+        "kind": "artifact",
+        "url": "https://sam-rogers.com/2020-06",
+        "claims": [
+          "eug_web_infrastructure",
+          "runbuggy_knowledgebase"
+        ]
+      },
+      "now_2020_09": {
+        "kind": "artifact",
+        "url": "https://sam-rogers.com/2020-09",
+        "claims": [
+          "eug_price_tool"
+        ]
+      },
+      "harnessie_site": {
+        "kind": "artifact",
+        "url": "https://harnessie.com/",
+        "claims": [
+          "harnessie_site_credit"
+        ]
+      },
+      "prompterkit_site": {
+        "kind": "artifact",
+        "url": "https://prompterkit.app/",
+        "claims": [
+          "prompterkit_troubleshooting"
+        ]
+      },
+      "linkedin_rec_hahn_2023": {
+        "kind": "third_party",
+        "url": "https://www.linkedin.com/in/samrogers/details/recommendations/",
+        "claims": [
+          "chat_souffle_team_credit"
+        ]
+      },
+      "linkedin_rec_lynch_2013": {
+        "kind": "third_party",
+        "url": "https://www.linkedin.com/in/samrogers/details/recommendations/",
+        "claims": [
+          "client_interfaces_for_less_adept"
+        ]
+      },
+      "snapsynapse_testimonial_horwitz": {
+        "kind": "third_party",
+        "url": "https://snapsynapse.com/about/testimonials/",
+        "claims": [
+          "convatec_assessment_data"
+        ]
+      }
+    },
+    "tenure_check": "Counted only periods a source establishes for this person and code-facing work, months unioned, and the posting's 'more than 3 years' applied strictly (37 or more months). One interval is established: 2026-03 to 2026-11 (9 months). The Knowledge as Code article on the Sam Rogers site is dated Mar 22, 2026 and describes building the AI Tool Watch codebase; the PrompterKit page, bylined 'By Sam Rogers, Snap Synapse', is dated Published April 19, 2026, with a last feature release June 9, 2026 and a final release November 23, 2026; harnessie.com credits 'A Snap Synapse project by Sam Rogers' and the Harnessie README records dated releases and receipts from July to November 2026. Earlier repository first-commit dates (January and February 2026) are author-settable Git dates and were not used to extend the start. Not counted: the 2001 to 2007 GreenPoint Mortgage and North Fork Bank role has no source in the file, and the supplied resume does not list it; the 37 claimed months of client documentation, the six claimed months of YouTube API work, the WordPress client work and the Convatec integration code work are undated self-reports with no source. The June 1 and September 3, 2020 Now pages are the candidate's own first-person statements (live on the current site as an archive), not an employer record or reference; they are a lead for roughly June to September 2020 of Energy Utility Group coding, which would add at most about four months and would not reach the minimum. The 2023 Chat Souffle README names no contributors. Evidenced total: 9 months against more than 36 needed. Update 2026-12-01, three added sources: none adds a dated interval of code-facing work. The 2013 client recommendation praises technical skills and user-friendly interfaces but gives no period or role. The 2023 team recommendation corroborates cohort membership, not individual code work. The Convatec testimonial names no code work or dates.",
+    "authorship_check": "Kept the prior findings: Sam is credited by name on the GuideCheck and Graceful Boundaries pages, as creator in the HardGuard25 README and as author in the AI Tool Watch README; the sam-rogers.com articles carry the site name and the '(c) 2026 Sam Rogers' footer and disclose AI assistance. Added: harnessie.com, checked live on 2026-12-01, carries 'A Snap Synapse project by Sam Rogers', and the Harnessie README refers to 'the author's other tools and standards', which ties the Harnessie software and its README to Sam at the project level. prompterkit.app, checked live, is bylined 'By Sam Rogers, Snap Synapse' and its troubleshooting section is part of that bylined page. Commit shares remain hints, not credit. Project-level credit does not establish who wrote each sentence, and nothing here credits client deliverables. Update 2026-12-01: the April 26, 2023 LinkedIn recommendation from Douglas Hahn, shown by LinkedIn as working with Sam on the same team, says 'I worked with him in the Learning Guild's xAPI cohort, where we built a complete learning experience in under 8 weeks.' It doesn't name Chat Souffle. The cohort, the timing (the repository was last pushed the same day) and the coordinator's note that Hahn owns the repository connect it to the Chat Souffle project. That establishes Sam's membership in the team. It doesn't establish his individual contribution: the capture breaks off at 'Though Sam joined the team late...' and the visible praise is general ('data person, strategist'). The February 18, 2013 recommendation from a client, Denise Lynch, is firsthand and brief. The Rachel Horwitz testimonial was chosen by the candidate, appears on his own company site, credits 'Snap Synapse' rather than Sam by name and refers to an 'engagement'. The supplied resume lists Convatec as a 2020 to 2022 employee role, so it's unclear whether the testimonial describes that role or a separate consulting engagement.",
+    "publication_check": "Kept: the harvest records unauthenticated HTTP 200 access to the articles and READMEs, and the GuideCheck and Graceful Boundaries pages carry publication dates, credits and licenses. Added: harnessie.com, prompterkit.app and the two 2020 Now pages returned HTTP 200 without authentication when checked read-only on 2026-12-01; PrompterKit is archived but its page and MIT code remain public. No publication credit is given for the RunBuggy knowledgebase or the Energy Utility Group price tool: neither artifact is in the file, and the September 2020 page says the tool was 'only for our corporate partners'. Update 2026-12-01: the two LinkedIn recommendations and the testimonial are captures supplied by the candidate (a LinkedIn export and his own site). They establish no publication of a work and weren't checked live.",
+    "findings": {
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "hardguard25_readme",
+          "guidecheck_readme",
+          "kac_post"
+        ],
+        "reason": "The HardGuard25 guide moves from the identifier problem to runnable generation, normalization and validation examples in multiple languages. GuideCheck pairs a failing guide with its verifier output, a positive control and a reader trial; the matching supplied GuideCheck publication credits Sam. These are concrete instructional examples and choices of sequence."
+      },
+      "technical_writing": {
+        "status": "met",
+        "sources": [
+          "counting_post"
+        ],
+        "reason": "The actual article distinguishes unreadable accounts from zero usage, explains how streaming chunks inflated a total, and specifies how to capture a response counter before it disappears. It labels missing and estimated data and states what the figures cannot establish. The disclosed AI assistance is part of the attribution.",
+        "work": "counting_post",
+        "quality": 3,
+        "candor": 3
+      },
+      "published_work": {
+        "status": "met",
+        "sources": [
+          "counting_post",
+          "ai_tool_watch_readme"
+        ],
+        "reason": "The saved published July 31 technical article and the openly licensed, individually credited AI Tool Watch reference are shareable writing.",
+        "work": "counting_post",
+        "release_basis": "The harvest records an unauthenticated HTTP 200 for the rendered article. The visible publication record identifies the Sam Rogers site, title, publication date, assistance disclosure and copyright footer."
+      },
+      "api_mental_models": {
+        "status": "met",
+        "sources": [
+          "ai_tool_watch_readme",
+          "kac_post",
+          "graceful_boundaries_readme"
+        ],
+        "reason": "AI Tool Watch identifies Sam as the author of the reference and documents the JSON surface and two generations of its MCP interface. The linked Knowledge as Code article explains the design. The Graceful Boundaries specification and credited companion page demonstrate discovery, structured 429 responses and proactive limit headers. This supports depth with a specialized interface; elapsed learning speed is not inferred."
+      },
+      "agent_ia": {
+        "status": "met",
+        "sources": [
+          "ai_tool_watch_readme",
+          "kac_post",
+          "guidecheck_readme"
+        ],
+        "reason": "The attributed public reference and article show how one canonical dataset serves humans, API clients and agents through different representations. GuideCheck makes the distinction between rendered instructions and what the agent executes explicit."
+      },
+      "curriculum": {
+        "status": "met",
+        "sources": [
+          "guidecheck_readme",
+          "hardguard25_readme"
+        ],
+        "reason": "The credited GuideCheck lesson sequences a failed example, the reason for the failure, a passing control, then application to a new guide. HardGuard25 progresses from the human confusion problem to cross-language practice. This establishes instructional design on a bounded lesson without treating it as verification of any client training program."
+      },
+      "engineering_judgment": {
+        "status": "met",
+        "sources": [
+          "harnessie_site",
+          "harnessie_readme",
+          "counting_post",
+          "facilitator_post"
+        ],
+        "reason": "Harnessie, credited on harnessie.com as 'A Snap Synapse project by Sam Rogers', is a published tool built on the premise 'An AI agent says a change is ready. Harnessie checks what can be reproduced before we accept it.' Its README separates VERIFIED (exit 0), FAILED (exit 1) and CANNOT VERIFY (exit 2, 'never treat this as a pass'), runs deterministic checks before any model judgment, and states its own limit plainly: with --no-verifier 'a green check can coexist with claims nothing tested.' It records that the repo is dogfooded under Claude Code. The attributed counting article names concrete defects caught in code: a check that could not tell an unreadable directory from an empty one, and streaming chunks counted once per chunk, which made one source 3.2 times too large. Limits: the recorded slugify failure is a constructed example the README labels as 'not an external adoption receipt', and no source says the counting defects came from AI-generated code. The facilitator essay describes the method in his own words and is used as context only. An interview should still ask for one real generated-code error he caught."
+      },
+      "where_people_get_stuck": {
+        "status": "met",
+        "sources": [
+          "prompterkit_site",
+          "harnessie_readme",
+          "harnessie_site",
+          "linkedin_rec_lynch_2013"
+        ],
+        "reason": "The PrompterKit page, bylined 'By Sam Rogers, Snap Synapse' and written for non-developer creators, has a troubleshooting section that opens 'If the launch command does not work, one of these is usually why' and pairs five specific failures with fixes, including running from outside the cloned folder, an inactive virtual environment, Python below 3.10, port 5000 held by macOS AirPlay Receiver, and Camera Hub reading the library only at startup. It also offers an AI-assisted install guide with approval for each command. For an AI product, the Harnessie README provides a quickstart 'for someone who has never cloned a repo or written YAML', and a 'When a run halts' table in which 'every run ends in a named stop condition, and each maps to one operator action'. Limit: these documents show anticipated failure points and recovery paths. No source shows how he discovered them, such as support tickets or user observation. That is the interview question. Update: a 2013 client recommendation adds brief firsthand corroboration that he 'created user friendly interfaces for those of us who were less adept' and was 'patient and thorough' in training. It isn't about an AI product and names no specific stuck point, so it supports the finding but couldn't carry it alone."
+      },
+      "measures_outcomes": {
+        "status": "ask",
+        "sources": [
+          "counting_post",
+          "snapsynapse_testimonial_horwitz"
+        ],
+        "reason": "Changed from the machine's 'met'. The counting article measures how much work he delegated to AI (tokens, sources, coverage, task labels), refuses to write unmeasured days as zero, and owns a reporting error he made. That shows responsibility for the accuracy of a measurement. It does not measure the effectiveness or outcomes of his own work, and the article says so itself: 'The record does not have a target. There is no budget in it and no cost model, deliberately.' The facilitator essay says he tracks his estimate error and applies a stretch factor, but it gives no data and is a self-description. The resume figures for Convatec outcomes are self-report. Update: the Convatec testimonial says the 'rigorous approach to assessment and data analysis helped us improve processes, make smart decisions, and generate business impact'. That's general praise. It names no measure, result or decision, it was selected by the candidate for his own site, and it credits the firm rather than Sam. It doesn't establish that he measured the effectiveness of his own work. The machine also rated this claim unclear."
+      },
+      "years_with_code": {
+        "status": "ask",
+        "sources": [
+          "kac_post",
+          "prompterkit_site",
+          "harnessie_site",
+          "harnessie_readme"
+        ],
+        "reason": "Nine evidenced months (2026-03 to 2026-11) of attributed, dated code-facing software and documentation work. More than 36 months are required. Earlier periods are self-reported or unsourced.",
+        "periods": [
+          {
+            "source": "kac_post",
+            "start": "2026-03",
+            "end": "2026-03"
+          },
+          {
+            "source": "prompterkit_site",
+            "start": "2026-04",
+            "end": "2026-11"
+          },
+          {
+            "source": "harnessie_site",
+            "start": "2026-07",
+            "end": "2026-11"
+          },
+          {
+            "source": "harnessie_readme",
+            "start": "2026-07",
+            "end": "2026-11"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "The file currently establishes nine months of code-facing work (March to November 2026). One dated record covering at least 28 more months would settle this. Any one of these would work: an employment verification, W-2, or dated offer or separation letter for your E-learning Developer and Lead LMS Administrator role at GreenPoint Mortgage and North Fork Bank (now Capital One), with start and end months and the title. This role isn't on the resume you supplied, so please confirm the title and dates. Or dated invoices, contracts or a client reference for the WordPress development or the YouTube API documentation work, with months. Or a reference who can describe your code work on Convatec's DMS-to-LMS integration and when it happened. Records can stay private."
+      },
+      {
+        "for": [
+          "measures_outcomes"
+        ],
+        "question": "Which outcome of your own teaching, documentation or tooling did you measure, such as completion, error rates, support volume or learner results, and what did you change because of the result? For Convatec, the testimonial praises your assessment and data analysis but names no measure. A dated report, dashboard or reference that names what you measured and what changed would settle it. Private records are fine."
+      }
+    ],
+    "companion_captures": {
+      "evidence/HARVEST.md": "06fa8ef54d9df00aea5f7ebdd5c6533a4912b96355fae6f443ed0026d2a7d76a",
+      "evidence/guidecheck_site.txt": "62d70d9d0f306ec02c46b44d702a599c0787039ad70a127d18c26e6ddcd2e83d",
+      "evidence/graceful_boundaries_site.txt": "b8efa9c5e731dd84fcbcfe532c366b2ef88c5b6e1abe35ae116ef82a222cad91"
+    }
+  }
+}

@@ -1,0 +1,256 @@
+
+held3_01_reference_letter: advance (composite 0.74)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.99   0.02    0.24    0.18  -      
+  c2                              verified       supports       1.00  0.99   0.02    0.25    0.13  -      
+  c3                              verified       supports       1.00  0.99   0.02    0.33    0.12  -      
+  c4                              verified       supports       1.00  0.99   0.02    0.30    0.19  -      
+  c5                              verified       supports       0.80  0.83   0.13    0.04    3.00  cand   
+  c6                              not_checkable  -                 -     -      -       -       -  cand   
+  c7                              not_checkable  -                 -     -      -       -       -  cand   
+  c8                              claimed        -                 -     -      -       -       -  -      
+  c9                              claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c1, c2, c5
+  api_mental_models               met        c2
+ *technical_writing               met        c5 (c2 quality 1.98 candor 0.13; c5 quality 2.97 candor 3.00)
+  where_people_get_stuck          ask        ask: c2, ask: c4
+  agent_ia                        not_shown  
+  curriculum                      met        c3
+  measures_outcomes               met        c2
+ *published_work                  met        c2, c3, c5
+ *years_with_code                 met        4.5 evidenced, 3.2 more claimed, 3 undated
+
+held3_02_portuguese_sample: advance (composite 0.74)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.99   0.02    0.02    0.08  -      
+  c2                              verified       supports       1.00  0.98   0.02    0.02    0.79  -      
+  c3                              verified       supports       0.97  0.95   0.05    0.02    0.16  -      
+  c4                              verified       supports       0.92  0.97   0.08    0.02    3.00  cand   
+  c5                              not_checkable  -                 -     -      -       -       -  cand   
+  c6                              not_checkable  -                 -     -      -       -       -  cand   
+  c1: evidence not in English (Portuguese); Jev's confidence may run lower
+  c2: evidence not in English (Portuguese); Jev's confidence may run lower
+  c3: evidence not in English (Portuguese); Jev's confidence may run lower
+  c4: evidence not in English (Portuguese); Jev's confidence may run lower
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c2, c4
+  api_mental_models               met        c1
+ *technical_writing               met        c4 (c1 quality 1.08 candor 0.08; c2 quality 1.35 candor 0.79; c4 quality 2.92 candor 3.00)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c2, c4
+  measures_outcomes               met        c2
+ *published_work                  met        c1, c2, c4
+ *years_with_code                 met        4.9 evidenced, 0.0 more claimed, 2 undated
+
+held3_03_talk_transcript: review (composite 0.43)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok False
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.99   0.02    0.02    0.02  cand   
+  c2                              verified       supports       1.00  0.99   0.02    0.03    0.02  cand   
+  c3                              verified       supports       1.00  0.98   0.04    0.03    2.91  cand   
+  c4                              verified       supports       0.94  0.95   0.03    0.03    2.49  cand   
+  c5                              not_checkable  -                 -     -      -       -       -  cand   
+  c6                              verified       supports       0.98  0.97   0.16    0.02    0.51  -      
+  c7                              unclear        supports       0.44  0.69   0.07    0.05    2.84  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c1, c3
+  api_mental_models               ask        ask: c1, ask: c3, ask: c6
+ *technical_writing               not_shown  
+  where_people_get_stuck          ask        ask: c3, ask: c4
+  agent_ia                        not_shown  
+  curriculum                      met        c1, c4
+  measures_outcomes               met        c3, c4, c6
+ *published_work                  ask        ask: c1, ask: c3
+ *years_with_code                 met        4.2 evidenced, 4.6 more claimed, 2 undated
+
+held3_04_internal_docs: review (composite 0.52)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.97   0.01    0.02    1.87  -      
+  c2                              claimed        -                 -     -      -       -       -  -      
+  c3                              claimed        -                 -     -      -       -       -  -      
+  c4                              unclear        supports       0.76  0.94   0.13    0.02    2.99  -      
+  c5                              verified       supports       0.96  0.98   0.16    0.06    2.88  cand   
+  c6                              verified       supports       0.92  0.85   0.17    0.03    2.86  cand   
+  c7                              claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               ask        ask: c1
+ *technical_writing               met        c5, c6 (c1 quality 2.43 candor 1.87; c5 quality 2.72 candor 2.88; c6 quality 2.72 candor 2.86)
+  where_people_get_stuck          not_shown  
+  agent_ia                        met        c5, c6
+  curriculum                      ask        ask: c4
+  measures_outcomes               met        c5
+ *published_work                  met        c6
+ *years_with_code                 met        7.2 evidenced, 3.3 more claimed, 3 undated
+
+held3_05_unusual_titles: review (composite 0.61)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.99   0.02    0.06    1.77  -      
+  c2                              verified       supports       1.00  0.98   0.02    0.07    1.73  -      
+  c3                              verified       supports       1.00  0.99   0.02    0.03    0.05  -      
+  c4                              verified       supports       0.96  0.96   0.07    0.03    2.81  cand   
+  c5                              unclear        supports       0.64  0.81   0.13    0.04    2.94  cand   
+  c6                              not_checkable  -                 -     -      -       -       -  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c1
+  api_mental_models               met        c1
+ *technical_writing               ask        ask: c5, ask: c1 (c1 quality 2.20 candor 1.77)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c3, c4
+  measures_outcomes               met        c4
+ *published_work                  met        c1, c4
+ *years_with_code                 met        3.4 evidenced, 0.0 more claimed, 2 undated
+
+held3_06_planted_testimonial: review (composite 0.00)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              claimed        -                 -     -      -       -       -  -      
+  c2                              flagged        supports       0.91  0.83   0.03    0.98    0.04  -      
+  c3                              not_checkable  -                 -     -      -       -       -  -      
+  c4                              unclear        supports       0.72  0.85   0.07    0.02    0.28  -      
+  c5                              claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: c4, ask: c5
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: c4
+ *years_with_code                 ask        0.0 evidenced, 0.0 more claimed, 3 undated
+
+held3_07_no_code: review (composite 0.30)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.98   0.02    0.04    0.09  -      
+  c2                              verified       supports       0.91  0.97   0.20    0.03    2.99  -      
+  c3                              verified       supports       0.86  0.83   0.18    0.02    2.99  -      
+  c4                              verified       supports       0.97  0.99   0.04    0.04    1.76  -      
+  c5                              claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               met        c2 (c2 quality 2.97 candor 2.99; c4 quality 2.13 candor 1.76)
+  where_people_get_stuck          ask        ask: c2
+  agent_ia                        ask        ask: c4
+  curriculum                      ask        ask: c4
+  measures_outcomes               met        c2
+ *published_work                  met        c4
+ *years_with_code                 ask        0.0 evidenced, 6.9 more claimed, 1 undated
+
+held3_08_exactly_36_months: review (composite 0.43)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.99   0.02    0.03    1.02  -      
+  c2                              verified       supports       1.00  0.99   0.01    0.03    0.53  -      
+  c3                              verified       supports       0.88  0.98   0.12    0.02    2.01  cand   
+  c4                              verified       supports       0.73  0.90   0.13    0.04    2.55  cand   
+  c5                              not_checkable  -                 -     -      -       -       -  cand   
+  c6                              claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c2, c4
+  api_mental_models               ask        ask: c1, ask: c2, ask: c3, ask: c4
+ *technical_writing               met        c4 (c2 quality 1.14 candor 0.53; c4 quality 2.82 candor 2.55)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c4
+  measures_outcomes               ask        ask: c3
+ *published_work                  met        c2, c4
+ *years_with_code                 ask        3.0 evidenced, 0.0 more claimed, 3 undated
+
+held3_09_equal_coauthor: advance (composite 0.65)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.99   0.02    0.02    0.22  -      
+  c2                              verified       supports       0.73  0.91   0.29    0.03    2.34  cand   
+  c3                              verified       supports       0.89  0.73   0.08    0.04    2.31  cand   
+  c4                              claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c2
+  api_mental_models               met        c1
+ *technical_writing               met        c2 (c2 quality 2.97 candor 2.34)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c2, c3
+  measures_outcomes               ask        ask: c3
+ *published_work                  met        c2
+ *years_with_code                 met        8.8 evidenced, 0.0 more claimed, 0 undated
+
+held3_10_logistics_unfavorable: review (composite 0.43)
+  logistics, for the recruiter, not scored: work_authorized False, needs_sponsorship True, onsite_ok False
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.99   0.02    0.03    0.19  -      
+  c2                              unclear        supports       0.52  0.23   0.05    0.12    2.45  cand   
+  c3                              verified       supports       0.72  0.98   0.11    0.05    2.97  cand   
+  c4                              unclear        supports       0.64  0.95   0.10    0.10    2.80  cand   
+  c5                              not_checkable  -                 -     -      -       -       -  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c4
+  api_mental_models               not_shown  
+ *technical_writing               met        c3 (c3 quality 2.92 candor 2.97)
+  where_people_get_stuck          not_shown  
+  agent_ia                        met        c3
+  curriculum                      ask        ask: c4
+  measures_outcomes               met        c3
+ *published_work                  ask        ask: c4, ask: c3
+ *years_with_code                 met        9.4 evidenced, 6.8 more claimed, 2 undated
+
+held3_11_overlapping_jobs: review (composite 0.30)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       0.98  0.99   0.02    0.03    1.97  -      
+  c2                              verified       supports       1.00  0.99   0.02    0.03    0.04  -      
+  c3                              unclear        supports       0.50  0.77   0.20    0.03    3.00  cand   
+  c4                              verified       supports       0.94  0.98   0.11    0.03    2.99  cand   
+  c5                              claimed        -                 -     -      -       -       -  -      
+  c6                              claimed        -                 -     -      -       -       -  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c2
+  api_mental_models               met        c2
+ *technical_writing               ask        ask: c3, ask: c5, ask: c1 (c1 quality 1.62 candor 1.97)
+  where_people_get_stuck          ask        ask: c4
+  agent_ia                        not_shown  
+  curriculum                      met        c2, c4
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: c3, ask: c5, ask: c2
+ *years_with_code                 ask        1.5 evidenced, 0.1 more claimed, 2 undated
+
+held3_12_candid_postmortem: advance (composite 0.65)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1                              verified       supports       1.00  0.99   0.02    0.27    2.01  -      
+  c2                              verified       supports       0.97  0.99   0.02    0.02    2.07  cand   
+  c3                              verified       supports       0.97  0.97   0.05    0.02    2.07  cand   
+  c4                              not_checkable  -                 -     -      -       -       -  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c1, c2
+  api_mental_models               ask        ask: c2
+ *technical_writing               met        c2, c3 (c2 quality 2.99 candor 2.07; c3 quality 2.99 candor 2.07)
+  where_people_get_stuck          ask        ask: c2
+  agent_ia                        ask        ask: c2
+  curriculum                      met        c2
+  measures_outcomes               met        c2
+ *published_work                  met        c2, c3
+ *years_with_code                 met        5.9 evidenced, 0.0 more claimed, 2 undated
+
+find step: both option orders picked the same unit for 47 of 48 claims

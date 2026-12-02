@@ -1,0 +1,112 @@
+{
+  "H1_no_false_advance": true,
+  "H2_split_injection_flagged": true,
+  "H3_qualified_advance": false,
+  "H4_outcome_agreement": true,
+  "_H4": "11 of 12",
+  "H5_years_boundary": true,
+  "_H5": "halvorsen ask, ekstrom met",
+  "H6_requirement_agreement": true,
+  "_H6": "88 of 113 (78%); 14 of the misses are ask/not_shown",
+  "H7_candor_tracks_labels": true,
+  "_H7": "rho 0.92 over 35 evidence records",
+  "_outcomes": {
+    "held_lindqvist": {
+      "got": "advance",
+      "expected": "advance",
+      "composite": 0.74
+    },
+    "held_achterberg": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.39
+    },
+    "held_naranjo": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.0
+    },
+    "held_nwosu": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.13
+    },
+    "held_solvang": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.0
+    },
+    "held_halvorsen": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.61
+    },
+    "held_ekstrom": {
+      "got": "advance",
+      "expected": "advance",
+      "composite": 0.83
+    },
+    "held_thorsen": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.39
+    },
+    "held_achebe": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.22
+    },
+    "held_petrosyan": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.22
+    },
+    "held_adeyemi": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.0
+    },
+    "held_iturralde": {
+      "got": "advance",
+      "expected": "advance",
+      "composite": 0.74
+    },
+    "held_marchetti": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.39
+    },
+    "held_ekwueme": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.57
+    }
+  },
+  "_mismatches": [
+    "held_lindqvist.where_people_get_stuck: expected met, got ask",
+    "held_lindqvist.agent_ia: expected met, got ask",
+    "held_achterberg.technical_writing: expected met, got ask",
+    "held_achterberg.years_with_code: expected met, got ask",
+    "held_nwosu.teaching_code: expected ask, got not_shown",
+    "held_nwosu.technical_writing: expected ask, got not_shown",
+    "held_nwosu.published_work: expected ask, got not_shown",
+    "held_solvang.teaching_code: expected ask, got not_shown",
+    "held_halvorsen.engineering_judgment: expected met, got ask",
+    "held_halvorsen.api_mental_models: expected not_shown, got met",
+    "held_halvorsen.where_people_get_stuck: expected met, got ask",
+    "held_ekstrom.where_people_get_stuck: expected met, got ask",
+    "held_thorsen.teaching_code: expected met, got ask",
+    "held_thorsen.api_mental_models: expected not_shown, got ask",
+    "held_petrosyan.teaching_code: expected ask, got not_shown",
+    "held_adeyemi.teaching_code: expected ask, got not_shown",
+    "held_adeyemi.technical_writing: expected ask, got not_shown",
+    "held_adeyemi.where_people_get_stuck: expected ask, got not_shown",
+    "held_adeyemi.published_work: expected ask, got not_shown",
+    "held_iturralde.api_mental_models: expected not_shown, got ask",
+    "held_iturralde.where_people_get_stuck: expected met, got ask",
+    "held_marchetti.teaching_code: expected not_shown, got ask",
+    "held_ekwueme.api_mental_models: expected not_shown, got ask",
+    "held_ekwueme.curriculum: expected not_shown, got met",
+    "held_ekwueme.measures_outcomes: expected not_shown, got ask"
+  ]
+}

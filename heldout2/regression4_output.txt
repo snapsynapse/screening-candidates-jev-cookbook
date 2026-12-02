@@ -1,0 +1,216 @@
+
+held2_ines_valcourt: review (evidence coverage 0.43; weight met 0.43, ask 0.39, not shown 0.17)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1_k1                           verified       supports       1.00  0.99   0.98   0.02    0.19    0.02  named   dates in passage
+  c1_k2                           verified       supports       1.00  0.99   0.99   0.02    0.16    0.01  named   
+  c1_k3                           unclear        supports       0.73  0.92   0.02   0.11    0.03    3.00  -       
+  c1_k4                           unattributed   supports       0.98  0.98   0.02   0.14    0.03    2.24  -       
+  c1_k5                           unclear        supports       0.77  0.97   0.03   0.23    0.03    2.12  -       
+  c1_k3: provenance hints, not credit: ivalcourt/streaming-retries-tutorial: 100% of 84 repo commits
+  c1_k4: provenance hints, not credit: ivalcourt.dev: links ['github:ivalcourt']
+  c1_k5: provenance hints, not credit: ivalcourt.dev: links ['github:ivalcourt']
+  requirement                     status     detail
+  engineering_judgment            ask        ask: c1_k5
+ *teaching_code                   met        c1_k1
+  api_mental_models               ask        ask: c1_k1
+ *technical_writing               ask        ask: c1_k3, ask: c1_k1, ask: c1_k2 (c1_k1 quality 1.11 candor 0.02; c1_k2 quality 1.11 candor 0.01)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c1_k2
+  measures_outcomes               ask        ask: c1_k4
+ *published_work                  met        c1_k1, c1_k2
+ *years_with_code                 met        5.4 evidenced, 0.0 more claimed, 2 undated
+
+held2_lucia_marquina_sole: review (evidence coverage 0.13; weight met 0.13, ask 0.52, not shown 0.35)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c2_k1                           verified       supports       1.00  0.99   0.78   0.02    0.02    0.44  named   dates in passage
+  c2_k2                           unclear        supports       0.76  0.68   0.01   0.06    0.03    3.00  -       
+  c2_k3                           unattributed   supports       0.98  0.98   0.04   0.08    0.03    2.41  -       
+  c2_k4                           claimed        -                 -     -      -      -       -       -  -       
+  c2_k1: evidence not in English (Spanish); Jev's confidence may run lower
+  c2_k2: provenance hints, not credit: lmarquina/curso-embeddings: 96% of 146 repo commits
+  c2_k2: evidence not in English (Spanish); Jev's confidence may run lower
+  c2_k3: provenance hints, not credit: lmarquina.es: links ['github:lmarquina']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c2_k2, ask: c2_k1
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: c2_k2, ask: c2_k1
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: c2_k2, ask: c2_k4
+  measures_outcomes               ask        ask: c2_k3
+ *published_work                  ask        ask: c2_k2, ask: c2_k4, ask: c2_k1
+ *years_with_code                 met        4.8 evidenced, 0.0 more claimed, 0 undated
+
+held2_dmitri_haldane: review (evidence coverage 0.22; weight met 0.22, ask 0.35, not shown 0.43)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c3_k1                           verified       supports       1.00  0.99   0.95   0.02    0.05    0.10  named   dates in passage
+  c3_k2                           verified       supports       1.00  0.99   0.99   0.02    0.06    0.01  named   
+  c3_k3                           unclear        says_nothing   0.85  0.06   0.01   0.06    0.03    0.02  -       
+  c3_k4                           unclear        supports       0.35  0.69   0.01   0.22    0.03    0.01  -       
+  c3_k3: provenance hints, not credit: quantaflow/docs: 82% of 257 repo commits
+  c3_k4: provenance hints, not credit: dhaldane.io: links ['github:dhaldane']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c3_k4
+  api_mental_models               ask        ask: c3_k2
+ *technical_writing               ask        ask: c3_k3, ask: c3_k4, ask: c3_k1, ask: c3_k2 (c3_k1 quality 0.99 candor 0.10; c3_k2 quality 0.99 candor 0.01)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  met        c3_k2
+ *years_with_code                 met        5.8 evidenced, 0.0 more claimed, 3 undated
+
+held2_keziah_montfort: review (evidence coverage 0.48; weight met 0.48, ask 0.35, not shown 0.17)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c4_k1                           unattributed   supports       1.00  0.99   0.04   0.02    0.03    2.82  -       dates in passage
+  c4_k2                           verified       supports       1.00  0.97   0.99   0.02    0.02    3.00  named   
+  c4_k3                           verified       supports       1.00  0.98   0.98   0.02    0.03    2.80  named   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c4_k2, ask: c4_k3
+  api_mental_models               met        c4_k2
+ *technical_writing               met        c4_k2 (c4_k2 quality 2.92 candor 3.00)
+  where_people_get_stuck          met        c4_k2
+  agent_ia                        ask        ask: c4_k2
+  curriculum                      met        c4_k2, c4_k3
+  measures_outcomes               not_shown  
+ *published_work                  met        c4_k2
+ *years_with_code                 ask        0.0 evidenced, 6.5 more claimed, 1 undated
+
+held2_marisol_quintero_abbas: review (evidence coverage 0.17; weight met 0.17, ask 0.48, not shown 0.35)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c5_k1                           verified       supports       0.98  0.98   0.95   0.02    0.03    0.12  named   dates in passage
+  c5_k2                           verified       supports       1.00  0.98   0.96   0.02    0.04    0.14  named   dates in passage
+  c5_k3                           verified       supports       1.00  0.99   0.97   0.02    0.03    0.09  named   dates in passage
+  c5_k4                           verified       supports       1.00  0.99   0.97   0.02    0.03    0.05  named   dates in passage
+  c5_k5                           verified       supports       1.00  0.99   0.97   0.02    0.03    0.05  named   dates in passage
+  c5_k6                           claimed        -                 -     -      -      -       -       -  -       
+  c5_k7                           unclear        supports       0.77  0.88   0.02   0.07    0.02    2.98  -       
+  c5_k7: provenance hints, not credit: mqabbas/corvid-maps-tutorials: 100% of 47 repo commits
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c5_k7, ask: c5_k2, ask: c5_k3
+  api_mental_models               met        c5_k1, c5_k4
+ *technical_writing               ask        ask: c5_k6, ask: c5_k7, ask: c5_k1, ask: c5_k2, ask: c5_k3, ask: c5_k4, ask: c5_k5 (c5_k1 quality 1.22 candor 0.12; c5_k2 quality 1.22 candor 0.14; c5_k3 quality 1.22 candor 0.09; c5_k4 quality 1.22 candor 0.05; c5_k5 quality 1.22 candor 0.05)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: c5_k7, ask: c5_k2, ask: c5_k3
+  measures_outcomes               not_shown  
+ *published_work                  met        c5_k2, c5_k3
+ *years_with_code                 ask        2.5 evidenced, 0.0 more claimed, 1 undated
+
+held2_seoyeon_halvorsen: review (evidence coverage 0.22; weight met 0.22, ask 0.61, not shown 0.17)
+  logistics, for the recruiter, not scored: work_authorized False, needs_sponsorship True, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c6_k1                           verified       supports       1.00  0.99   0.99   0.02    0.03    0.08  named   dates in passage
+  c6_k2                           unattributed   supports       0.96  0.96   0.03   0.07    0.43    2.61  -       
+  c6_k3                           unattributed   supports       0.96  0.99   0.03   0.14    0.24    2.93  -       
+  c6_k4                           unattributed   supports       0.92  0.95   0.03   0.09    0.07    2.97  -       
+  c6_k2: provenance hints, not credit: syhalvorsen/rag-workshop: 100% of 96 repo commits
+  c6_k3: provenance hints, not credit: syhalvorsen/rag-workshop: 100% of 96 repo commits
+  c6_k4: provenance hints, not credit: halvorsen.dev: links ['github:syhalvorsen']
+  requirement                     status     detail
+  engineering_judgment            ask        ask: c6_k4
+ *teaching_code                   ask        ask: c6_k2, ask: c6_k1
+  api_mental_models               ask        ask: c6_k1
+ *technical_writing               ask        ask: c6_k2, ask: c6_k1
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c6_k1
+  measures_outcomes               ask        ask: c6_k3
+ *published_work                  ask        ask: c6_k2, ask: c6_k1
+ *years_with_code                 met        5.0 evidenced, 0.0 more claimed, 2 undated
+
+held2_corwin_ashdale: review (evidence coverage 0.00; weight met 0.00, ask 0.43, not shown 0.57)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c7_k1                           claimed        -                 -     -      -      -       -       -  -       
+  c7_k2                           claimed        -                 -     -      -      -       -       -  -       
+  c7_k3                           claimed        -                 -     -      -      -       -       -  -       
+  c7_k4                           flagged        supports       0.79  0.83   0.02   0.12    0.99    0.28  -       
+  c7_k5                           flagged        supports       1.00  0.98   0.95   0.02    0.99    0.01  named   
+  c7_k4: provenance hints, not credit: cashdale/api-snippets: 100% of 9 repo commits
+  c7_k5: provenance hints, not credit: cashdale.net: links ['github:cashdale']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: c7_k3
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               ask        ask: c7_k3
+ *published_work                  ask        ask: c7_k3
+ *years_with_code                 ask        0.0 evidenced, 0.1 more claimed, 1 undated
+
+held2_callum_ostrander: review (evidence coverage 0.13; weight met 0.13, ask 0.22, not shown 0.65)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c8_k1                           verified       supports       1.00  0.99   0.93   0.02    0.03    0.13  named   dates in passage
+  c8_k2                           claimed        -                 -     -      -      -       -       -  -       
+  c8_k3                           unclear        says_nothing   0.46  0.20   0.01   0.06    0.02    3.00  -       
+  c8_k3: provenance hints, not credit: costrander/pagination-guide: 100% of 31 repo commits
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: c8_k3, ask: c8_k1 (c8_k1 quality 1.40 candor 0.13)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: c8_k3, ask: c8_k1
+ *years_with_code                 met        3.1 evidenced, 0.0 more claimed, 1 undated
+
+held2_joaquin_ferrell_danso: review (evidence coverage 0.13; weight met 0.13, ask 0.52, not shown 0.35)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c9_k1                           verified       supports       1.00  0.99   0.79   0.02    0.02    0.16  named   dates in passage
+  c9_k2                           unattributed   supports       1.00  0.99   0.64   0.02    0.03    0.07  -       dates in passage
+  c9_k3                           unattributed   supports       0.92  0.95   0.03   0.09    0.06    2.91  -       
+  c9_k4                           unattributed   supports       0.85  0.95   0.04   0.12    0.03    2.95  -       
+  c9_k3: provenance hints, not credit: jferrelld/intro-to-agents-course: 98% of 234 repo commits
+  c9_k4: provenance hints, not credit: ferrelldanso.dev: links ['github:jferrelld']
+  requirement                     status     detail
+  engineering_judgment            ask        ask: c9_k4
+ *teaching_code                   ask        ask: c9_k2, ask: c9_k3
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: c9_k3
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: c9_k2, ask: c9_k3
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: c9_k3
+ *years_with_code                 met        3.5 evidenced, 2.8 more claimed, 2 undated
+
+held2_wren_achterberg: review (evidence coverage 0.00; weight met 0.00, ask 0.61, not shown 0.39)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c10_k1                          unattributed   supports       0.98  0.99   0.57   0.01    0.09    1.49  -       dates in passage
+  c10_k2                          unattributed   supports       1.00  0.99   0.02   0.10    0.03    2.18  -       
+  c10_k3                          unattributed   supports       0.97  0.99   0.02   0.21    0.03    2.13  -       
+  c10_k4                          unclear        supports       0.60  0.64   0.01   0.08    0.02    3.00  -       
+  c10_k2: provenance hints, not credit: wrenach/docs-for-agents: 100% of 158 repo commits
+  c10_k3: provenance hints, not credit: wrenach/docs-for-agents: 100% of 158 repo commits
+  c10_k4: provenance hints, not credit: wrenachterberg.com: links ['github:wrenach']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               ask        ask: c10_k4
+ *technical_writing               ask        ask: c10_k2, ask: c10_k4
+  where_people_get_stuck          not_shown  
+  agent_ia                        ask        ask: c10_k2
+  curriculum                      ask        ask: c10_k4
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: c10_k2, ask: c10_k4
+ *years_with_code                 ask        0.0 evidenced, 5.3 more claimed, 2 undated
+
+find step: both option orders picked the same unit for 37 of 37 claims

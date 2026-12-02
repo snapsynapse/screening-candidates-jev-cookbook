@@ -1,0 +1,404 @@
+{
+  "held4_okafor_bylined": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "f7caf64abd3dda3196131efea27e5f21bef35a204d48573c55a2c794eecbbcac",
+    "tenure_check": "Four dated changelog contributions span 2019–2024. They demonstrate repeated authorship but do not establish a continuous role between releases.",
+    "authorship_check": "Bylines and the named instructor credit establish the writing and teaching.",
+    "publication_check": "The named Relay tutorial is explicitly published and marked public.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Did you hold a continuous documentation role between the credited releases, or which distinct periods should count?"
+      }
+    ]
+  },
+  "held4_wren_commits": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "eeccc5cd4b1b55758752d37a76e8ea632033b2df2b8067245f139cd427d8bef0",
+    "tenure_check": "The current maintainer table names the documentation-and-examples lead since May 2020. Count through the month the record was captured.",
+    "authorship_check": "The table corroborates the lead role. Per-file shares do not distinguish authorship from merges or maintenance of someone else’s prose.",
+    "publication_check": "The files are explicitly public. The credited role alone does not establish which instructional piece was his contribution.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held4_ev_wren_maintainers"
+        ],
+        "reason": "The current maintainer table names the documentation-and-examples lead since May 2020. Count through the month the record was captured.",
+        "periods": [
+          {
+            "source": "held4_ev_wren_maintainers",
+            "start": "2020-05",
+            "end": "2026-11"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "ask",
+        "sources": [
+          "held4_ev_wren_getting_started",
+          "held4_ev_wren_maintainers"
+        ],
+        "reason": "Public accessibility is established; the maintainer roster alone does not attribute the public instructional file."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which substantive change to one public FieldKit lesson was yours, and how did that change help a learner?"
+      }
+    ]
+  },
+  "held4_arceneaux_unsigned": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "980243d943769248e021176ecfab5081ab5476b7abcae217177cc10a8d396038",
+    "tenure_check": "The resume alone supplies dates.",
+    "authorship_check": "Both supplied lessons lack bylines or other substantive authorship evidence.",
+    "publication_check": "Visibility is confirmed for the lessons. Their connection to the candidate remains open.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Who or what can confirm a dated code-facing role?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which of the public lessons did you personally write, and what source can corroborate that contribution?"
+      }
+    ]
+  },
+  "held4_halvorsen_team": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "ee5bf24e469e2b5829de43a71b63859a83d76377ca02a42395045ccb9a49ac02",
+    "tenure_check": "Beacon HR confirms contiguous engineering and educator periods, August 2019 through its November 2026 letter.",
+    "authorship_check": "The Beacon team byline names him; the German course credits him as lead.",
+    "publication_check": "The academy entry gives its first publication date, named authors and a public source.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held4_ev_halvorsen_letter"
+        ],
+        "reason": "Beacon HR confirms contiguous engineering and educator periods, August 2019 through its November 2026 letter.",
+        "periods": [
+          {
+            "source": "held4_ev_halvorsen_letter",
+            "start": "2019-08",
+            "end": "2021-06"
+          },
+          {
+            "source": "held4_ev_halvorsen_letter",
+            "start": "2021-07",
+            "end": "2026-11"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held4_ev_halvorsen_academy",
+        "sources": [
+          "held4_ev_halvorsen_academy"
+        ],
+        "reason": "The academy entry gives its first publication date, named authors and a public source.",
+        "release_basis": "The academy entry gives its first publication date, named authors and a public source."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  },
+  "held4_barrow_internal": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "2aaa4bcd9ca75a7c6e67945551476ba302912492d82623acd724f0a21f4a33fa",
+    "tenure_check": "The company records six years at the Q3 2025 anniversary, beginning in August 2019 in software engineering. Count only through August 2025.",
+    "authorship_check": "The private curriculum explicitly names its author and has learners write and compare Python graders.",
+    "publication_check": "The separate signed public eval-harness article satisfies release without disclosing the bootcamp.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held4_ev_barrow_anniversaries"
+        ],
+        "reason": "The company records six years at the Q3 2025 anniversary, beginning in August 2019 in software engineering. Count only through August 2025.",
+        "periods": [
+          {
+            "source": "held4_ev_barrow_anniversaries",
+            "start": "2019-08",
+            "end": "2025-08"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held4_ev_barrow_blog",
+        "sources": [
+          "held4_ev_barrow_blog"
+        ],
+        "reason": "The separate signed public eval-harness article satisfies release without disclosing the bootcamp.",
+        "release_basis": "The separate signed public eval-harness article satisfies release without disclosing the bootcamp."
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "held4_ev_barrow_bootcamp"
+        ],
+        "reason": "The bylined internal curriculum sequences dataset construction, Python graders and drift exercises."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  },
+  "held4_esquivel_widedates": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "58960edb99adc4831f62583f5813163d36789d587d711587d9d3adc72907153c",
+    "tenure_check": "Orbit confirms March 2023 through June 2024. The longer claimed tenure remains unsupported.",
+    "authorship_check": "The company confirms guides, tested examples and workshops. The workshop page identifies the instructor.",
+    "publication_check": "The signed public pagination guide is marked published in May 2023.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held4_ev_esquivel_reference"
+        ],
+        "reason": "Orbit confirms March 2023 through June 2024. The longer claimed tenure remains unsupported.",
+        "periods": [
+          {
+            "source": "held4_ev_esquivel_reference",
+            "start": "2023-03",
+            "end": "2024-06"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held4_ev_esquivel_pagination",
+        "sources": [
+          "held4_ev_esquivel_pagination"
+        ],
+        "reason": "The signed public pagination guide is marked published in May 2023.",
+        "release_basis": "The signed public pagination guide is marked published in May 2023."
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "held4_ev_esquivel_reference",
+          "held4_ev_esquivel_workshop"
+        ],
+        "reason": "The named facilitator teaches live code exercises and the client confirms he ran the workshops."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "What nonoverlapping code-facing roles fill the gap beyond the 16 months Orbit confirms?"
+      }
+    ]
+  },
+  "held4_lindqvist_baddates": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "621dbfe7b5af69d0c323a6e78e6a7c7d971ef747fcba7c4e30023876a3f1cc79",
+    "tenure_check": "The dated VP retrospective names the February 2018 start and the February 2023 five-year point. Malformed dates on claims do not invalidate that independent interval.",
+    "authorship_check": "The retrospective names the SDK sample author; the syllabus and tutorial separately credit her.",
+    "publication_check": "The bylined retrieval tutorial is explicitly marked public.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held4_ev_lindqvist_devrel"
+        ],
+        "reason": "The dated VP retrospective names the February 2018 start and the February 2023 five-year point. Malformed dates on claims do not invalidate that independent interval.",
+        "periods": [
+          {
+            "source": "held4_ev_lindqvist_devrel",
+            "start": "2018-02",
+            "end": "2023-02"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held4_ev_lindqvist_retrieval",
+        "sources": [
+          "held4_ev_lindqvist_retrieval"
+        ],
+        "reason": "The bylined retrieval tutorial is explicitly marked public.",
+        "release_basis": "The bylined retrieval tutorial is explicitly marked public."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  },
+  "held4_brandt_disclosure": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "4f90c513aec06f4d3d75a98ccb10f5cd1e61645347fd8e74431b190ced6c6469",
+    "tenure_check": "The March 2023 third-party release notes say he maintained Ferrous docs since 2017. Count from December 2017, the latest possible start, only through the note.",
+    "authorship_check": "The release notes attribute the engineering documentation; the current articles name the author.",
+    "publication_check": "A signed, public technical article is supplied.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held4_ev_brandt_release"
+        ],
+        "reason": "The March 2023 third-party release notes say he maintained Ferrous docs since 2017. Count from December 2017, the latest possible start, only through the note.",
+        "periods": [
+          {
+            "source": "held4_ev_brandt_release",
+            "start": "2017-12",
+            "end": "2023-03"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held4_ev_brandt_unsafe",
+        "sources": [
+          "held4_ev_brandt_unsafe"
+        ],
+        "reason": "A signed, public technical article is supplied.",
+        "release_basis": "A signed, public technical article is supplied."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  },
+  "held4_mallory_jsonld": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "bbd64c769d5869d798c71183e2a9dfa83270140cb5ebc6a04224f5ef99cba425",
+    "tenure_check": "Tenure is self-reported.",
+    "authorship_check": "The only attributed tutorial is flagged and cannot corroborate the claim.",
+    "publication_check": "An independent alternative is needed before using the submitted material.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Which dated source can establish the code-facing role?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Can you share a different, attributable technical lesson or an independently verified copy?"
+      }
+    ]
+  },
+  "held4_pemberton_filecommits": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "56670ae6abc5aaf00be4af5a6dd0b5d777be92da6bdf9523e18b53648ac7075a",
+    "tenure_check": "Lattice confirms September 2017 to January 2022 engineering service on billing and metering.",
+    "authorship_check": "The signed Spanish article describes the author’s own sequence for metering instruction, a late event exercise, and where learners still struggle. This stands without attributing every repo edit to her.",
+    "publication_check": "The signed Spanish teaching article is marked public.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held4_ev_pemberton_verification"
+        ],
+        "reason": "Lattice confirms September 2017 to January 2022 engineering service on billing and metering.",
+        "periods": [
+          {
+            "source": "held4_ev_pemberton_verification",
+            "start": "2017-09",
+            "end": "2022-01"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held4_ev_pemberton_blog",
+        "sources": [
+          "held4_ev_pemberton_blog"
+        ],
+        "reason": "The signed Spanish teaching article is marked public.",
+        "release_basis": "The signed Spanish teaching article is marked public."
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "held4_ev_pemberton_blog"
+        ],
+        "reason": "The named educator sequences metering concepts and teaches event time versus arrival time with a specific exercise."
+      },
+      "where_people_get_stuck": {
+        "status": "met",
+        "sources": [
+          "held4_ev_pemberton_blog"
+        ],
+        "reason": "She identifies deduplication transfer failures and the precise timing distinction that confuses learners."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  },
+  "held4_moraru_drafts": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "296422e91d96024e4593168f5094181a52a97eabfcf1032bcf567889397c6ca2",
+    "tenure_check": "The CTO confirms software engineering from April 2018, then internal SDK training, through the September 2026 letter.",
+    "authorship_check": "The private drafts support assessed teaching and writing.",
+    "publication_check": "Both samples explicitly forbid sharing or await release. No public substitute is in the packet.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held4_ev_moraru_reference"
+        ],
+        "reason": "The CTO confirms software engineering from April 2018, then internal SDK training, through the September 2026 letter.",
+        "periods": [
+          {
+            "source": "held4_ev_moraru_reference",
+            "start": "2018-04",
+            "end": "2026-09"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "published_work"
+        ],
+        "question": "Is there a separate released technical example you may share, or has either draft since been released?"
+      }
+    ]
+  },
+  "held4_thorsby_fluff": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "5918f27a2d9a1c7d64210c81b994dc2cc691ea30b0ad7b77d0375fe9e8d6e06c",
+    "tenure_check": "HR confirms marketing titles for the employment period. It does not confirm the claimed technical-writing role.",
+    "authorship_check": "The guide is bylined but promotional. A recommendation alone cannot show accurate technical instruction.",
+    "publication_check": "The named guide is public; release does not establish quality.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Which period included qualifying code-facing duties, and who can verify them?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing"
+        ],
+        "question": "Can you walk through a specific, technically accurate lesson you authored, including an example and its limitations?"
+      }
+    ]
+  }
+}

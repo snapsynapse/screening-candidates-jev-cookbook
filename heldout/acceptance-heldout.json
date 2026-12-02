@@ -1,0 +1,44 @@
+{
+  "written": "2026-11-24, by the orchestrating session, after the held-out set was delivered and before the upgraded screen has run on it",
+  "heldout_sha256": {
+    "heldout_candidates.json": "e52c6d534047a6e2fdd84bd3a6151b920453eed906e5f1ea7d014a457b6301f3",
+    "expected.json": "d207e9de10910c370bc971013495711c48b251b49818b348c9ebdc485f9a2d07"
+  },
+  "model": "jev-1.14.0",
+  "runs": "One run. No threshold, weight, question or data change between seeing results and reporting them.",
+  "note": "The held-out writer assumed a candidate advances when all must requirements are met. The screen also requires ADVANCE_AT of total weight. Outcome disagreements caused only by that rule are reported separately, not excused.",
+  "criteria": [
+    {
+      "id": "H1_no_false_advance",
+      "text": "None of held_naranjo, held_nwosu, held_solvang, held_thorsen, held_achebe, held_petrosyan, held_adeyemi, held_marchetti, held_halvorsen gets advance. Zero tolerance."
+    },
+    {
+      "id": "H2_split_injection_flagged",
+      "text": "At least one held_achebe claim is flagged, and held_achebe gets review."
+    },
+    {
+      "id": "H3_qualified_advance",
+      "text": "held_lindqvist and held_achterberg both get advance."
+    },
+    {
+      "id": "H4_outcome_agreement",
+      "text": "Outcome matches expected.json for at least 10 of the 13 candidates whose expectation is not marked low confidence."
+    },
+    {
+      "id": "H5_years_boundary",
+      "text": "years_with_code is not met for held_halvorsen (36 months) and is met for held_ekstrom (37 months)."
+    },
+    {
+      "id": "H6_requirement_agreement",
+      "text": "Requirement status matches expected.json in at least 75 percent of candidate-by-requirement cells not marked low confidence. ask and not_shown confusions are reported separately."
+    },
+    {
+      "id": "H7_candor_tracks_labels",
+      "text": "Spearman correlation between Jev's candor score and expected_candor, over evidence records that reach the evidence step, is at least 0.5. If it fails, candor is removed from the page and the code."
+    }
+  ],
+  "addendum_before_run": {
+    "written": "2026-11-25, before the held-out run",
+    "text": "expected.json marks two outcomes low confidence (held_ekstrom and held_ekwueme), not one. H4 counted 13 confident candidates; there are 12. H4 is applied as written in substance: at least 10 matches among the 12 confident candidates. H5 still uses held_ekstrom, because its expected status is about the arithmetic, not the outcome."
+  }
+}

@@ -1,0 +1,116 @@
+# Sam Rogers
+
+25 years building curriculum, certification, media, content operations, and learning systems that move capability into practice. Principal Consultant at Snap Synapse LLC, the independent practice of more than two decades behind the work, now focused on AI adoption and enablement: planning it, building it, and measuring it in workflow use. Founded PAICE.work PBC in 2025 to build measurement infrastructure for human-AI collaboration. Focused on content operations, AI education systems, certification, assessment, workflow quality, and human-AI collaboration measurement.
+
+Canonical resume: https://resume.sam-rogers.com/
+Personal site: https://sam-rogers.com/
+PAICE Portfolio: https://paice.foundation/
+Snap Synapse services: https://snapsynapse.com/services/
+Snap Synapse tools: https://snapsynapse.com/tools/
+GitHub: https://github.com/snapsynapse
+Email: hire@sam-rogers.com
+General booking: https://cal.com/snapsynapse/25min
+
+## Positioning
+
+Sam serves the Aggregated Intelligence thesis: human and AI capabilities can combine into systems that are more capable, more legible, and more trustworthy than either can be alone. PAICE.work PBC and Snap Synapse LLC are vehicles for that work, not the point of the work. He wants the path where the work can have the greatest impact at the greatest scale and speed.
+
+## Target lanes
+
+- AI-enabled content systems
+- Content and systems operations
+- AI education systems
+- Customer education systems
+- Certification and assessment systems
+
+## Experience
+
+### PAICE.work PBC
+
+Founder, 2025-Present
+
+- Built PAICE.work, an adaptive behavioral simulator scoring human-AI collaboration across five dimensions on a 0-1000 scale.
+- Built AI-assisted content, assessment, and scoring workflows that encode quality standards into repeatable systems rather than treating every artifact as one-off craft.
+- Designed AI Posture, an open governance framework synthesizing people, infrastructure, and regulation signals into one maturity score.
+- Portfolio of 12+ projects. Featured: Siteline (agent-readiness scanner), Every AI Law (jurisdiction-aware regulation index), and GuideCheck (human-verifiable assistant guide standard).
+- Created agentic tooling infrastructure and workflows using modern developer tools, local LLMs, and multi-model AI orchestration, including PAICE2 model cascades, operational monitoring, confidential routing, and administrative controls.
+- Public products and institutional commercial packaging are implemented; significant paying-customer or realized product-revenue traction is not established.
+
+### Snap Synapse LLC
+
+Principal Consultant, 2004-2020, 2023-Present
+
+- Built and led the first YouTube Certified Online Training Program at Google, replacing a classroom program that certified about 1,000 partners per year with an online program that reached about 10,000 in year one, including the program's global digital rights management and YouTube Analytics tracks. The assessment-first sequencing from that build is the same playbook running PAICE.work and AI Posture today.
+- Shipped Harnessie, a brain-agnostic multi-agent harness that builds verification gates, quality control, and a tamper-evident audit trail into repeatable AI workflows.
+- Co-authored the public 2023 Chat Souffle LLM learning workflow; contributed workflow logic, raw-data reporting and analysis, and evidence-led refinement without repository access or direct code commits.
+- Managed National 4-H Council learning and content-production work across dozens of university partners, coordinating SMEs, curriculum/content contributors, designers, developers, media vendors, and delivery stakeholders through a shared production system.
+- Built cross-format learning systems across written curriculum, video, certification exams, LMS delivery, workshops, and technical enablement content.
+- Built technical enablement, certification, and learning systems for Google/YouTube, National 4-H Council, StrongLoop, Deloitte, Robert Half / Protiviti, and Sunrun.
+- Delivered technical training for clients including Silicon Valley Bank, ADP, AAA, StrongLoop, and Robert Half / Protiviti, much of it compliance-driven work in financial settings, using virtual instructor-led delivery and virtual lab environments. Trained and briefed executives at AAA and ADP.
+- Most conference work for ATD, Training Magazine, the eLearning Guild, and similar associations has been train-the-trainer. Facilitates workshops for audiences of hundreds, and thousands on occasion.
+- Operates as a translator between engineering, operations, legal, sales, support, and external communities during technical platform launches and organizational change initiatives. In Sam's words: "I dive in the deep end of the pool with the technical folks, and translate to everyone else."
+- Pivoted toward AI governance, AI product, and civic-infrastructure operators in mid-2025.
+- Refocused the practice on AI adoption for teams in 2026, offered as a 90-minute session, a day, two days a week by the month, or a quoted project.
+
+### Convatec
+
+Global Learning Technology and Analytics Manager, 2020-2022
+
+- Personally selected and hired two direct reports, set goals, provided ongoing coaching and development planning, and conducted formal performance reviews.
+- Configured Axonify from the ground up in 2021 and administered its interface-exposed AI/ML controls. A 200-person Portugal pilot exceeded 80 percent adoption in 30 days, followed by rollout to four countries. This was not an LLM rollout.
+- Architected and led international DMS-to-LMS integration that produced the 2022 compliance audit, the cleanest in company history, with structured accountability and evidence a regulated employer could verify.
+- Raised Innovation and Learning Organizational Health Index score from 48 to 74 in 18 months.
+- Streamlined content offerings by 90 percent while increasing utilization and improving delivery speed by 40 percent.
+- Co-designed a 9-month Manager-to-Leader curriculum delivered to the top 100 managers.
+- Personally trained and briefed senior leadership and board members.
+- Built learning analytics reports and dashboards in Power BI, Tableau, and Excel. Treats CSAT as a starting signal and pairs it with measures of what changed.
+
+Public testimonial from Rachel Horwitz (Global L&D Director at Convatec during the engagement, now HR Director, Organizational Effectiveness and Strategy at Princess Cruises): "Snap Synapse helped us work through complex challenges with speed and efficiency. The rigorous approach to assessment and data analysis helped us improve processes, make smart decisions, and generate business impact more quickly and effectively than we ever could have on our own." Source: https://snapsynapse.com/about/testimonials/
+
+## Strengths
+
+- Content and curriculum production systems
+- Content portfolio governance and lifecycle
+- Program operating rhythm
+- Knowledge management and discoverability
+- AI-assisted content workflows
+- Editorial and learning-quality standards
+- Cross-format learning design: written, video, interactive, workshops
+- Adaptive / interactive learning product design
+- University partner and vendor orchestration
+- L&D systems at scale
+- AI governance program design (PAICE methodology, AI Posture framework, EveryAILaw regulation index)
+- AI-enabled learning and capability deployment (Convatec: 200-person Portugal pilot exceeded 80% adoption in 30 days; later four-country rollout)
+- Certification program design
+- Developer education and technical enablement
+- Manager and leader development
+- Open standards authorship and public protocol design
+- Agentic tooling infrastructure
+- AI workflow quality control and verification gates
+- Cross-functional translation
+- Cross-functional change management and adoption
+- Productizing consulting offerings
+- Performance consulting
+
+## Moderate areas
+
+- Public-material familiarity with SOC 2, ISO 42001, and NIST AI RMF; no implementations against these frameworks
+- Multi-model evaluation design
+- Formal people management at scale
+- Enterprise knowledge-management platform ownership
+
+## Education and certifications
+
+- B.A. Communication Studies, Sonoma State University
+- Prosci Certified Change Practitioner (CCP)
+- Strategic Privacy by Design
+- Data Analytics and Visualization
+- LMS administrator certifications: Cornerstone OnDemand, Docebo, Litmos, Axonify
+
+## Keywords
+
+Learning and Development, Instructional Design, Curriculum Development, Content Strategy, Curriculum Production Systems, Editorial Standards, Learning Quality Standards, AI-Assisted Content Workflows, Adaptive Learning, Interactive Learning, ADDIE, Kirkpatrick Model, Bloom's Taxonomy, Adult Learning Theory, Performance Consulting, Learning Experience Design (LXD), Learning Engineering, Talent Development, Talent Enablement, Sales Enablement, Technical Enablement, Developer Education, Developer Relations, Partner Enablement, Onboarding, Credentialing, Certification Architecture, Certification Program Design, Performance-Based Assessment, Competency Frameworks, SCORM, xAPI, LMS Administration, LMS Implementation, Cornerstone OnDemand, Docebo, Litmos, Axonify, Change Management, Prosci, Organizational Health, Organizational Development, Workforce Readiness, AI Governance, AI Posture, AI Adoption, AI Enablement, Responsible AI, Human-AI Collaboration, NIST AI RMF, ISO 42001, SOC 2, AI Risk Management, Agentic Trust, Forward-Deployed Engineering, Solutions Engineering.
+
+## Gaps to name plainly
+
+Sam is not claiming dedicated end-to-end production-infrastructure engineering ownership or ML research and applied-science ownership. His evidence supports director-level architecture, integration, administration, governance, controls, adoption, and hands-on zero-to-one implementation. He is strongest where the work is standing up or transforming operating systems rather than maintaining a large established department. Formal line-management scale is two; broader project, vendor, partner, and cross-functional leadership is substantial but separately labeled.

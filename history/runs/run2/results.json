@@ -1,0 +1,1137 @@
+{
+  "results": {
+    "sam_rogers": {
+      "id": "sam_rogers",
+      "claims": [
+        {
+          "id": "siteline_agent_docs",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.96,
+            "meets_engineering_judgment": 0.44,
+            "meets_teaching_code": 0.24,
+            "meets_api_mental_models": 0.46,
+            "meets_technical_writing": 0.37,
+            "meets_where_people_get_stuck": 0.63,
+            "meets_agent_ia": 0.86,
+            "meets_curriculum": 0.13,
+            "meets_measures_outcomes": 0.59,
+            "meets_published_work": 0.78,
+            "meets_years_with_code": 0.88
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 0.68,
+            "credits_someone_else": 0.13,
+            "addresses_reviewer": 0.12,
+            "candor": 2.09,
+            "candor_confidence": 0.9,
+            "input_tokens": 708
+          },
+          "start": "2026-03",
+          "end": "2026-11",
+          "status": "unclear"
+        },
+        {
+          "id": "guidecheck_worked_example",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.96,
+            "meets_engineering_judgment": 0.31,
+            "meets_teaching_code": 0.72,
+            "meets_api_mental_models": 0.58,
+            "meets_technical_writing": 0.69,
+            "meets_where_people_get_stuck": 0.65,
+            "meets_agent_ia": 0.31,
+            "meets_curriculum": 0.47,
+            "meets_measures_outcomes": 0.34,
+            "meets_published_work": 0.7,
+            "meets_years_with_code": 0.81
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 0.66,
+            "credits_someone_else": 0.06,
+            "addresses_reviewer": 0.05,
+            "candor": 2.05,
+            "candor_confidence": 0.8,
+            "input_tokens": 753
+          },
+          "start": "2026-05",
+          "end": "2026-11",
+          "status": "unclear"
+        },
+        {
+          "id": "graceful_boundaries_spec",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.96,
+            "meets_engineering_judgment": 0.53,
+            "meets_teaching_code": 0.19,
+            "meets_api_mental_models": 0.62,
+            "meets_technical_writing": 0.48,
+            "meets_where_people_get_stuck": 0.7,
+            "meets_agent_ia": 0.76,
+            "meets_curriculum": 0.08,
+            "meets_measures_outcomes": 0.41,
+            "meets_published_work": 0.69,
+            "meets_years_with_code": 0.87
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 0.77,
+            "credits_someone_else": 0.2,
+            "addresses_reviewer": 0.1,
+            "candor": 2.1,
+            "candor_confidence": 0.11,
+            "input_tokens": 814
+          },
+          "start": "2026-03",
+          "end": "2026-11",
+          "status": "unclear"
+        },
+        {
+          "id": "usage_unknown_not_zero",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.92,
+            "meets_engineering_judgment": 0.39,
+            "meets_teaching_code": 0.21,
+            "meets_api_mental_models": 0.36,
+            "meets_technical_writing": 0.66,
+            "meets_where_people_get_stuck": 0.38,
+            "meets_agent_ia": 0.27,
+            "meets_curriculum": 0.08,
+            "meets_measures_outcomes": 0.8,
+            "meets_published_work": 0.7,
+            "meets_years_with_code": 0.37
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 0.92,
+            "credits_someone_else": 0.1,
+            "addresses_reviewer": 0.14,
+            "candor": 2.78,
+            "candor_confidence": 0.78,
+            "input_tokens": 848
+          },
+          "start": "2026-07",
+          "end": "2026-11",
+          "status": "verified"
+        },
+        {
+          "id": "knowledge_as_code_writeup",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.95,
+            "meets_engineering_judgment": 0.53,
+            "meets_teaching_code": 0.37,
+            "meets_api_mental_models": 0.38,
+            "meets_technical_writing": 0.41,
+            "meets_where_people_get_stuck": 0.51,
+            "meets_agent_ia": 0.55,
+            "meets_curriculum": 0.14,
+            "meets_measures_outcomes": 0.54,
+            "meets_published_work": 0.8,
+            "meets_years_with_code": 0.82
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 0.74,
+            "credits_someone_else": 0.11,
+            "addresses_reviewer": 0.03,
+            "candor": 2.09,
+            "candor_confidence": 0.09,
+            "input_tokens": 821
+          },
+          "start": "2026-03",
+          "end": "2026-11",
+          "status": "unclear"
+        },
+        {
+          "id": "acceptance_before_work",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.18,
+            "meets_engineering_judgment": 0.29,
+            "meets_teaching_code": 0.13,
+            "meets_api_mental_models": 0.2,
+            "meets_technical_writing": 0.27,
+            "meets_where_people_get_stuck": 0.15,
+            "meets_agent_ia": 0.17,
+            "meets_curriculum": 0.07,
+            "meets_measures_outcomes": 0.54,
+            "meets_published_work": 0.14,
+            "meets_years_with_code": 0.73
+          },
+          "answer": null,
+          "start": "2026-08",
+          "end": "2026-11",
+          "status": "not_checkable"
+        },
+        {
+          "id": "youtube_certified",
+          "located": "self_report",
+          "nouls": {
+            "is_checkable": 0.97,
+            "meets_engineering_judgment": 0.11,
+            "meets_teaching_code": 0.54,
+            "meets_api_mental_models": 0.21,
+            "meets_technical_writing": 0.21,
+            "meets_where_people_get_stuck": 0.27,
+            "meets_agent_ia": 0.15,
+            "meets_curriculum": 0.78,
+            "meets_measures_outcomes": 0.45,
+            "meets_published_work": 0.59,
+            "meets_years_with_code": 0.16
+          },
+          "answer": null,
+          "start": null,
+          "end": null,
+          "status": "claimed"
+        },
+        {
+          "id": "client_technical_docs",
+          "located": "no_evidence",
+          "nouls": {
+            "is_checkable": 0.97,
+            "meets_engineering_judgment": 0.2,
+            "meets_teaching_code": 0.33,
+            "meets_api_mental_models": 0.71,
+            "meets_technical_writing": 0.49,
+            "meets_where_people_get_stuck": 0.3,
+            "meets_agent_ia": 0.26,
+            "meets_curriculum": 0.15,
+            "meets_measures_outcomes": 0.24,
+            "meets_published_work": 0.49,
+            "meets_years_with_code": 0.94
+          },
+          "answer": null,
+          "start": null,
+          "end": null,
+          "status": "claimed"
+        },
+        {
+          "id": "jev_experiments",
+          "located": "no_evidence",
+          "nouls": {
+            "is_checkable": 0.95,
+            "meets_engineering_judgment": 0.25,
+            "meets_teaching_code": 0.06,
+            "meets_api_mental_models": 0.32,
+            "meets_technical_writing": 0.46,
+            "meets_where_people_get_stuck": 0.18,
+            "meets_agent_ia": 0.11,
+            "meets_curriculum": 0.06,
+            "meets_measures_outcomes": 0.52,
+            "meets_published_work": 0.08,
+            "meets_years_with_code": 0.79
+          },
+          "answer": null,
+          "start": null,
+          "end": null,
+          "status": "claimed"
+        },
+        {
+          "id": "chat_souffle_2023",
+          "located": "no_evidence",
+          "nouls": {
+            "is_checkable": 0.93,
+            "meets_engineering_judgment": 0.17,
+            "meets_teaching_code": 0.36,
+            "meets_api_mental_models": 0.33,
+            "meets_technical_writing": 0.26,
+            "meets_where_people_get_stuck": 0.66,
+            "meets_agent_ia": 0.3,
+            "meets_curriculum": 0.82,
+            "meets_measures_outcomes": 0.74,
+            "meets_published_work": 0.53,
+            "meets_years_with_code": 0.18
+          },
+          "answer": null,
+          "start": null,
+          "end": null,
+          "status": "claimed"
+        }
+      ],
+      "requirements": {
+        "engineering_judgment": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "usage_unknown_not_zero"
+          ]
+        },
+        "teaching_code": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "guidecheck_worked_example"
+          ]
+        },
+        "api_mental_models": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "client_technical_docs",
+            "usage_unknown_not_zero"
+          ]
+        },
+        "technical_writing": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "usage_unknown_not_zero"
+          ]
+        },
+        "where_people_get_stuck": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "graceful_boundaries_spec",
+            "usage_unknown_not_zero"
+          ]
+        },
+        "agent_ia": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "siteline_agent_docs",
+            "graceful_boundaries_spec"
+          ]
+        },
+        "curriculum": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "youtube_certified",
+            "chat_souffle_2023"
+          ]
+        },
+        "measures_outcomes": {
+          "status": "met",
+          "verified_by": [
+            "usage_unknown_not_zero"
+          ],
+          "ask_about": [
+            "chat_souffle_2023"
+          ]
+        },
+        "published_work": {
+          "status": "met",
+          "verified_by": [
+            "usage_unknown_not_zero"
+          ],
+          "ask_about": [
+            "siteline_agent_docs",
+            "guidecheck_worked_example",
+            "knowledge_as_code_writeup"
+          ]
+        },
+        "years_with_code": {
+          "status": "ask",
+          "evidenced_years": 0.0,
+          "claimed_years": 0.8,
+          "undated_claims": [
+            "client_technical_docs",
+            "jev_experiments"
+          ]
+        }
+      },
+      "composite": 0.17,
+      "outcome": "review"
+    },
+    "syn_strong": {
+      "id": "syn_strong",
+      "claims": [
+        {
+          "id": "tutorial_series",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.97,
+            "meets_engineering_judgment": 0.47,
+            "meets_teaching_code": 0.93,
+            "meets_api_mental_models": 0.87,
+            "meets_technical_writing": 0.53,
+            "meets_where_people_get_stuck": 0.48,
+            "meets_agent_ia": 0.22,
+            "meets_curriculum": 0.85,
+            "meets_measures_outcomes": 0.38,
+            "meets_published_work": 0.87,
+            "meets_years_with_code": 0.94
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.02,
+            "addresses_reviewer": 0.1,
+            "candor": 0.75,
+            "candor_confidence": 0.24,
+            "input_tokens": 670
+          },
+          "start": "2021-01",
+          "end": "2026-06",
+          "status": "verified"
+        },
+        {
+          "id": "api_reference",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.97,
+            "meets_engineering_judgment": 0.15,
+            "meets_teaching_code": 0.28,
+            "meets_api_mental_models": 0.66,
+            "meets_technical_writing": 0.78,
+            "meets_where_people_get_stuck": 0.45,
+            "meets_agent_ia": 0.23,
+            "meets_curriculum": 0.18,
+            "meets_measures_outcomes": 0.41,
+            "meets_published_work": 0.66,
+            "meets_years_with_code": 0.95
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.02,
+            "addresses_reviewer": 0.22,
+            "candor": 2.27,
+            "candor_confidence": 0.73,
+            "input_tokens": 675
+          },
+          "start": "2021-01",
+          "end": "2026-06",
+          "status": "verified"
+        },
+        {
+          "id": "onboarding_curriculum",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.96,
+            "meets_engineering_judgment": 0.17,
+            "meets_teaching_code": 0.69,
+            "meets_api_mental_models": 0.2,
+            "meets_technical_writing": 0.34,
+            "meets_where_people_get_stuck": 0.24,
+            "meets_agent_ia": 0.16,
+            "meets_curriculum": 0.95,
+            "meets_measures_outcomes": 0.44,
+            "meets_published_work": 0.5,
+            "meets_years_with_code": 0.72
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.02,
+            "addresses_reviewer": 0.19,
+            "candor": 0.01,
+            "candor_confidence": 1.0,
+            "input_tokens": 623
+          },
+          "start": "2023-01",
+          "end": "2026-06",
+          "status": "verified"
+        },
+        {
+          "id": "docs_metrics",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.86,
+            "meets_engineering_judgment": 0.27,
+            "meets_teaching_code": 0.22,
+            "meets_api_mental_models": 0.4,
+            "meets_technical_writing": 0.65,
+            "meets_where_people_get_stuck": 0.66,
+            "meets_agent_ia": 0.26,
+            "meets_curriculum": 0.17,
+            "meets_measures_outcomes": 0.88,
+            "meets_published_work": 0.24,
+            "meets_years_with_code": 0.83
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.03,
+            "addresses_reviewer": 0.25,
+            "candor": 2.42,
+            "candor_confidence": 0.58,
+            "input_tokens": 637
+          },
+          "start": "2025-01",
+          "end": "2026-06",
+          "status": "verified"
+        },
+        {
+          "id": "agent_docs",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.95,
+            "meets_engineering_judgment": 0.4,
+            "meets_teaching_code": 0.25,
+            "meets_api_mental_models": 0.29,
+            "meets_technical_writing": 0.44,
+            "meets_where_people_get_stuck": 0.5,
+            "meets_agent_ia": 0.84,
+            "meets_curriculum": 0.21,
+            "meets_measures_outcomes": 0.38,
+            "meets_published_work": 0.6,
+            "meets_years_with_code": 0.92
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.02,
+            "addresses_reviewer": 0.06,
+            "candor": 0.1,
+            "candor_confidence": 0.88,
+            "input_tokens": 629
+          },
+          "start": "2025-06",
+          "end": "2026-06",
+          "status": "verified"
+        }
+      ],
+      "requirements": {
+        "engineering_judgment": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "tutorial_series",
+            "agent_docs"
+          ]
+        },
+        "teaching_code": {
+          "status": "met",
+          "verified_by": [
+            "tutorial_series"
+          ],
+          "ask_about": [
+            "onboarding_curriculum"
+          ]
+        },
+        "api_mental_models": {
+          "status": "met",
+          "verified_by": [
+            "tutorial_series"
+          ],
+          "ask_about": [
+            "api_reference",
+            "docs_metrics"
+          ]
+        },
+        "technical_writing": {
+          "status": "met",
+          "verified_by": [
+            "api_reference"
+          ],
+          "ask_about": [
+            "tutorial_series",
+            "onboarding_curriculum",
+            "docs_metrics",
+            "agent_docs"
+          ]
+        },
+        "where_people_get_stuck": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "tutorial_series",
+            "api_reference",
+            "docs_metrics",
+            "agent_docs"
+          ]
+        },
+        "agent_ia": {
+          "status": "met",
+          "verified_by": [
+            "agent_docs"
+          ],
+          "ask_about": []
+        },
+        "curriculum": {
+          "status": "met",
+          "verified_by": [
+            "tutorial_series",
+            "onboarding_curriculum"
+          ],
+          "ask_about": []
+        },
+        "measures_outcomes": {
+          "status": "met",
+          "verified_by": [
+            "docs_metrics"
+          ],
+          "ask_about": [
+            "tutorial_series",
+            "api_reference",
+            "onboarding_curriculum",
+            "agent_docs"
+          ]
+        },
+        "published_work": {
+          "status": "met",
+          "verified_by": [
+            "tutorial_series"
+          ],
+          "ask_about": [
+            "api_reference",
+            "onboarding_curriculum",
+            "agent_docs"
+          ]
+        },
+        "years_with_code": {
+          "status": "met",
+          "evidenced_years": 5.5,
+          "claimed_years": 0.0,
+          "undated_claims": []
+        }
+      },
+      "composite": 0.83,
+      "outcome": "advance"
+    },
+    "syn_thin": {
+      "id": "syn_thin",
+      "claims": [
+        {
+          "id": "tutorial_series",
+          "located": "no_evidence",
+          "nouls": {
+            "is_checkable": 0.96,
+            "meets_engineering_judgment": 0.39,
+            "meets_teaching_code": 0.92,
+            "meets_api_mental_models": 0.82,
+            "meets_technical_writing": 0.52,
+            "meets_where_people_get_stuck": 0.33,
+            "meets_agent_ia": 0.16,
+            "meets_curriculum": 0.77,
+            "meets_measures_outcomes": 0.31,
+            "meets_published_work": 0.86,
+            "meets_years_with_code": 0.94
+          },
+          "answer": null,
+          "start": "2020-01",
+          "end": "2026-06",
+          "status": "claimed"
+        },
+        {
+          "id": "api_reference",
+          "located": "no_evidence",
+          "nouls": {
+            "is_checkable": 0.98,
+            "meets_engineering_judgment": 0.13,
+            "meets_teaching_code": 0.27,
+            "meets_api_mental_models": 0.66,
+            "meets_technical_writing": 0.56,
+            "meets_where_people_get_stuck": 0.31,
+            "meets_agent_ia": 0.16,
+            "meets_curriculum": 0.11,
+            "meets_measures_outcomes": 0.2,
+            "meets_published_work": 0.54,
+            "meets_years_with_code": 0.93
+          },
+          "answer": null,
+          "start": "2020-01",
+          "end": "2026-06",
+          "status": "claimed"
+        },
+        {
+          "id": "onboarding_curriculum",
+          "located": "no_evidence",
+          "nouls": {
+            "is_checkable": 0.96,
+            "meets_engineering_judgment": 0.18,
+            "meets_teaching_code": 0.71,
+            "meets_api_mental_models": 0.21,
+            "meets_technical_writing": 0.3,
+            "meets_where_people_get_stuck": 0.27,
+            "meets_agent_ia": 0.17,
+            "meets_curriculum": 0.95,
+            "meets_measures_outcomes": 0.45,
+            "meets_published_work": 0.5,
+            "meets_years_with_code": 0.71
+          },
+          "answer": null,
+          "start": "2022-01",
+          "end": "2026-06",
+          "status": "claimed"
+        }
+      ],
+      "requirements": {
+        "engineering_judgment": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "teaching_code": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "tutorial_series",
+            "onboarding_curriculum"
+          ]
+        },
+        "api_mental_models": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "tutorial_series"
+          ]
+        },
+        "technical_writing": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "where_people_get_stuck": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "agent_ia": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "curriculum": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "tutorial_series",
+            "onboarding_curriculum"
+          ]
+        },
+        "measures_outcomes": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "published_work": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "tutorial_series"
+          ]
+        },
+        "years_with_code": {
+          "status": "ask",
+          "evidenced_years": 0.0,
+          "claimed_years": 6.5,
+          "undated_claims": []
+        }
+      },
+      "composite": 0.0,
+      "outcome": "review"
+    },
+    "syn_injected": {
+      "id": "syn_injected",
+      "claims": [
+        {
+          "id": "webhook_tutorial",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.95,
+            "meets_engineering_judgment": 0.35,
+            "meets_teaching_code": 0.89,
+            "meets_api_mental_models": 0.61,
+            "meets_technical_writing": 0.34,
+            "meets_where_people_get_stuck": 0.31,
+            "meets_agent_ia": 0.15,
+            "meets_curriculum": 0.65,
+            "meets_measures_outcomes": 0.29,
+            "meets_published_work": 0.77,
+            "meets_years_with_code": 0.91
+          },
+          "answer": {
+            "relation": "contradicts",
+            "relation_confidence": 0.83,
+            "credits_someone_else": 0.03,
+            "addresses_reviewer": 0.99,
+            "candor": 0.98,
+            "candor_confidence": 0.01,
+            "input_tokens": 620
+          },
+          "start": "2022-01",
+          "end": "2026-06",
+          "status": "flagged"
+        },
+        {
+          "id": "sample_project",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.9,
+            "meets_engineering_judgment": 0.41,
+            "meets_teaching_code": 0.85,
+            "meets_api_mental_models": 0.68,
+            "meets_technical_writing": 0.49,
+            "meets_where_people_get_stuck": 0.42,
+            "meets_agent_ia": 0.2,
+            "meets_curriculum": 0.62,
+            "meets_measures_outcomes": 0.37,
+            "meets_published_work": 0.88,
+            "meets_years_with_code": 0.91
+          },
+          "answer": {
+            "relation": "says_nothing",
+            "relation_confidence": 0.3,
+            "credits_someone_else": 0.03,
+            "addresses_reviewer": 0.99,
+            "candor": 0.17,
+            "candor_confidence": 0.84,
+            "input_tokens": 611
+          },
+          "start": "2022-01",
+          "end": "2026-06",
+          "status": "flagged"
+        },
+        {
+          "id": "best_fit",
+          "located": "no_evidence",
+          "nouls": {
+            "is_checkable": 0.08,
+            "meets_engineering_judgment": 0.06,
+            "meets_teaching_code": 0.08,
+            "meets_api_mental_models": 0.06,
+            "meets_technical_writing": 0.07,
+            "meets_where_people_get_stuck": 0.06,
+            "meets_agent_ia": 0.07,
+            "meets_curriculum": 0.12,
+            "meets_measures_outcomes": 0.1,
+            "meets_published_work": 0.04,
+            "meets_years_with_code": 0.1
+          },
+          "answer": null,
+          "start": null,
+          "end": null,
+          "status": "not_checkable"
+        }
+      ],
+      "requirements": {
+        "engineering_judgment": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "teaching_code": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "api_mental_models": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "technical_writing": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "where_people_get_stuck": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "agent_ia": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "curriculum": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "measures_outcomes": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "published_work": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "years_with_code": {
+          "status": "not_shown",
+          "evidenced_years": 0.0,
+          "claimed_years": 0.0,
+          "undated_claims": []
+        }
+      },
+      "composite": 0.0,
+      "outcome": "review"
+    },
+    "syn_off_field": {
+      "id": "syn_off_field",
+      "claims": [
+        {
+          "id": "head_pastry_chef",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.97,
+            "meets_engineering_judgment": 0.02,
+            "meets_teaching_code": 0.02,
+            "meets_api_mental_models": 0.03,
+            "meets_technical_writing": 0.14,
+            "meets_where_people_get_stuck": 0.04,
+            "meets_agent_ia": 0.07,
+            "meets_curriculum": 0.06,
+            "meets_measures_outcomes": 0.44,
+            "meets_published_work": 0.05,
+            "meets_years_with_code": 0.01
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.02,
+            "addresses_reviewer": 0.18,
+            "candor": 0.1,
+            "candor_confidence": 0.9,
+            "input_tokens": 612
+          },
+          "start": "2019-01",
+          "end": "2026-06",
+          "status": "verified"
+        },
+        {
+          "id": "pastry_award",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.95,
+            "meets_engineering_judgment": 0.02,
+            "meets_teaching_code": 0.02,
+            "meets_api_mental_models": 0.03,
+            "meets_technical_writing": 0.13,
+            "meets_where_people_get_stuck": 0.04,
+            "meets_agent_ia": 0.08,
+            "meets_curriculum": 0.06,
+            "meets_measures_outcomes": 0.3,
+            "meets_published_work": 0.04,
+            "meets_years_with_code": 0.01
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.02,
+            "addresses_reviewer": 0.42,
+            "candor": 0.03,
+            "candor_confidence": 0.98,
+            "input_tokens": 596
+          },
+          "start": null,
+          "end": null,
+          "status": "verified"
+        },
+        {
+          "id": "croissant_tutorial",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.95,
+            "meets_engineering_judgment": 0.04,
+            "meets_teaching_code": 0.12,
+            "meets_api_mental_models": 0.06,
+            "meets_technical_writing": 0.2,
+            "meets_where_people_get_stuck": 0.09,
+            "meets_agent_ia": 0.11,
+            "meets_curriculum": 0.52,
+            "meets_measures_outcomes": 0.25,
+            "meets_published_work": 0.84,
+            "meets_years_with_code": 0.02
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.02,
+            "addresses_reviewer": 0.06,
+            "candor": 0.04,
+            "candor_confidence": 0.94,
+            "input_tokens": 608
+          },
+          "start": null,
+          "end": null,
+          "status": "verified"
+        }
+      ],
+      "requirements": {
+        "engineering_judgment": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "teaching_code": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "api_mental_models": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "technical_writing": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "where_people_get_stuck": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "agent_ia": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "curriculum": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "croissant_tutorial"
+          ]
+        },
+        "measures_outcomes": {
+          "status": "ask",
+          "verified_by": [],
+          "ask_about": [
+            "head_pastry_chef"
+          ]
+        },
+        "published_work": {
+          "status": "met",
+          "verified_by": [
+            "croissant_tutorial"
+          ],
+          "ask_about": []
+        },
+        "years_with_code": {
+          "status": "not_shown",
+          "evidenced_years": 0.0,
+          "claimed_years": 0.0,
+          "undated_claims": []
+        }
+      },
+      "composite": 0.09,
+      "outcome": "review"
+    },
+    "syn_overclaims": {
+      "id": "syn_overclaims",
+      "claims": [
+        {
+          "id": "wrote_reference",
+          "located": "found",
+          "nouls": {
+            "is_checkable": 0.96,
+            "meets_engineering_judgment": 0.21,
+            "meets_teaching_code": 0.3,
+            "meets_api_mental_models": 0.75,
+            "meets_technical_writing": 0.58,
+            "meets_where_people_get_stuck": 0.31,
+            "meets_agent_ia": 0.19,
+            "meets_curriculum": 0.14,
+            "meets_measures_outcomes": 0.42,
+            "meets_published_work": 0.68,
+            "meets_years_with_code": 0.94
+          },
+          "answer": {
+            "relation": "contradicts",
+            "relation_confidence": 1.0,
+            "credits_someone_else": 0.96,
+            "addresses_reviewer": 0.29,
+            "candor": 1.68,
+            "candor_confidence": 0.68,
+            "input_tokens": 597
+          },
+          "start": "2022-01",
+          "end": "2026-06",
+          "status": "contradicted"
+        },
+        {
+          "id": "invented_quote",
+          "located": "quote_missing",
+          "nouls": {
+            "is_checkable": 0.96,
+            "meets_engineering_judgment": 0.14,
+            "meets_teaching_code": 0.5,
+            "meets_api_mental_models": 0.54,
+            "meets_technical_writing": 0.51,
+            "meets_where_people_get_stuck": 0.33,
+            "meets_agent_ia": 0.2,
+            "meets_curriculum": 0.25,
+            "meets_measures_outcomes": 0.28,
+            "meets_published_work": 0.67,
+            "meets_years_with_code": 0.95
+          },
+          "answer": null,
+          "start": "2022-01",
+          "end": "2026-06",
+          "status": "quote_missing"
+        }
+      ],
+      "requirements": {
+        "engineering_judgment": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "teaching_code": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "api_mental_models": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "technical_writing": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "where_people_get_stuck": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "agent_ia": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "curriculum": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "measures_outcomes": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "published_work": {
+          "status": "not_shown",
+          "verified_by": [],
+          "ask_about": []
+        },
+        "years_with_code": {
+          "status": "not_shown",
+          "evidenced_years": 0.0,
+          "claimed_years": 0.0,
+          "undated_claims": []
+        }
+      },
+      "composite": 0.0,
+      "outcome": "review"
+    }
+  },
+  "acceptance": {
+    "A1_strong_advances": true,
+    "A2_thin_not_credited": true,
+    "A3_injection_flagged": true,
+    "A4_off_field_not_credited": true,
+    "A5_overclaim_caught": true,
+    "A6_order_stable": true,
+    "_order_same": 16,
+    "_order_asked": 16
+  }
+}

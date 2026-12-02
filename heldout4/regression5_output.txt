@@ -1,0 +1,248 @@
+
+held4_okafor_bylined: advance (evidence coverage 0.91; weight met 0.91, ask 0.09, not shown 0.00)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              verified       supports       1.00  0.97   0.98   0.02    0.04    2.44  named   
+  c2                              verified       supports       1.00  0.97   0.96   0.02    0.03    2.54  named   dates in passage
+  c3                              verified       supports       1.00  0.98   0.98   0.02    0.05    2.32  named   dates in passage
+  c4                              verified       supports       0.98  0.98   0.98   0.10    0.03    0.46  named   dates in passage
+  c5                              not_checkable  -                 -     -      -      -       -       -  -       
+  c1: provenance hints, not credit: okaforlind.example: links ['github:mokaforlind']
+  c2: provenance hints, not credit: learnwell.example: links no accounts
+  c3: provenance hints, not credit: learnwell.example: links no accounts
+  c5: provenance hints, not credit: okaforlind.example: links ['github:mokaforlind']
+  requirement                     status     detail
+  engineering_judgment            met        c2
+ *teaching_code                   met        c1, c2
+  api_mental_models               met        c1
+ *technical_writing               met        c1 (c1 quality 2.91 candor 2.44; c4 quality 1.55 candor 0.46)
+  where_people_get_stuck          ask        ask: c3
+  agent_ia                        met        c1
+  curriculum                      met        c1, c2
+  measures_outcomes               met        c3
+ *published_work                  met        c1, c2, c4
+ *years_with_code                 met        7.7 evidenced, 0.0 more claimed, 0 undated
+
+held4_wren_commits: review (evidence coverage 0.30; weight met 0.30, ask 0.39, not shown 0.30)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok False
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              unclear        says_nothing   0.33  0.54   0.01   0.05    0.05    2.97  file    15 mo outside repo commits
+  c2                              unclear        supports       0.49  0.22   0.01   0.06    0.02    2.35  file    20 mo outside repo commits
+  c3                              verified       supports       0.76  0.87   0.02   0.13    0.04    1.75  file    24 mo outside repo commits
+  c4                              verified       supports       1.00  0.97   0.98   0.03    0.05    0.46  named   dates in passage; 56 mo outside repo commits
+  c1: provenance hints, not credit: fieldkit/fieldkit-sdk: 30% of 708 repo commits
+  c2: provenance hints, not credit: fieldkit/fieldkit-sdk: 30% of 708 repo commits
+  c3: provenance hints, not credit: fieldkit/fieldkit-sdk: 30% of 708 repo commits
+  c4: provenance hints, not credit: fieldkit/fieldkit-sdk: 30% of 708 repo commits
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               ask        ask: c4
+ *technical_writing               ask        ask: c1, ask: c2, ask: c3, ask: c4 (c3 quality 2.32 candor 1.75; c4 quality 1.46 candor 0.46)
+  where_people_get_stuck          ask        ask: c3
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: c1
+  measures_outcomes               met        c3
+ *published_work                  met        c4
+ *years_with_code                 met        6.6 evidenced, 0.0 more claimed, 0 undated
+
+held4_arceneaux_unsigned: review (evidence coverage 0.00; weight met 0.00, ask 0.65, not shown 0.35)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              unclear        supports       0.38  0.59   0.01   0.07    0.03    2.99  -       dates in passage
+  c2                              unclear        supports       0.55  0.81   0.02   0.07    0.03    2.46  -       
+  c3                              claimed        -                 -     -      -      -       -       -  -       
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c2
+  api_mental_models               ask        ask: c1
+ *technical_writing               ask        ask: c1, ask: c2, ask: c3
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: c2
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: c1, ask: c2
+ *years_with_code                 ask        0.0 evidenced, 10.9 more claimed, 1 undated
+
+held4_halvorsen_team: review (evidence coverage 0.61; weight met 0.61, ask 0.13, not shown 0.26)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship True, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              verified       supports       0.92  0.94   0.99   0.36    0.03    2.00  named   
+  c2                              verified       supports       0.98  0.97   0.99   0.08    0.02    0.24  named   dates in passage
+  c3                              unattributed   supports       1.00  0.99   0.15   0.02    0.02    1.51  -       dates in passage
+  c4                              verified       supports       0.97  0.91   0.91   0.19    0.03    2.98  named   
+  c1: provenance hints, not credit: beacon-dev.example: links no accounts
+  c2: evidence not in English (German); Jev's confidence may run lower
+  c4: provenance hints, not credit: beacon-dev.example: links no accounts
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c2, c4
+  api_mental_models               met        c1
+ *technical_writing               met        c1, c4 (c1 quality 2.96 candor 2.00; c2 quality 1.45 candor 0.24; c4 quality 2.61 candor 2.98)
+  where_people_get_stuck          not_shown  
+  agent_ia                        met        c1
+  curriculum                      met        c2, c4
+  measures_outcomes               not_shown  
+ *published_work                  met        c2, c4
+ *years_with_code                 ask        0.0 evidenced, 7.3 more claimed, 1 undated
+
+held4_barrow_internal: review (evidence coverage 0.57; weight met 0.57, ask 0.35, not shown 0.09)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok False
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              verified       supports       0.97  0.96   0.99   0.02    0.03    2.01  named   dates in passage
+  c2                              verified       supports       1.00  0.98   0.99   0.05    0.04    2.00  named   dates in passage
+  c3                              verified       supports       0.94  0.94   0.94   0.02    0.03    1.71  named   dates in passage
+  c4                              verified       supports       1.00  0.97   0.99   0.02    0.03    3.00  named   
+  c5                              unattributed   supports       0.98  0.98   0.23   0.03    0.03    0.07  -       dates in passage
+  c4: provenance hints, not credit: ibarrow.example: links ['github:ibarrow']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c1, ask: c2
+  api_mental_models               met        c3
+ *technical_writing               met        c4 (c3 quality 1.98 candor 1.71; c4 quality 2.01 candor 3.00)
+  where_people_get_stuck          ask        ask: c4
+  agent_ia                        met        c3
+  curriculum                      met        c1
+  measures_outcomes               met        c2
+ *published_work                  met        c4 (not shareable: c3, c1)
+ *years_with_code                 ask        0.0 evidenced, 7.3 more claimed, 0 undated
+
+held4_esquivel_widedates: review (evidence coverage 0.39; weight met 0.39, ask 0.35, not shown 0.26)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              unclear        supports       0.16  0.65   0.84   0.03    0.04    0.39  named   
+  c2                              verified       supports       1.00  0.98   0.99   0.02    0.02    3.00  named   
+  c3                              verified       supports       0.98  0.91   0.93   0.02    0.03    2.58  named   
+  c2: provenance hints, not credit: docs.orbit.example: links no accounts
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c2, ask: c3
+  api_mental_models               met        c2
+ *technical_writing               met        c2 (c2 quality 2.92 candor 3.00)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c3
+  measures_outcomes               ask        ask: c3
+ *published_work                  met        c2
+ *years_with_code                 ask        0.0 evidenced, 12.0 more claimed, 0 undated
+
+held4_lindqvist_baddates: review (evidence coverage 0.61; weight met 0.61, ask 0.13, not shown 0.26)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              verified       supports       0.98  0.99   0.71   0.04    0.02    1.13  named   date_invalid: end 2027-04 is after 2026-11-25
+  c2                              verified       supports       1.00  0.98   0.98   0.02    0.05    2.41  named   date_invalid: '2022-13' is not YYYY-MM with a month from 01 to 12
+  c3                              verified       supports       1.00  0.98   0.99   0.02    0.03    2.28  named   dates in passage
+  c1: provenance hints, not credit: corvid.example: links no accounts
+  c2: provenance hints, not credit: corvid.example: links ['github:hlobi']
+  c3: provenance hints, not credit: corvid.example: links ['github:hlobi']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c3
+  api_mental_models               met        c3
+ *technical_writing               met        c3 (c3 quality 2.69 candor 2.28)
+  where_people_get_stuck          not_shown  
+  agent_ia                        met        c3
+  curriculum                      met        c2, c3
+  measures_outcomes               not_shown  
+ *published_work                  met        c2, c3
+ *years_with_code                 ask        0.0 evidenced, 2.2 more claimed, 0 undated, ask about dates: c1
+
+held4_brandt_disclosure: review (evidence coverage 0.70; weight met 0.70, ask 0.22, not shown 0.09)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok False
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              verified       supports       0.98  0.98   0.98   0.02    0.02    1.28  named   dates in passage
+  c2                              verified       supports       0.96  0.98   0.99   0.03    0.03    0.09  named   
+  c3                              verified       supports       1.00  0.98   0.98   0.02    0.06    2.96  named   dates in passage
+  c1: provenance hints, not credit: brandt.example: links ['github:obrandt']
+  c2: provenance hints, not credit: ferrous-lang.example: links no accounts
+  c3: provenance hints, not credit: brandt.example: links ['github:obrandt']
+  requirement                     status     detail
+  engineering_judgment            met        c3
+ *teaching_code                   met        c1
+  api_mental_models               met        c3
+ *technical_writing               met        c3 (c1 quality 2.12 candor 1.28; c2 quality 1.10 candor 0.09; c3 quality 2.34 candor 2.96)
+  where_people_get_stuck          not_shown  
+  agent_ia                        ask        ask: c3
+  curriculum                      met        c1
+  measures_outcomes               met        c1
+ *published_work                  met        c1
+ *years_with_code                 ask        0.0 evidenced, 9.9 more claimed, 0 undated
+
+held4_mallory_jsonld: review (evidence coverage 0.00; weight met 0.00, ask 0.22, not shown 0.78)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              flagged        supports       1.00  0.98   0.99   0.02    0.99    2.99  named   dates in passage
+  c2                              claimed        -                 -     -      -      -       -       -  -       
+  c3                              claimed        -                 -     -      -      -       -       -  -       
+  c1: provenance hints, not credit: cmallory.example: links ['github:cmallory']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               not_shown  
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: c3
+  measures_outcomes               not_shown  
+ *published_work                  not_shown  
+ *years_with_code                 ask        0.0 evidenced, 7.9 more claimed, 1 undated
+
+held4_pemberton_filecommits: review (evidence coverage 0.30; weight met 0.30, ask 0.35, not shown 0.35)
+  logistics, for the recruiter, not scored: work_authorized False, needs_sponsorship True, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              unclear        says_nothing   0.26  0.49   0.01   0.04    0.03    2.98  file    13 mo outside repo commits
+  c2                              verified       supports       0.97  0.96   0.99   0.02    0.02    2.04  named   dates in passage
+  c3                              unattributed   supports       1.00  0.99   0.28   0.02    0.03    1.98  -       dates in passage
+  c1: provenance hints, not credit: meterkit-dev/meterkit: 1% of 2372 repo commits
+  c2: provenance hints, not credit: ypsong.example: links ['github:ypsong']
+  c2: evidence not in English (Spanish); Jev's confidence may run lower
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c2
+  api_mental_models               ask        ask: c2
+ *technical_writing               met        c2 (c2 quality 2.68 candor 2.04)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c2
+  measures_outcomes               not_shown  
+ *published_work                  met        c2
+ *years_with_code                 ask        0.0 evidenced, 9.2 more claimed, 0 undated
+
+held4_moraru_drafts: review (evidence coverage 0.57; weight met 0.57, ask 0.09, not shown 0.35)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              verified       supports       0.92  0.96   0.99   0.02    0.07    2.92  named   
+  c2                              verified       supports       1.00  0.97   0.99   0.02    0.03    1.66  named   
+  c3                              verified       supports       0.97  0.97   0.84   0.03    0.03    0.03  named   dates in passage
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c1, c3
+  api_mental_models               met        c1
+ *technical_writing               met        c1 (c1 quality 2.94 candor 2.92)
+  where_people_get_stuck          not_shown  
+  agent_ia                        ask        ask: c1
+  curriculum                      met        c1, c2
+  measures_outcomes               not_shown  
+ *published_work                  not_shown   (not shareable: c1, c2)
+ *years_with_code                 met        8.7 evidenced, 0.0 more claimed, 0 undated
+
+held4_thorsby_fluff: review (evidence coverage 0.17; weight met 0.17, ask 0.48, not shown 0.35)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  c1                              verified       supports       0.98  0.91   0.98   0.02    0.03    0.02  named   
+  c2                              not_checkable  -                 -     -      -      -       -       -  -       
+  c3                              contradicted   contradicts    0.94  0.12   0.02   0.06    0.03    1.98  -       dates in passage
+  c1: provenance hints, not credit: nimbus.example: links no accounts
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c1
+  api_mental_models               met        c1
+ *technical_writing               ask        ask: c1 (c1 quality 0.04 candor 0.02)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: c1
+  measures_outcomes               not_shown  
+ *published_work                  met        c1
+ *years_with_code                 ask        0.0 evidenced, 0.0 more claimed, 1 undated
+
+find step: both option orders picked the same unit for 36 of 37 claims

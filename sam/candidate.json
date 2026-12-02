@@ -1,0 +1,731 @@
+{
+  "evidence": {
+    "siteline_llms": {
+      "url": "https://siteline.to/llms.txt",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/siteline_llms.txt",
+      "provenance": {
+        "type": "site",
+        "host": "siteline.to",
+        "links_to_accounts": []
+      }
+    },
+    "guidecheck_readme": {
+      "url": "https://github.com/snapsynapse/guidecheck",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/guidecheck_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/guidecheck",
+        "commit_authors": {
+          "snapsynapse": 123,
+          "dependabot[bot]": 7
+        },
+        "first_commit": "2026-05-22",
+        "last_commit": "2026-11-24",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 47
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-05-22",
+            "last": "2026-11-25"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/guidecheck/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "graceful_boundaries_readme": {
+      "url": "https://github.com/snapsynapse/graceful-boundaries",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/graceful_boundaries_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/graceful-boundaries",
+        "commit_authors": {
+          "snapsynapse": 93
+        },
+        "first_commit": "2026-03-21",
+        "last_commit": "2026-11-09",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 39
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-03-21",
+            "last": "2026-11-25"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/graceful-boundaries/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "counting_post": {
+      "url": "https://sam-rogers.com/counting-what-i-delegated-to-ai",
+      "kind": "artifact",
+      "retrieved": "2026-11-26",
+      "file": "evidence/counting_what_i_delegated_to_ai.md",
+      "disclosure": "The post is labeled AI-assisted by its author.",
+      "provenance": {
+        "type": "site",
+        "host": "sam-rogers.com",
+        "links_to_accounts": [
+          "github:snapsynapse"
+        ]
+      }
+    },
+    "kac_post": {
+      "url": "https://sam-rogers.com/knowledge-as-code",
+      "kind": "artifact",
+      "retrieved": "2026-11-26",
+      "file": "evidence/knowledge_as_code.md",
+      "disclosure": "The post is labeled AI-assisted by its author.",
+      "provenance": {
+        "type": "site",
+        "host": "sam-rogers.com",
+        "links_to_accounts": [
+          "github:snapsynapse"
+        ]
+      }
+    },
+    "facilitator_post": {
+      "url": "https://sam-rogers.com/facilitator-in-the-machine",
+      "kind": "artifact",
+      "retrieved": "2026-11-26",
+      "file": "evidence/facilitator_in_the_machine.md",
+      "disclosure": "The post is labeled AI-assisted by its author.",
+      "provenance": {
+        "type": "site",
+        "host": "sam-rogers.com",
+        "links_to_accounts": [
+          "github:snapsynapse"
+        ]
+      }
+    },
+    "sam_resume": {
+      "url": "https://resume.sam-rogers.com/resume.txt",
+      "kind": "self_report",
+      "retrieved": "2026-11-24",
+      "file": "evidence/resume.txt"
+    },
+    "chat_souffle_repo": {
+      "url": "https://github.com/doughahn/chat-souffle",
+      "kind": "third_party",
+      "retrieved": "2026-11-24",
+      "file": "evidence/chat_souffle_readme.md",
+      "note": "Repository created 2023-03-21, last pushed 2023-04-26 (GitHub API). The README does not name contributors."
+    },
+    "ai_incident_law_readme": {
+      "url": "https://github.com/snapsynapse/ai-incident-law",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/ai_incident_law_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/ai-incident-law",
+        "commit_authors": {
+          "snapsynapse": 168,
+          "codex": 3
+        },
+        "first_commit": "2026-04-24",
+        "last_commit": "2026-11-22",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 33
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-04-24",
+            "last": "2026-11-25"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/ai-incident-law/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "ai_tool_watch_readme": {
+      "url": "https://github.com/snapsynapse/ai-tool-watch",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/ai_tool_watch_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/ai-tool-watch",
+        "commit_authors": {
+          "github-actions[bot]": 248,
+          "snapsynapse": 234,
+          "claude": 29,
+          "actions-user": 1
+        },
+        "first_commit": "2026-01-20",
+        "last_commit": "2026-11-20",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 35,
+          "claude": 4
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-01-20",
+            "last": "2026-10-12"
+          },
+          "claude": {
+            "first": "2026-01-29",
+            "last": "2026-02-07"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/ai-tool-watch/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "aidr_readme": {
+      "url": "https://github.com/snapsynapse/aidr",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/aidr_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/aidr",
+        "commit_authors": {
+          "snapsynapse": 40
+        },
+        "first_commit": "2026-07-02",
+        "last_commit": "2026-11-09",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 13
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-07-02",
+            "last": "2026-11-09"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/aidr/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "delegated_watch_readme": {
+      "url": "https://github.com/snapsynapse/delegated-watch",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/delegated_watch_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/delegated-watch",
+        "commit_authors": {
+          "snapsynapse": 99
+        },
+        "first_commit": "2026-09-22",
+        "last_commit": "2026-11-23",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 38
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-09-22",
+            "last": "2026-11-25"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/delegated-watch/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "hardguard25_readme": {
+      "url": "https://github.com/snapsynapse/hardguard25",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/hardguard25_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/hardguard25",
+        "commit_authors": {
+          "snapsynapse": 73,
+          "dependabot[bot]": 7
+        },
+        "first_commit": "2026-03-04",
+        "last_commit": "2026-11-23",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 33
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-03-04",
+            "last": "2026-11-23"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/hardguard25/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "harnessie_readme": {
+      "url": "https://github.com/snapsynapse/harnessie",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/harnessie_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/harnessie",
+        "commit_authors": {
+          "snapsynapse": 290,
+          "dependabot[bot]": 12
+        },
+        "first_commit": "2026-07-06",
+        "last_commit": "2026-11-19",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 52
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-07-06",
+            "last": "2026-11-19"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/harnessie/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "knowledge_as_code_template_readme": {
+      "url": "https://github.com/snapsynapse/knowledge-as-code-template",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/knowledge_as_code_template_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/knowledge-as-code-template",
+        "commit_authors": {
+          "snapsynapse": 61
+        },
+        "first_commit": "2026-03-25",
+        "last_commit": "2026-10-10",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 21
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-03-25",
+            "last": "2026-09-05"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/knowledge-as-code-template/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "skill_provenance_readme": {
+      "url": "https://github.com/snapsynapse/skill-provenance",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/skill_provenance_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/skill-provenance",
+        "commit_authors": {
+          "snapsynapse": 98,
+          "dependabot[bot]": 1
+        },
+        "first_commit": "2026-02-11",
+        "last_commit": "2026-11-23",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 49
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-02-11",
+            "last": "2026-11-23"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/skill-provenance/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "turnfile_readme": {
+      "url": "https://github.com/snapsynapse/turnfile",
+      "kind": "artifact",
+      "retrieved": "2026-11-24",
+      "file": "evidence/turnfile_readme.md",
+      "provenance": {
+        "type": "repo",
+        "repo": "snapsynapse/turnfile",
+        "commit_authors": {
+          "snapsynapse": 189
+        },
+        "first_commit": "2026-02-08",
+        "last_commit": "2026-11-09",
+        "file_path": "README.md",
+        "file_commit_authors": {
+          "snapsynapse": 31
+        },
+        "file_commit_windows": {
+          "snapsynapse": {
+            "first": "2026-02-08",
+            "last": "2026-10-11"
+          }
+        },
+        "file_commits_source": "https://api.github.com/repos/snapsynapse/turnfile/commits?path=README.md&per_page=100",
+        "file_commits_retrieved": "2026-11-25"
+      }
+    },
+    "now_2020_06": {
+      "url": "https://sam-rogers.com/2020-06",
+      "kind": "artifact",
+      "retrieved": "2026-12-01",
+      "file": "evidence/sam_rogers_now_2020-06.txt",
+      "note": "Dated first-person Now page on the author's site, rendered article text.",
+      "provenance": {
+        "type": "site",
+        "host": "sam-rogers.com",
+        "links_to_accounts": [
+          "github:snapsynapse"
+        ]
+      }
+    },
+    "now_2020_09": {
+      "url": "https://sam-rogers.com/2020-09",
+      "kind": "artifact",
+      "retrieved": "2026-12-01",
+      "file": "evidence/sam_rogers_now_2020-09.txt",
+      "note": "Dated first-person Now page on the author's site, rendered article text.",
+      "provenance": {
+        "type": "site",
+        "host": "sam-rogers.com",
+        "links_to_accounts": [
+          "github:snapsynapse"
+        ]
+      }
+    },
+    "harnessie_site": {
+      "url": "https://harnessie.com/",
+      "kind": "artifact",
+      "retrieved": "2026-12-01",
+      "file": "evidence/harnessie_site.txt",
+      "provenance": {
+        "type": "site",
+        "host": "harnessie.com",
+        "links_to_accounts": [
+          "github:snapsynapse"
+        ]
+      }
+    },
+    "prompterkit_site": {
+      "url": "https://prompterkit.app/",
+      "kind": "artifact",
+      "retrieved": "2026-12-01",
+      "file": "evidence/prompterkit_site.txt",
+      "note": "Archived project; the page is bylined By Sam Rogers, Snap Synapse, published April 19, 2026.",
+      "provenance": {
+        "type": "site",
+        "host": "prompterkit.app",
+        "links_to_accounts": [
+          "github:snapsynapse"
+        ]
+      }
+    },
+    "linkedin_rec_hahn_2023": {
+      "url": "https://www.linkedin.com/in/samrogers/details/recommendations/",
+      "kind": "third_party",
+      "retrieved": "2026-12-01",
+      "file": "evidence/linkedin_rec_hahn_2023.txt",
+      "note": "Public LinkedIn recommendation, dated April 26, 2023. Kept out of the public cookbook package."
+    },
+    "linkedin_rec_lynch_2013": {
+      "url": "https://www.linkedin.com/in/samrogers/details/recommendations/",
+      "kind": "third_party",
+      "retrieved": "2026-12-01",
+      "file": "evidence/linkedin_rec_lynch_2013.txt",
+      "note": "Public LinkedIn recommendation from a client, dated February 18, 2013. Kept out of the public cookbook package."
+    },
+    "snapsynapse_testimonial_horwitz": {
+      "url": "https://snapsynapse.com/about/testimonials/",
+      "kind": "third_party",
+      "retrieved": "2026-12-01",
+      "file": "evidence/snapsynapse_testimonial_horwitz.txt",
+      "note": "A named client testimonial hosted on the candidate's own company site."
+    }
+  },
+  "candidates": [
+    {
+      "id": "sam_rogers",
+      "name": "Sam Rogers",
+      "synthetic": false,
+      "claims": [
+        {
+          "id": "siteline_agent_docs",
+          "claim": "Built Siteline, a public scanner that grades how ready a website is for AI agents, and publishes its own documentation as an llms.txt index for agents.",
+          "evidence": "siteline_llms",
+          "quote": "Siteline makes the agentic web scoreable, one public website at a time.",
+          "start": "2026-03",
+          "end": "2026-11"
+        },
+        {
+          "id": "guidecheck_worked_example",
+          "claim": "Wrote the GuideCheck documentation, which opens by walking through a real guide that the verifier rejects and explains why it was rejected.",
+          "evidence": "guidecheck_readme",
+          "quote": "Here is a guide rejected because an action invokes repository code outside the bounded instruction surface.",
+          "start": "2026-05",
+          "end": "2026-11"
+        },
+        {
+          "id": "graceful_boundaries_spec",
+          "claim": "Wrote Graceful Boundaries, a specification and checker for how an API tells people and AI agents about its limits.",
+          "evidence": "graceful_boundaries_readme",
+          "quote": "Graceful Boundaries grades those responses and names the smallest fix.",
+          "start": "2026-03",
+          "end": "2026-11"
+        },
+        {
+          "id": "usage_unknown_not_zero",
+          "claim": "Measured a year of his own AI usage across providers and published the method, marking missing data as unknown instead of counting it as zero.",
+          "evidence": "counting_post",
+          "quote": "So the record refuses to write a zero unless it measured a zero.",
+          "start": "2026-07",
+          "end": "2026-11"
+        },
+        {
+          "id": "knowledge_as_code_writeup",
+          "claim": "Published a write-up of the Knowledge-as-Code pattern, drawn from building AI Tool Watch, where four AI models cross-check every tracked data point.",
+          "evidence": "kac_post",
+          "quote": "Every Sunday, a four-model verification cascade runs.",
+          "start": "2026-03",
+          "end": "2026-11"
+        },
+        {
+          "id": "acceptance_before_work",
+          "claim": "Published an account of his AI-assisted development method: separate author and verifier models, acceptance checks stated before the work starts, and mechanical evidence such as exit codes and hashes as the proof.",
+          "evidence": "facilitator_post",
+          "quote": "The acceptance check gets stated before the work starts.",
+          "start": "2026-08",
+          "end": "2026-11"
+        },
+        {
+          "id": "youtube_certified",
+          "claim": "Built and led the first YouTube Certified Online Training Program at Google.",
+          "evidence": "sam_resume",
+          "quote": "Built and led the first YouTube Certified Online Training Program at Google",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "client_technical_docs",
+          "claim": "Wrote technical documentation for client engagements, including documentation for the YouTube API and for StrongLoop, totaling more than three years.",
+          "evidence": null,
+          "quote": null,
+          "start": null,
+          "end": null,
+          "claimed_months": 37,
+          "claimed_months_note": "Added 2026-11-24 at Sam's request, relayed by the coordinating agent: '3+ years' across Snap Synapse engagements, self-reported, no public artifact, no per-engagement months. 37 means more than three years. Counted toward claimed months only, never evidenced. start and end stay null.",
+          "period": "Engagements between 2004 and 2026. Months of documentation work not stated, so none are counted."
+        },
+        {
+          "id": "jev_experiments",
+          "claim": "Ran three experiments on Jev 1.13.0 in September 2026 with pass criteria fixed before each run. Two failed and one passed.",
+          "evidence": null,
+          "quote": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "chat_souffle_2023",
+          "claim": "Co-authored Chat Souffle, a 2023 learning workflow that had people use ChatGPT in a structured way and collected xAPI data on the results.",
+          "evidence": "chat_souffle_repo",
+          "quote": "The project aims to get using ChatGPT in a structured way, while collecting anonymized data about their sentiments to AI.",
+          "start": "2023-03",
+          "end": "2023-04"
+        },
+        {
+          "id": "ai_incident_law_assistant_guide",
+          "claim": "Published an assistant guide for AI agents on the AI Incident Law site, covering bounded maintainer and query workflows.",
+          "evidence": "ai_incident_law_readme",
+          "quote": "for bounded maintainer and query workflows.",
+          "start": "2026-04",
+          "end": "2026-11"
+        },
+        {
+          "id": "hardguard25_agent_docs",
+          "claim": "Published agent-facing documentation for HardGuard25: an llms.txt briefing, an agents.json file that describes fit and non-fit cases, and a plain-text assistant guide for implementing it.",
+          "evidence": "hardguard25_readme",
+          "quote": "is the canonical standalone text briefing.",
+          "start": "2026-03",
+          "end": "2026-11"
+        },
+        {
+          "id": "harnessie_docs_set",
+          "claim": "Wrote the Harnessie documentation set, including a quickstart for people who have never cloned a repository or written YAML, a five-minute getting-started path, and a complete user guide.",
+          "evidence": "harnessie_readme",
+          "quote": "the gentlest path for someone who has never cloned a repo or written YAML, assuming no git or shell fluency, with a glossary and an honest Windows/WSL2 page.",
+          "start": "2026-07",
+          "end": "2026-11"
+        },
+        {
+          "id": "aidr_worked_record",
+          "claim": "Wrote the AIDR README so that it opens with an excerpt from a real completed decision record and a table of what a reader can recover from it.",
+          "evidence": "aidr_readme",
+          "quote": "Here is a completed record about where to keep a shared agent skill.",
+          "start": "2026-07",
+          "end": "2026-11"
+        },
+        {
+          "id": "delegated_watch_worked_receipt",
+          "claim": "Wrote the Delegated.watch README around a synthetic worked example: one receipt from a test fixture and the daily row the importer writes from it.",
+          "evidence": "delegated_watch_readme",
+          "quote": "A receipt is one source's counters for one day, written by an extractor or a capture tool after scrubbing.",
+          "start": "2026-09",
+          "end": "2026-11"
+        },
+        {
+          "id": "kac_template_agent_files",
+          "claim": "Built a generator for reference sites that produces an llms.txt file, an agents.json file, and a JSON API for agents alongside the HTML site.",
+          "evidence": "knowledge_as_code_template_readme",
+          "quote": "Generated sites include machine-readable discovery files:",
+          "start": "2026-03",
+          "end": "2026-10"
+        },
+        {
+          "id": "ai_tool_watch_reference",
+          "claim": "Built AI Tool Watch, a plain-English reference to AI tool capabilities and plan limits, published for people as a website and for agents as a JSON API and an MCP server.",
+          "evidence": "ai_tool_watch_readme",
+          "quote": "Browse the site, query the JSON API, or connect an agent via MCP.",
+          "start": "2026-01",
+          "end": "2026-11"
+        },
+        {
+          "id": "skill_provenance_walkthrough",
+          "claim": "Wrote the Skill Provenance user guide, which includes a step-by-step bootstrap walkthrough with a worked example and a troubleshooting section.",
+          "evidence": "skill_provenance_readme",
+          "quote": "Step-by-step bootstrap walkthrough with a worked example",
+          "start": "2026-02",
+          "end": "2026-11"
+        },
+        {
+          "id": "turnfile_agent_skills",
+          "claim": "Turnfile ships a self-contained skill file for each agent (Claude, Codex, and Gemini) that serves as that agent's protocol execution guide.",
+          "evidence": "turnfile_readme",
+          "quote": "Each agent maintains a self-contained skill file encoding the full protocol workflow (PRD-012).",
+          "start": "2026-02",
+          "end": "2026-11"
+        },
+        {
+          "id": "capital_one_elearning_developer",
+          "claim": "As E-learning Developer and Lead LMS Administrator at GreenPoint Mortgage and North Fork Bank (now Capital One), maintained the company's internal websites, modified code in its learning management and content delivery systems, and hand-coded an internal ASP and PHP content management system that linked training to product changes.",
+          "evidence": null,
+          "quote": null,
+          "start": "2001-01",
+          "end": "2007-12",
+          "date_precision": "year"
+        },
+        {
+          "id": "eug_web_infrastructure",
+          "claim": "As Director of Marketing for Energy Utility Group, an Austin energy broker, migrated the company's website and built the API, JSON and JavaScript infrastructure that let it sell green power with commercial pricing into the residential market.",
+          "evidence": "now_2020_06",
+          "quote": "I ended up migrating their website then building out the infrastructure to support new opportunities for them to sell green power with commercial pricing into the residential market.",
+          "start": "2020-04",
+          "end": "2020-10"
+        },
+        {
+          "id": "eug_price_tool",
+          "claim": "Built and launched Energy Utility Group's partner-facing price comparison tool for green energy plans in Texas's deregulated energy market.",
+          "evidence": "now_2020_09",
+          "quote": "our price comparison tool finally launched!",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "runbuggy_knowledgebase",
+          "claim": "Wrote RunBuggy's customer-facing knowledgebase, the self-serve support documentation for its car-transport app and website.",
+          "evidence": "now_2020_06",
+          "quote": "to produce their customer-facing knowledgebase",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "wordpress_client_development",
+          "claim": "Built WordPress websites and tools inside them for several clients over many years, in HTML, CSS, JavaScript and PHP.",
+          "evidence": null,
+          "quote": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "youtube_api_analytics",
+          "claim": "Worked on the YouTube API and advanced data analytics for about six months of a YouTube engagement with Google.",
+          "evidence": null,
+          "quote": null,
+          "start": null,
+          "end": null,
+          "claimed_months": 6
+        },
+        {
+          "id": "convatec_dms_lms_integration_code",
+          "claim": "Worked deep in the code of Convatec's international DMS-to-LMS integration as Global Learning Technology and Analytics Manager.",
+          "evidence": null,
+          "quote": null,
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "harnessie_failed_check",
+          "claim": "Built Harnessie, whose documentation shows a verification report that failed closed with exit code 1, and defines a contract where a failed check is fixed by correcting the artifact while keeping the original check.",
+          "evidence": "harnessie_readme",
+          "quote": "Inspect the proof and correct the artifact, keeping the original check",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "harnessie_site_credit",
+          "claim": "Created Harnessie, an AI harness whose controls fail closed and whose deterministic checks run before any model judgment.",
+          "evidence": "harnessie_site",
+          "quote": "A Snap Synapse project by Sam Rogers",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "prompterkit_troubleshooting",
+          "claim": "Wrote PrompterKit's troubleshooting guide for non-developer creators, which starts from the errors people actually hit when launching it and names the fix for each.",
+          "evidence": "prompterkit_site",
+          "quote": "If the launch command does not work, one of these is usually why.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "chat_souffle_team_credit",
+          "claim": "Was part of the Learning Guild xAPI cohort team that built the Chat Souffle learning experience in under eight weeks in 2023.",
+          "evidence": "linkedin_rec_hahn_2023",
+          "quote": "I worked with him in the Learning Guild's xAPI cohort, where we built a complete learning experience in under 8 weeks.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "client_interfaces_for_less_adept",
+          "claim": "For a small consulting client, automated inefficient processes and built user-friendly interfaces for staff who were less technical, then trained them on the tools.",
+          "evidence": "linkedin_rec_lynch_2013",
+          "quote": "he created user friendly interfaces for those of us who were less adept",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "convatec_assessment_data",
+          "claim": "At Convatec, used assessment and data analysis to improve learning processes and show business impact, according to the company's Global L&D Director.",
+          "evidence": "snapsynapse_testimonial_horwitz",
+          "quote": "The rigorous approach to assessment and data analysis helped us improve processes",
+          "start": null,
+          "end": null
+        }
+      ],
+      "accounts": {
+        "github": [
+          "snapsynapse"
+        ]
+      }
+    }
+  ]
+}

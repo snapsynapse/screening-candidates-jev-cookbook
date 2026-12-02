@@ -1,0 +1,10 @@
+{
+  "written": "2026-11-26, by the orchestrating session, after held-out set 4 and before any code for this change",
+  "approved_by": "Sam, 2026-11-26: 'Fix ongoing roles'",
+  "why": "Set 4's writer gave current roles a start date and a null end, meaning 'to present'. The screen read a null end as one month. Five of six expected advances stalled on years_with_code at 0.1 to 0.2 evidenced years.",
+  "change": {
+    "C10_open_ended_roles": "A claim with a valid start and a null end is ongoing. Its interval runs from start to AS_OF (2026-11-25), inclusive by month, counted in code. A start after AS_OF is date_invalid. The interval counts as evidenced only when both hold: the start's month and year (or year, for date_precision year) appear in the passage, matched in code as C2 already does, and a Noul on the passage, 'Does passage describe this work by candidate as current or ongoing?', reaches YES. Otherwise the interval counts as claimed. A claim with neither start nor end stays undated, as now."
+  },
+  "unchanged": "Everything else in change 4 and its amendment, every threshold, weight, must flag, subject, quality level and question wording.",
+  "what_counts": "No fresh blind set exists for this change: set 4 has been seen. Set 4 and sets 1 to 3, the red-team cases and candidates.json are rerun as regression checks, reported as such. The page says this change was made after seeing set 4 and was not tested fresh. A second outside red-team pass is the fresh test."
+}

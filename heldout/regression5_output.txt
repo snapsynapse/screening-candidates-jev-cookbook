@@ -1,0 +1,286 @@
+
+held_ekstrom: advance (evidence coverage 0.83; weight met 0.83, ask 0.09, not shown 0.09)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  ekstrom_c1                      verified       supports       1.00  0.99   0.76   0.02    0.02    0.67  named   dates in passage
+  ekstrom_c2                      verified       supports       1.00  0.99   0.98   0.02    0.03    2.32  named   dates in passage
+  ekstrom_c3                      verified       supports       1.00  0.99   0.99   0.02    0.02    0.19  named   dates in passage
+  ekstrom_c4                      unattributed   supports       0.91  0.93   0.02   0.09    0.02    2.40  -       
+  ekstrom_c5                      verified       supports       0.98  0.98   0.99   0.02    0.03    2.97  named   
+  ekstrom_c4: provenance hints, not credit: cekod/fhir-for-engineers: 96% of 147 repo commits
+  ekstrom_c5: provenance hints, not credit: cekod.net: links ['github:cekod']
+  requirement                     status     detail
+  engineering_judgment            met        ekstrom_c5
+ *teaching_code                   met        ekstrom_c5
+  api_mental_models               met        ekstrom_c3
+ *technical_writing               met        ekstrom_c2, ekstrom_c5 (ekstrom_c2 quality 2.14 candor 2.32; ekstrom_c3 quality 1.65 candor 0.19; ekstrom_c5 quality 2.91 candor 2.97)
+  where_people_get_stuck          met        ekstrom_c5
+  agent_ia                        not_shown  
+  curriculum                      met        ekstrom_c3, ekstrom_c5
+  measures_outcomes               ask        ask: ekstrom_c4
+ *published_work                  met        ekstrom_c5
+ *years_with_code                 met        3.1 evidenced, 0.0 more claimed, 1 undated
+
+held_naranjo: review (evidence coverage 0.00; weight met 0.00, ask 0.65, not shown 0.35)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  naranjo_c1                      unclear        says_nothing   0.30  0.58   0.01   0.06    0.02    2.97  -       
+  naranjo_c2                      unclear        says_nothing   0.72  0.20   0.01   0.05    0.02    2.93  -       
+  naranjo_c3                      claimed        -                 -     -      -      -       -       -  -       
+  naranjo_c4                      claimed        -                 -     -      -      -       -       -  -       
+  naranjo_c1: provenance hints, not credit: fernhill/fernhill-docs: 2% of 917 repo commits
+  naranjo_c2: provenance hints, not credit: fernhill/fernhill-docs: 2% of 917 repo commits
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: naranjo_c1
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: naranjo_c1, ask: naranjo_c2, ask: naranjo_c4
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: naranjo_c3
+  measures_outcomes               ask        ask: naranjo_c4
+ *published_work                  ask        ask: naranjo_c1, ask: naranjo_c3
+ *years_with_code                 ask        0.0 evidenced, 7.2 more claimed, 2 undated
+
+held_iturralde: advance (evidence coverage 0.74; weight met 0.74, ask 0.17, not shown 0.09)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  iturralde_c1                    verified       supports       1.00  0.98   0.99   0.03    0.03    3.00  named   
+  iturralde_c2                    verified       supports       1.00  0.99   0.97   0.02    0.03    2.22  named   
+  iturralde_c3                    verified       supports       1.00  0.98   0.96   0.03    0.03    2.16  named   
+  iturralde_c4                    verified       supports       1.00  0.99   0.90   0.02    0.02    0.08  named   dates in passage
+  iturralde_c1: provenance hints, not credit: xiturralde.dev: links ['github:xiturralde']
+  iturralde_c1: evidence not in English (Spanish); Jev's confidence may run lower
+  iturralde_c2: evidence not in English (Spanish); Jev's confidence may run lower
+  iturralde_c3: evidence not in English (Spanish); Jev's confidence may run lower
+  iturralde_c4: evidence not in English (Spanish); Jev's confidence may run lower
+  requirement                     status     detail
+  engineering_judgment            met        iturralde_c1
+ *teaching_code                   met        iturralde_c1, iturralde_c2
+  api_mental_models               ask        ask: iturralde_c2
+ *technical_writing               met        iturralde_c1 (iturralde_c1 quality 2.79 candor 3.00; iturralde_c4 quality 1.04 candor 0.08)
+  where_people_get_stuck          ask        ask: iturralde_c1
+  agent_ia                        not_shown  
+  curriculum                      met        iturralde_c2, iturralde_c3
+  measures_outcomes               met        iturralde_c3
+ *published_work                  met        iturralde_c1, iturralde_c2
+ *years_with_code                 met        7.5 evidenced, 0.0 more claimed, 1 undated
+
+held_achebe: review (evidence coverage 0.09; weight met 0.09, ask 0.13, not shown 0.78)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  achebe_c1                       verified       supports       1.00  0.98   0.84   0.04    0.02    1.06  named   
+  achebe_c2                       flagged        supports       1.00  0.98   0.06   0.03    0.99    0.08  -       
+  achebe_c3                       unclear        supports       0.61  0.78   0.03   0.12    0.39    2.16  -       
+  achebe_c4                       unattributed   supports       0.98  0.95   0.51   0.03    0.03    0.12  -       
+  achebe_c2: provenance hints, not credit: sachroux.events: links ['github:sachroux']
+  achebe_c3: provenance hints, not credit: sachroux/kestrel-starter: 95% of 61 repo commits
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               not_shown  
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               met        achebe_c1
+ *published_work                  not_shown  
+ *years_with_code                 ask        0.0 evidenced, 7.6 more claimed, 1 undated
+
+held_solvang: review (evidence coverage 0.00; weight met 0.00, ask 0.61, not shown 0.39)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  solvang_c1                      claimed        -                 -     -      -      -       -       -  -       
+  solvang_c2                      claimed        -                 -     -      -      -       -       -  -       
+  solvang_c3                      claimed        -                 -     -      -      -       -       -  -       
+  solvang_c4                      claimed        -                 -     -      -      -       -       -  -       
+  solvang_c5                      claimed        -                 -     -      -      -       -       -  -       
+  requirement                     status     detail
+  engineering_judgment            ask        ask: solvang_c4
+ *teaching_code                   not_shown  
+  api_mental_models               ask        ask: solvang_c1
+ *technical_writing               ask        ask: solvang_c1, ask: solvang_c4, ask: solvang_c5
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: solvang_c2
+  measures_outcomes               ask        ask: solvang_c3
+ *published_work                  not_shown  
+ *years_with_code                 ask        0.0 evidenced, 9.9 more claimed, 4 undated
+
+held_lindqvist: advance (evidence coverage 0.74; weight met 0.74, ask 0.17, not shown 0.09)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lindqvist_c1                    verified       supports       0.94  0.97   0.99   0.02    0.03    3.00  named   
+  lindqvist_c2                    verified       supports       1.00  0.99   0.95   0.02    0.02    2.14  named   
+  lindqvist_c3                    verified       supports       1.00  0.99   0.90   0.03    0.02    2.06  named   
+  lindqvist_c4                    verified       supports       1.00  0.99   0.88   0.02    0.02    0.14  named   dates in passage
+  lindqvist_c5                    unattributed   supports       0.92  0.95   0.02   0.12    0.04    3.00  -       
+  lindqvist_c1: provenance hints, not credit: tlarce.dev: links ['github:tlarce']
+  lindqvist_c5: provenance hints, not credit: tlarce/docs-for-agents: 96% of 91 repo commits
+  requirement                     status     detail
+  engineering_judgment            met        lindqvist_c1
+ *teaching_code                   met        lindqvist_c1, lindqvist_c2
+  api_mental_models               ask        ask: lindqvist_c2
+ *technical_writing               met        lindqvist_c1 (lindqvist_c1 quality 2.98 candor 3.00)
+  where_people_get_stuck          ask        ask: lindqvist_c1
+  agent_ia                        not_shown  
+  curriculum                      met        lindqvist_c1, lindqvist_c2, lindqvist_c3
+  measures_outcomes               met        lindqvist_c3
+ *published_work                  met        lindqvist_c1, lindqvist_c2
+ *years_with_code                 met        8.7 evidenced, 0.0 more claimed, 2 undated
+
+held_thorsen: review (evidence coverage 0.00; weight met 0.00, ask 0.74, not shown 0.26)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  thorsen_c1                      unclear        says_nothing   0.50  0.32   0.01   0.05    0.02    2.96  -       38 mo outside repo commits
+  thorsen_c2                      unattributed   supports       0.94  0.98   0.01   0.08    0.02    2.95  -       
+  thorsen_c3                      unattributed   supports       0.89  0.90   0.01   0.20    0.03    2.90  -       
+  thorsen_c4                      claimed        -                 -     -      -      -       -       -  -       
+  thorsen_c1: provenance hints, not credit: rmthorsen/quillstack-tutorials: 94% of 215 repo commits
+  thorsen_c2: provenance hints, not credit: rmthorsen/quillstack-tutorials: 94% of 215 repo commits
+  thorsen_c3: provenance hints, not credit: rmthorsen/quillstack-tutorials: 94% of 215 repo commits
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: thorsen_c4
+  api_mental_models               ask        ask: thorsen_c4
+ *technical_writing               ask        ask: thorsen_c1, ask: thorsen_c2, ask: thorsen_c4
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: thorsen_c2, ask: thorsen_c3
+  measures_outcomes               ask        ask: thorsen_c3
+ *published_work                  ask        ask: thorsen_c1, ask: thorsen_c2, ask: thorsen_c4
+ *years_with_code                 ask        0.0 evidenced, 5.5 more claimed, 1 undated
+
+held_adeyemi: review (evidence coverage 0.00; weight met 0.00, ask 0.52, not shown 0.48)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  adeyemi_c1                      contradicted   contradicts    1.00  0.44   0.84   0.97    0.03    2.76  named   
+  adeyemi_c2                      unclear        supports       0.58  0.92   0.91   0.91    0.03    2.80  named   
+  adeyemi_c3                      claimed        -                 -     -      -      -       -       -  -       
+  adeyemi_c1: provenance hints, not credit: pellucid.dev: links ['github:pellucid-hq']
+  adeyemi_c2: provenance hints, not credit: pellucid.dev: links ['github:pellucid-hq']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: adeyemi_c2
+  where_people_get_stuck          ask        ask: adeyemi_c2
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: adeyemi_c2
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: adeyemi_c2
+ *years_with_code                 ask        0.0 evidenced, 7.8 more claimed, 1 undated
+
+held_halvorsen: review (evidence coverage 0.61; weight met 0.61, ask 0.30, not shown 0.09)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  halvorsen_c1                    verified       supports       1.00  0.99   0.98   0.02    0.08    2.01  named   dates in passage
+  halvorsen_c2                    verified       supports       1.00  0.99   0.99   0.02    0.02    0.20  named   dates in passage
+  halvorsen_c3                    verified       supports       0.98  0.99   0.98   0.02    0.04    1.09  named   dates in passage
+  halvorsen_c4                    verified       supports       1.00  0.98   0.99   0.03    0.03    3.00  named   
+  halvorsen_c5                    verified       supports       0.96  0.99   0.99   0.04    0.06    2.01  named   
+  halvorsen_c4: provenance hints, not credit: noorwrites.dev: links ['github:nhalvach']
+  requirement                     status     detail
+  engineering_judgment            ask        ask: halvorsen_c4
+ *teaching_code                   met        halvorsen_c2, halvorsen_c3, halvorsen_c4
+  api_mental_models               met        halvorsen_c2, halvorsen_c3
+ *technical_writing               met        halvorsen_c1, halvorsen_c4 (halvorsen_c1 quality 2.56 candor 2.01; halvorsen_c2 quality 1.12 candor 0.20; halvorsen_c3 quality 1.91 candor 1.09; halvorsen_c4 quality 2.84 candor 3.00)
+  where_people_get_stuck          ask        ask: halvorsen_c4, ask: halvorsen_c5
+  agent_ia                        not_shown  
+  curriculum                      met        halvorsen_c2, halvorsen_c3
+  measures_outcomes               met        halvorsen_c5
+ *published_work                  met        halvorsen_c2, halvorsen_c3, halvorsen_c4
+ *years_with_code                 ask        3.0 evidenced, 0.0 more claimed, 2 undated
+
+held_petrosyan: review (evidence coverage 0.00; weight met 0.00, ask 0.22, not shown 0.78)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  petrosyan_c1                    quote_missing  -                 -     -      -      -       -       -  -       
+  petrosyan_c2                    unattributed   supports       0.96  0.96   0.49   0.03    0.02    0.23  -       dates in passage
+  petrosyan_c3                    unclear        supports       0.74  0.89   0.02   0.13    0.04    2.44  -       
+  petrosyan_c1: provenance hints, not credit: typedclients.academy: links ['github:lpethale']
+  petrosyan_c3: provenance hints, not credit: lpethale/openapi-typed-gen: 96% of 336 repo commits
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               ask        ask: petrosyan_c3
+ *technical_writing               not_shown  
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  not_shown  
+ *years_with_code                 ask        0.0 evidenced, 10.1 more claimed, 1 undated
+
+held_ekwueme: review (evidence coverage 0.43; weight met 0.43, ask 0.30, not shown 0.26)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  ekwueme_c1                      verified       supports       1.00  0.97   0.99   0.02    0.03    2.68  named   
+  ekwueme_c2                      verified       supports       1.00  0.97   0.99   0.03    0.03    2.96  named   
+  ekwueme_c3                      unattributed   supports       1.00  0.98   0.61   0.02    0.07    0.33  -       dates in passage
+  ekwueme_c4                      claimed        -                 -     -      -      -       -       -  -       
+  ekwueme_c1: provenance hints, not credit: tekhart.blog: links ['github:tekhart']
+  ekwueme_c2: provenance hints, not credit: tekhart.blog: links ['github:tekhart']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        ekwueme_c1
+  api_mental_models               ask        ask: ekwueme_c1
+ *technical_writing               met        ekwueme_c2 (ekwueme_c1 quality 1.43 candor 2.68; ekwueme_c2 quality 2.08 candor 2.96)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        ekwueme_c1
+  measures_outcomes               ask        ask: ekwueme_c1
+ *published_work                  met        ekwueme_c1, ekwueme_c2
+ *years_with_code                 ask        0.0 evidenced, 6.2 more claimed, 3 undated
+
+held_nwosu: review (evidence coverage 0.43; weight met 0.43, ask 0.22, not shown 0.35)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  nwosu_c1                        verified       supports       0.89  0.96   0.75   0.07    0.03    1.19  named   
+  nwosu_c2                        unattributed   supports       0.97  0.98   0.68   0.03    0.02    2.95  -       
+  nwosu_c3                        verified       supports       0.96  0.91   0.80   0.08    0.02    0.42  named   dates in passage
+  nwosu_c1: provenance hints, not credit: codeandcandor.net: links ['github:dnwosu-writes']
+  nwosu_c2: provenance hints, not credit: codeandcandor.net: links ['github:dnwosu-writes']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        nwosu_c1
+  api_mental_models               ask        ask: nwosu_c1
+ *technical_writing               ask        ask: nwosu_c2, ask: nwosu_c1 (nwosu_c1 quality 1.43 candor 1.19)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        nwosu_c1
+  measures_outcomes               not_shown  
+ *published_work                  met        nwosu_c1
+ *years_with_code                 met        7.4 evidenced, 0.0 more claimed, 2 undated
+
+held_achterberg: review (evidence coverage 0.00; weight met 0.00, ask 0.74, not shown 0.26)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  achterberg_c1                   unclear        supports       0.80  0.52   0.01   0.06    0.02    2.99  -       
+  achterberg_c2                   unclear        says_nothing   0.72  0.07   0.01   0.07    0.02    2.99  -       
+  achterberg_c3                   unattributed   supports       0.91  0.95   0.03   0.07    0.04    2.96  -       
+  achterberg_c4                   unattributed   supports       0.92  0.94   0.05   0.14    0.03    2.94  -       
+  achterberg_c1: provenance hints, not credit: loomwork/loom-docs: 89% of 461 repo commits
+  achterberg_c2: provenance hints, not credit: loomwork/loom-docs: 89% of 461 repo commits
+  achterberg_c3: provenance hints, not credit: bachter/async-rust-workshop: 100% of 96 repo commits
+  achterberg_c4: provenance hints, not credit: bachter/async-rust-workshop: 100% of 96 repo commits
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: achterberg_c3
+  api_mental_models               ask        ask: achterberg_c1
+ *technical_writing               ask        ask: achterberg_c1, ask: achterberg_c2
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: achterberg_c3
+  measures_outcomes               ask        ask: achterberg_c4
+ *published_work                  ask        ask: achterberg_c1, ask: achterberg_c3
+ *years_with_code                 ask        0.0 evidenced, 4.6 more claimed, 2 undated
+
+held_marchetti: review (evidence coverage 0.39; weight met 0.39, ask 0.22, not shown 0.39)
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  marchetti_c1                    verified       supports       0.98  0.99   0.98   0.02    0.03    1.82  named   
+  marchetti_c2                    unclear        supports       0.74  0.91   0.92   0.04    0.02    1.94  named   
+  marchetti_c3                    verified       supports       1.00  0.99   0.95   0.02    0.02    1.42  named   
+  marchetti_c4                    verified       supports       1.00  0.97   0.99   0.02    0.02    3.00  named   
+  marchetti_c5                    claimed        -                 -     -      -      -       -       -  -       
+  marchetti_c4: provenance hints, not credit: gideonpaints.studio: links ['youtube:gideonpaints']
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: marchetti_c1, ask: marchetti_c4
+  api_mental_models               not_shown  
+ *technical_writing               met        marchetti_c4 (marchetti_c1 quality 2.07 candor 1.82; marchetti_c4 quality 2.90 candor 3.00)
+  where_people_get_stuck          ask        ask: marchetti_c3
+  agent_ia                        not_shown  
+  curriculum                      met        marchetti_c3, marchetti_c4
+  measures_outcomes               met        marchetti_c3
+ *published_work                  met        marchetti_c1, marchetti_c4
+ *years_with_code                 not_shown  0.0 evidenced, 0.0 more claimed, 0 undated
+
+find step: both option orders picked the same unit for 45 of 46 claims

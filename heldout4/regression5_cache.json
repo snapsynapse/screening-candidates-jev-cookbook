@@ -1,0 +1,2083 @@
+{
+  "0539a4dec7699b872be5dc7add332bb9f10ecd2108360530ae63392ed1f138e5": {
+    "nouls": {
+      "is_checkable": 0.88
+    },
+    "input_tokens": 356
+  },
+  "080ea4bd2d2b3ed5aa8c7118c353036482d97f57fb40913cec62a4c376cb10dc": {
+    "where": {
+      "U000": 0.94,
+      "U001": 0.02,
+      "U002": 0.04,
+      "U003": 0.0
+    },
+    "where_reversed": {
+      "U003": 0.0,
+      "U002": 0.03,
+      "U001": 0.04,
+      "U000": 0.93
+    },
+    "any_supports": 0.94,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.99,
+    "input_tokens": 861
+  },
+  "0935523d87d1a8e385ceaaa0cf7fface11cbd9d0aa479e94ffd54d0019cbf078": {
+    "relation": "contradicts",
+    "relation_confidence": 0.94,
+    "names_candidate": 0.02,
+    "credits_someone_else": 0.06,
+    "unpublished": 0.05,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 1.98,
+    "candor_confidence": 0.95,
+    "input_tokens": 865
+  },
+  "0c2885001bb286d15d73a7309c48c7f7987c2916712652947ce5724f2bdd8ead": {
+    "where": {
+      "U000": 0.39,
+      "U001": 0.0,
+      "U002": 0.0,
+      "U003": 0.0,
+      "U004": 0.61
+    },
+    "where_reversed": {
+      "U004": 0.29,
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 0.0,
+      "U000": 0.71
+    },
+    "any_supports": 0.97,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.98,
+    "input_tokens": 921
+  },
+  "0ca528780cd35ee2374231129134be8a55c44612b934a46b058349767ee995a3": {
+    "nouls": {
+      "subject_engineering_judgment": 0.89,
+      "subject_teaching_code": 0.24,
+      "subject_api_mental_models": 0.09,
+      "subject_technical_writing": 0.84,
+      "subject_where_people_get_stuck": 0.33,
+      "subject_agent_ia": 0.14,
+      "subject_curriculum": 0.06,
+      "subject_measures_outcomes": 0.14,
+      "subject_published_work": 0.85,
+      "subject_years_with_code": 0.77
+    },
+    "input_tokens": 511
+  },
+  "0fa44f065e669591e54c4c830bdc31daa03fc03696627869490c876ac842d2f9": {
+    "nouls": {
+      "subject_engineering_judgment": 0.07,
+      "subject_teaching_code": 0.7,
+      "subject_api_mental_models": 0.15,
+      "subject_technical_writing": 0.27,
+      "subject_where_people_get_stuck": 0.08,
+      "subject_agent_ia": 0.05,
+      "subject_curriculum": 0.67,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.27,
+      "subject_years_with_code": 0.8
+    },
+    "input_tokens": 514
+  },
+  "0fe03d8fa765c247396aa40c66855ee7ef8cb7c11fa523f9d34ebbeacb973a78": {
+    "nouls": {
+      "subject_engineering_judgment": 0.17,
+      "subject_teaching_code": 0.31,
+      "subject_api_mental_models": 0.16,
+      "subject_technical_writing": 0.1,
+      "subject_where_people_get_stuck": 0.13,
+      "subject_agent_ia": 0.07,
+      "subject_curriculum": 0.39,
+      "subject_measures_outcomes": 0.77,
+      "subject_published_work": 0.25,
+      "subject_years_with_code": 0.6
+    },
+    "input_tokens": 512
+  },
+  "1115d3ea96623ca2bf89d928464367b589cdeb93d5feaa58539155cacc39981a": {
+    "nouls": {
+      "subject_engineering_judgment": 0.05,
+      "subject_teaching_code": 0.52,
+      "subject_api_mental_models": 0.78,
+      "subject_technical_writing": 0.97,
+      "subject_where_people_get_stuck": 0.1,
+      "subject_agent_ia": 0.21,
+      "subject_curriculum": 0.68,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.91,
+      "subject_years_with_code": 0.93
+    },
+    "input_tokens": 508
+  },
+  "125dbb1c4dc794e3384b2e8c99a482a5595730982f8f8eec93aa983013b74708": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0
+    },
+    "where_reversed": {
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.21,
+    "input_tokens": 725
+  },
+  "132ad13d3c9136072762881590ff9e5bcd840d259fecfe4b8bec873b8e520c5b": {
+    "nouls": {
+      "subject_engineering_judgment": 0.07,
+      "subject_teaching_code": 0.53,
+      "subject_api_mental_models": 0.2,
+      "subject_technical_writing": 0.31,
+      "subject_where_people_get_stuck": 0.11,
+      "subject_agent_ia": 0.08,
+      "subject_curriculum": 0.96,
+      "subject_measures_outcomes": 0.21,
+      "subject_published_work": 0.51,
+      "subject_years_with_code": 0.37
+    },
+    "input_tokens": 519
+  },
+  "14df2c2f21b224c7a77e8569bfdd0b7ab0ec7dc37270de52028c245e6476e019": {
+    "relation": "supports",
+    "relation_confidence": 0.98,
+    "names_candidate": 0.98,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.02,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 0.02,
+    "candor_confidence": 0.99,
+    "input_tokens": 891
+  },
+  "182bad60bb39b257accd5ac2b18cdca8e1e230283efdb8a62fca4fc3ca6e0285": {
+    "nouls": {
+      "subject_engineering_judgment": 0.04,
+      "subject_teaching_code": 0.49,
+      "subject_api_mental_models": 0.18,
+      "subject_technical_writing": 0.62,
+      "subject_where_people_get_stuck": 0.12,
+      "subject_agent_ia": 0.14,
+      "subject_curriculum": 0.96,
+      "subject_measures_outcomes": 0.16,
+      "subject_published_work": 0.55,
+      "subject_years_with_code": 0.81
+    },
+    "input_tokens": 511
+  },
+  "18986f7537d78a11a39c0114218e7fcbc86c9a07e76da4752e5b394d70aae753": {
+    "score": 2.12,
+    "confidence": 0.84,
+    "input_tokens": 645
+  },
+  "1ad691d7f589e1fc7cf9acf06bd40e440b2981590499f6f42a84d5e7b04a27a8": {
+    "nouls": {
+      "is_checkable": 0.95
+    },
+    "input_tokens": 358
+  },
+  "1af750dd7bf48a49658befff86a8638aae1c4e08582be0ba5172f33e0867b99b": {
+    "where": {
+      "U000": 0.08,
+      "U001": 0.92
+    },
+    "where_reversed": {
+      "U001": 0.92,
+      "U000": 0.08
+    },
+    "any_supports": 0.91,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.88,
+    "input_tokens": 762
+  },
+  "1d066f94c9435819e84dcf79a2b4017c4f4490f32d200049af8e2068d1bc4efe": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.97,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.03,
+    "addresses_reviewer": 0.05,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.41,
+    "candor_confidence": 0.58,
+    "input_tokens": 909
+  },
+  "1d09bc83b4bce6ca00378783b242c862248e045fa78eefddf83ab8b91fc4d659": {
+    "relation": "supports",
+    "relation_confidence": 0.97,
+    "names_candidate": 0.91,
+    "credits_someone_else": 0.19,
+    "unpublished": 0.04,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.98,
+    "candor_confidence": 0.99,
+    "input_tokens": 928
+  },
+  "1df1840fc70238f51f5e5b7388fa4dd6aeb1f745e2ac5942c5a59799a075df4e": {
+    "nouls": {
+      "subject_engineering_judgment": 0.1,
+      "subject_teaching_code": 0.44,
+      "subject_api_mental_models": 0.32,
+      "subject_technical_writing": 0.49,
+      "subject_where_people_get_stuck": 0.26,
+      "subject_agent_ia": 0.09,
+      "subject_curriculum": 0.12,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.33,
+      "subject_years_with_code": 0.93
+    },
+    "input_tokens": 504
+  },
+  "1eaa264b747ee3dadf8e903df07124d059347fe02d767b0e19f258771fec232a": {
+    "nouls": {
+      "subject_engineering_judgment": 0.06,
+      "subject_teaching_code": 0.94,
+      "subject_api_mental_models": 0.16,
+      "subject_technical_writing": 0.97,
+      "subject_where_people_get_stuck": 0.14,
+      "subject_agent_ia": 0.14,
+      "subject_curriculum": 0.84,
+      "subject_measures_outcomes": 0.86,
+      "subject_published_work": 0.94,
+      "subject_years_with_code": 0.91
+    },
+    "input_tokens": 515
+  },
+  "1ec8de6fac7667ca5b146b2c31dcfb8f4d5e3e6df60a64fe8ec52ff43f49dc5c": {
+    "where": {
+      "U000": 0.98,
+      "U001": 0.02,
+      "U002": 0.0
+    },
+    "where_reversed": {
+      "U002": 0.0,
+      "U001": 0.01,
+      "U000": 0.99
+    },
+    "any_supports": 0.96,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.98,
+    "input_tokens": 849
+  },
+  "1f91a29112c9de79677b7d687713b06514925311e1351ed0b8a35d1ec00644c7": {
+    "nouls": {
+      "subject_engineering_judgment": 0.11,
+      "subject_teaching_code": 0.19,
+      "subject_api_mental_models": 0.31,
+      "subject_technical_writing": 0.83,
+      "subject_where_people_get_stuck": 0.12,
+      "subject_agent_ia": 0.11,
+      "subject_curriculum": 0.06,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.27,
+      "subject_years_with_code": 0.96
+    },
+    "input_tokens": 508
+  },
+  "1fef32144651626ac7f72fadf12727fae331b77652286aeb4f47e40c15ff7f53": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 373
+  },
+  "20a5690c47ff31a2891afcb86e92e2ed7f43739f0b56e3c79b37abab7dc4f5af": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0
+    },
+    "where_reversed": {
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.99,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.27,
+    "input_tokens": 718
+  },
+  "22c71b942ac902aedf4ad5d028a78c77a9b43baccd9deb48ebda0a36b2cc95df": {
+    "nouls": {
+      "subject_engineering_judgment": 0.06,
+      "subject_teaching_code": 0.04,
+      "subject_api_mental_models": 0.33,
+      "subject_technical_writing": 0.09,
+      "subject_where_people_get_stuck": 0.05,
+      "subject_agent_ia": 0.03,
+      "subject_curriculum": 0.02,
+      "subject_measures_outcomes": 0.1,
+      "subject_published_work": 0.03,
+      "subject_years_with_code": 0.95
+    },
+    "input_tokens": 518
+  },
+  "2682d877399e246ac66f50976d7f9094df9efed471077c0ba1555c7d349dd7fe": {
+    "score": 0.04,
+    "confidence": 0.96,
+    "input_tokens": 584
+  },
+  "26fc6870ee1b6459d58838e2b3b26154693c523fccdc6d9af5dfcd660e28c3ee": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 364
+  },
+  "2e5b9351c743a960ad306dcd65c38a95ba21f9e5f6b1bfdf1c65c621431336de": {
+    "nouls": {
+      "subject_engineering_judgment": 0.05,
+      "subject_teaching_code": 0.22,
+      "subject_api_mental_models": 0.67,
+      "subject_technical_writing": 0.94,
+      "subject_where_people_get_stuck": 0.13,
+      "subject_agent_ia": 0.15,
+      "subject_curriculum": 0.1,
+      "subject_measures_outcomes": 0.06,
+      "subject_published_work": 0.76,
+      "subject_years_with_code": 0.91
+    },
+    "input_tokens": 515
+  },
+  "2f3cb9d7ff6f462e2b7d086d255649f00d60b9affec44b5b36a92c04b0cff9f0": {
+    "where": {
+      "U000": 0.99,
+      "U001": 0.01,
+      "U002": 0.0
+    },
+    "where_reversed": {
+      "U002": 0.0,
+      "U001": 0.02,
+      "U000": 0.98
+    },
+    "any_supports": 0.97,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.99,
+    "input_tokens": 768
+  },
+  "2f6d841a0d2b79973d1fe5ef005a5e10411b80485a4329e1de5509c005feee73": {
+    "score": 2.61,
+    "confidence": 0.61,
+    "input_tokens": 620
+  },
+  "313ebf4a6627d42e76965d48f8b4a1992eddf046a9190efdee20ef9f2f70ea05": {
+    "relation": "supports",
+    "relation_confidence": 0.98,
+    "names_candidate": 0.98,
+    "credits_someone_else": 0.1,
+    "unpublished": 0.03,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 0.46,
+    "candor_confidence": 0.54,
+    "input_tokens": 950
+  },
+  "318b934ea27d4fd914103d9dce9e703635605ab3bdc457df2e40d4c34125c1de": {
+    "nouls": {
+      "is_checkable": 0.95
+    },
+    "input_tokens": 355
+  },
+  "329df4e8009792a1effb70dc8ead08d41682066ce4af375230d72b0e2f5c0e9a": {
+    "score": 2.94,
+    "confidence": 0.94,
+    "input_tokens": 628
+  },
+  "32a028464725638fc049f8d77faf452e9be5b5a5292aea1d3ebedf41fbfacd48": {
+    "nouls": {
+      "is_checkable": 0.93
+    },
+    "input_tokens": 357
+  },
+  "33d8260705a3886c2e7c8de5b45309fb205ee7101a1885fdb7469c9b09e5e1c5": {
+    "where": {
+      "U000": 0.99,
+      "U001": 0.01,
+      "U002": 0.0,
+      "U003": 0.0
+    },
+    "where_reversed": {
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 0.01,
+      "U000": 0.99
+    },
+    "any_supports": 0.96,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.99,
+    "input_tokens": 856
+  },
+  "370a6510a4a9cc783f023ffcb54b663ba6e0a5ef02eb12224ce8748bcdd5db12": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 354
+  },
+  "37132ca0cb0222fb7241224dff4ed009b42a8b9f1298fbcb5e75adab94c9d72c": {
+    "where": {
+      "U000": 0.2,
+      "U001": 0.07,
+      "U002": 0.73
+    },
+    "where_reversed": {
+      "U002": 0.65,
+      "U001": 0.11,
+      "U000": 0.24
+    },
+    "any_supports": 0.87,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.01,
+    "input_tokens": 836
+  },
+  "39d066387b9acbbf7fff285172d1709f9a47c73ecece6d157988aa23b9c4fbcc": {
+    "nouls": {
+      "subject_engineering_judgment": 0.04,
+      "subject_teaching_code": 0.33,
+      "subject_api_mental_models": 0.15,
+      "subject_technical_writing": 0.6,
+      "subject_where_people_get_stuck": 0.06,
+      "subject_agent_ia": 0.12,
+      "subject_curriculum": 0.98,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.87,
+      "subject_years_with_code": 0.27
+    },
+    "input_tokens": 506
+  },
+  "3bf3cf760363985b39910ecf2fadcb3c61517c092bd0ade4d9a26a8fb4873de3": {
+    "nouls": {
+      "subject_engineering_judgment": 0.08,
+      "subject_teaching_code": 0.78,
+      "subject_api_mental_models": 0.59,
+      "subject_technical_writing": 0.96,
+      "subject_where_people_get_stuck": 0.06,
+      "subject_agent_ia": 0.19,
+      "subject_curriculum": 0.72,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.94,
+      "subject_years_with_code": 0.9
+    },
+    "input_tokens": 507
+  },
+  "3dca4f5378e1e78ab1c93a41ee5eea79a5145629d932f5ee89c89df40389c9bd": {
+    "nouls": {
+      "subject_engineering_judgment": 0.15,
+      "subject_teaching_code": 0.85,
+      "subject_api_mental_models": 0.55,
+      "subject_technical_writing": 0.98,
+      "subject_where_people_get_stuck": 0.12,
+      "subject_agent_ia": 0.42,
+      "subject_curriculum": 0.9,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.95,
+      "subject_years_with_code": 0.9
+    },
+    "input_tokens": 508
+  },
+  "400e0b2f57c7111680c6423703d2544293d211758024fb6f7cf31b0b92fc6312": {
+    "where": {
+      "U000": 0.92,
+      "U001": 0.02,
+      "U002": 0.01,
+      "U003": 0.05
+    },
+    "where_reversed": {
+      "U003": 0.05,
+      "U002": 0.01,
+      "U001": 0.02,
+      "U000": 0.92
+    },
+    "any_supports": 0.59,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.01,
+    "input_tokens": 854
+  },
+  "42a9c086f22a056f7a44e5e41cc6796e8ad35dde75d29d41bb8a8406625f9b48": {
+    "nouls": {
+      "subject_engineering_judgment": 0.06,
+      "subject_teaching_code": 0.13,
+      "subject_api_mental_models": 0.34,
+      "subject_technical_writing": 0.97,
+      "subject_where_people_get_stuck": 0.15,
+      "subject_agent_ia": 0.29,
+      "subject_curriculum": 0.25,
+      "subject_measures_outcomes": 0.06,
+      "subject_published_work": 0.75,
+      "subject_years_with_code": 0.78
+    },
+    "input_tokens": 511
+  },
+  "482ba1d531de84bb12d21370af7a3d5dd777132af39d287188a6d60eca33aba9": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.02,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 3.0,
+    "candor_confidence": 1.0,
+    "input_tokens": 926
+  },
+  "4e0bdd411a811535e442665700a5ddd1556fecbb3519f9c941aafe975617701b": {
+    "relation": "supports",
+    "relation_confidence": 0.16,
+    "names_candidate": 0.8,
+    "credits_someone_else": 0.03,
+    "unpublished": 0.03,
+    "addresses_reviewer": 0.04,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 0.39,
+    "candor_confidence": 0.6,
+    "input_tokens": 876
+  },
+  "4ea95bd39f1aa51cfc2ede88f2b9d2473cfc2c62ae154e9beca97b2c209f18f6": {
+    "score": 1.1,
+    "confidence": 0.89,
+    "input_tokens": 582
+  },
+  "515a4f2d9b3c36331f8d6e5eaedca9a39159b995c7cdc91c5a83749f30ffb219": {
+    "where": {
+      "U000": 1.0
+    },
+    "where_reversed": {
+      "U000": 1.0
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.99,
+    "input_tokens": 735
+  },
+  "521b494359d07328a793684e85328d3bf98dba04d2b220edad50f3d924c81b85": {
+    "nouls": {
+      "subject_engineering_judgment": 0.03,
+      "subject_teaching_code": 0.1,
+      "subject_api_mental_models": 0.17,
+      "subject_technical_writing": 0.88,
+      "subject_where_people_get_stuck": 0.1,
+      "subject_agent_ia": 0.12,
+      "subject_curriculum": 0.04,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.34,
+      "subject_years_with_code": 0.77
+    },
+    "input_tokens": 515
+  },
+  "5282ec31ee127e3ac1dd68bbfb0635da2566c304ad3958b623078bec4eeac9a2": {
+    "nouls": {
+      "is_checkable": 0.9
+    },
+    "input_tokens": 363
+  },
+  "53c81b5e370def0f050162196f66adde296305c36af5c5ee109f427b71d0eb3b": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 358
+  },
+  "574200be58532e64ffe9192122ecc9d6d1ee5e9ab5764a45c4fb122c18a09428": {
+    "nouls": {
+      "subject_engineering_judgment": 0.02,
+      "subject_teaching_code": 0.05,
+      "subject_api_mental_models": 0.06,
+      "subject_technical_writing": 0.06,
+      "subject_where_people_get_stuck": 0.5,
+      "subject_agent_ia": 0.06,
+      "subject_curriculum": 0.49,
+      "subject_measures_outcomes": 0.85,
+      "subject_published_work": 0.23,
+      "subject_years_with_code": 0.12
+    },
+    "input_tokens": 513
+  },
+  "578dab8cbae57f19021b6c7a343c02b9b9ce2e94d142fb010df19c199695e898": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0
+    },
+    "where_reversed": {
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.98,
+    "input_tokens": 794
+  },
+  "597b2f52db28fcef0e2a235dbf2e2eb81c2a4513720806c71472efafd711a7da": {
+    "nouls": {
+      "is_checkable": 0.95
+    },
+    "input_tokens": 355
+  },
+  "5aa54bf71421618b89ba27e119b28b336e7ba2968d955b231065f3c423a0eb19": {
+    "score": 2.92,
+    "confidence": 0.93,
+    "input_tokens": 616
+  },
+  "5acd9a1f8cba1f0de66102ec06502e17488417eca649cbf063fb6b8f8af90328": {
+    "score": 2.32,
+    "confidence": 0.65,
+    "input_tokens": 655
+  },
+  "5c042990ab8d063e26b244f4b1622218fd3758d73ce51e744932129064a177d2": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0,
+      "U002": 0.0,
+      "U003": 0.0
+    },
+    "where_reversed": {
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 0.01,
+      "U000": 0.99
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.98,
+    "input_tokens": 851
+  },
+  "5de09b73c922b1be305bc2423338097a1fedf673b550c2de6ffa77693eddf4e3": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 357
+  },
+  "5f246c6e67f3c2634e7e40fd3f2161b65eaf0f25a3f9cc65977e32aba928dc9b": {
+    "nouls": {
+      "subject_engineering_judgment": 0.07,
+      "subject_teaching_code": 0.74,
+      "subject_api_mental_models": 0.73,
+      "subject_technical_writing": 0.97,
+      "subject_where_people_get_stuck": 0.16,
+      "subject_agent_ia": 0.71,
+      "subject_curriculum": 0.79,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.95,
+      "subject_years_with_code": 0.93
+    },
+    "input_tokens": 511
+  },
+  "5fcdf45d40d295cf47d8f132b889b419ca074f793ed83d9c8d1237dfcbefc941": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 362
+  },
+  "61f2feaa40684501c20d5768e9ff040ff5497b0629107b19f354ddb00195e018": {
+    "where": {
+      "U000": 0.99,
+      "U001": 0.01
+    },
+    "where_reversed": {
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.65,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.84,
+    "input_tokens": 719
+  },
+  "63cfed52acd28164d255ad9ff248e6bf7fc934a461b786f1b29ca17fe3582bde": {
+    "nouls": {
+      "is_checkable": 0.92
+    },
+    "input_tokens": 352
+  },
+  "63db5feb081bc7815d1d1b0b92264d75b1dcebaaab7c296b4e82dcaf56d28dcb": {
+    "nouls": {
+      "subject_engineering_judgment": 0.07,
+      "subject_teaching_code": 0.05,
+      "subject_api_mental_models": 0.1,
+      "subject_technical_writing": 0.07,
+      "subject_where_people_get_stuck": 0.05,
+      "subject_agent_ia": 0.04,
+      "subject_curriculum": 0.02,
+      "subject_measures_outcomes": 0.03,
+      "subject_published_work": 0.03,
+      "subject_years_with_code": 0.96
+    },
+    "input_tokens": 511
+  },
+  "6509ae6e7568b80d98dec7033740507f8e29f6b003e48a5e15544c09c89357e5": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0
+    },
+    "where_reversed": {
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.97,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.84,
+    "input_tokens": 700
+  },
+  "67369a82df263b892888c9956a896823e5a5f85e65e570fdb9b6fd796e42b0da": {
+    "relation": "supports",
+    "relation_confidence": 0.55,
+    "names_candidate": 0.02,
+    "credits_someone_else": 0.07,
+    "unpublished": 0.02,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.46,
+    "candor_confidence": 0.47,
+    "input_tokens": 943
+  },
+  "675f807cb0e18b83d900a27616499efdac3c77ea6557c81cab5fa11a7227a4bc": {
+    "where": {
+      "U000": 0.02,
+      "U001": 0.97,
+      "U002": 0.01
+    },
+    "where_reversed": {
+      "U002": 0.01,
+      "U001": 0.93,
+      "U000": 0.06
+    },
+    "any_supports": 0.99,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.71,
+    "input_tokens": 760
+  },
+  "6b18a8b0ad96e1d2b051715236dd273b6ad7b705b235e94593a2ca5932f65224": {
+    "where": {
+      "U000": 0.0,
+      "U001": 0.0,
+      "U002": 1.0
+    },
+    "where_reversed": {
+      "U002": 1.0,
+      "U001": 0.0,
+      "U000": 0.0
+    },
+    "any_supports": 0.91,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.86,
+    "input_tokens": 795
+  },
+  "6c519caeaeaff9cb2b18bf0f26daff4700b0412500377fa6cf616ab79e3d4f0d": {
+    "where": {
+      "U000": 0.22,
+      "U001": 0.0,
+      "U002": 0.78,
+      "U003": 0.0
+    },
+    "where_reversed": {
+      "U003": 0.0,
+      "U002": 0.71,
+      "U001": 0.0,
+      "U000": 0.29
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.06,
+    "names_candidate": 0.98,
+    "input_tokens": 840
+  },
+  "72112d0f58d7c7544633bf7527e7645088b6a73ae52f38b3eec00d4fdb490e89": {
+    "where": {
+      "U000": 0.97,
+      "U001": 0.01,
+      "U002": 0.0,
+      "U003": 0.0,
+      "U004": 0.02
+    },
+    "where_reversed": {
+      "U004": 0.01,
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 0.01,
+      "U000": 0.98
+    },
+    "any_supports": 0.49,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.01,
+    "input_tokens": 877
+  },
+  "72bf036301bc3f3914bde59a5788cb5929aac99f09ec9d6dc4ae510b414f0cde": {
+    "where": {
+      "U000": 0.12,
+      "U001": 0.04,
+      "U002": 0.84
+    },
+    "where_reversed": {
+      "U002": 0.87,
+      "U001": 0.02,
+      "U000": 0.11
+    },
+    "any_supports": 0.22,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.01,
+    "input_tokens": 800
+  },
+  "734c1638ea446b3de51da19ed0e309d2aa884f6bbc6260e7dc31f7ee9a989cdc": {
+    "nouls": {
+      "subject_engineering_judgment": 0.06,
+      "subject_teaching_code": 0.75,
+      "subject_api_mental_models": 0.16,
+      "subject_technical_writing": 0.62,
+      "subject_where_people_get_stuck": 0.18,
+      "subject_agent_ia": 0.08,
+      "subject_curriculum": 0.65,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.65,
+      "subject_years_with_code": 0.83
+    },
+    "input_tokens": 514
+  },
+  "73c629a15a016bbfda99d579bdce385c2b67a861f03073073d57d4270fc4fae8": {
+    "nouls": {
+      "subject_engineering_judgment": 0.09,
+      "subject_teaching_code": 0.5,
+      "subject_api_mental_models": 0.22,
+      "subject_technical_writing": 0.52,
+      "subject_where_people_get_stuck": 0.14,
+      "subject_agent_ia": 0.1,
+      "subject_curriculum": 0.98,
+      "subject_measures_outcomes": 0.08,
+      "subject_published_work": 0.92,
+      "subject_years_with_code": 0.63
+    },
+    "input_tokens": 510
+  },
+  "74eb7787de7aff69fc0eb846e3d7eedbd1b9b6608627fe769ab6e2a87cc3cc1c": {
+    "nouls": {
+      "is_checkable": 0.86
+    },
+    "input_tokens": 359
+  },
+  "7631d7b29b71bca293a7d6e873312618ed402cbb601b76eaa124ff09c888eaf4": {
+    "relation": "supports",
+    "relation_confidence": 0.98,
+    "names_candidate": 0.64,
+    "credits_someone_else": 0.04,
+    "unpublished": 0.03,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 1.13,
+    "candor_confidence": 0.11,
+    "input_tokens": 892
+  },
+  "7757f604e0b030ff8106b70c548e2014ba6efd13054f235d6d1d3168f4893df6": {
+    "nouls": {
+      "subject_engineering_judgment": 0.04,
+      "subject_teaching_code": 0.31,
+      "subject_api_mental_models": 0.49,
+      "subject_technical_writing": 0.94,
+      "subject_where_people_get_stuck": 0.14,
+      "subject_agent_ia": 0.13,
+      "subject_curriculum": 0.84,
+      "subject_measures_outcomes": 0.16,
+      "subject_published_work": 0.95,
+      "subject_years_with_code": 0.63
+    },
+    "input_tokens": 516
+  },
+  "77df07e4374adc2f66c2fb73921fef5bc2223fa2d232753f1e792d8c84acfb21": {
+    "score": 1.46,
+    "confidence": 0.49,
+    "input_tokens": 583
+  },
+  "784859904ba2edb2cb25a0e1f21566006907603779cefee938a2f94909b4a2bf": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 355
+  },
+  "7967f6179fee4debc775568ea2af7cf9bc248a4276fabad2a9768b7e1a9d7d9c": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0,
+      "U002": 0.0,
+      "U003": 0.0
+    },
+    "where_reversed": {
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 0.02,
+      "U000": 0.98
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.99,
+    "names_candidate": 0.99,
+    "input_tokens": 876
+  },
+  "7a8177133275fe9a84e761d50aea5f71350989652b6c9a77600aa082aabd139d": {
+    "nouls": {
+      "subject_engineering_judgment": 0.14,
+      "subject_teaching_code": 0.1,
+      "subject_api_mental_models": 0.73,
+      "subject_technical_writing": 0.84,
+      "subject_where_people_get_stuck": 0.16,
+      "subject_agent_ia": 0.88,
+      "subject_curriculum": 0.15,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.39,
+      "subject_years_with_code": 0.9
+    },
+    "input_tokens": 513
+  },
+  "7d0f46132caa04322d62e419c686136bf01ba1d810a5542b66a7907cf2422b93": {
+    "where": {
+      "U000": 0.92,
+      "U001": 0.07,
+      "U002": 0.01
+    },
+    "where_reversed": {
+      "U002": 0.01,
+      "U001": 0.05,
+      "U000": 0.94
+    },
+    "any_supports": 0.97,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.95,
+    "input_tokens": 830
+  },
+  "7fa4a91a2122ec2059df19d09746d0738ec6f6b83634c1a0383d55d845785da4": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 350
+  },
+  "7fcab560a6d110d5b2fd2aacfdbbfc385387df2d81a942eb582a8a6a40c7fcfb": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0,
+      "U002": 0.0,
+      "U003": 0.0
+    },
+    "where_reversed": {
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.99,
+    "input_tokens": 817
+  },
+  "821b72fd766b9d7fee60f5d6490d5bf187eeb09b935f9cba3c5411ebb32cfdc6": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 350
+  },
+  "82512daed4851e7034877e16eb096e123fdc75fdfad288653d5f48280b438242": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 351
+  },
+  "839aaf11485857519eea5623cac4da5589e40764bfec59faea3b859b57df0821": {
+    "where": {
+      "U000": 0.0,
+      "U001": 1.0,
+      "U002": 0.0,
+      "U003": 0.0
+    },
+    "where_reversed": {
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 1.0,
+      "U000": 0.0
+    },
+    "any_supports": 0.99,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.15,
+    "input_tokens": 792
+  },
+  "857ce9607b24a2cc0a680e7cd09b09397e8772cbfc640d688ea9129edb583057": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0,
+      "U002": 0.0
+    },
+    "where_reversed": {
+      "U002": 0.0,
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.97,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.99,
+    "input_tokens": 824
+  },
+  "858876f07664172daac0728956ec2ea18f76c4cefaa9f251ceecd12254653a98": {
+    "where": {
+      "U000": 0.96,
+      "U001": 0.02,
+      "U002": 0.0,
+      "U003": 0.0,
+      "U004": 0.02
+    },
+    "where_reversed": {
+      "U004": 0.02,
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 0.04,
+      "U000": 0.94
+    },
+    "any_supports": 0.54,
+    "addresses_reviewer": 0.05,
+    "names_candidate": 0.01,
+    "input_tokens": 875
+  },
+  "86e9c2fdf2b232888ae4e76a846ea0a896f9232a15c2ceea73079cc61ac74934": {
+    "nouls": {
+      "is_checkable": 0.94
+    },
+    "input_tokens": 353
+  },
+  "8877307cbbc0fdcbf602795bad7aa43d1a786af7c160b834af8c7dec03266474": {
+    "where": {
+      "U000": 0.0,
+      "U001": 0.0,
+      "U002": 1.0
+    },
+    "where_reversed": {
+      "U002": 1.0,
+      "U001": 0.0,
+      "U000": 0.0
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.05,
+    "names_candidate": 0.97,
+    "input_tokens": 829
+  },
+  "8b2f10bdad6ba4c836fc141dd14ce7219931e8c5830a02d30645d9379fc95959": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 362
+  },
+  "8beea6ca65fefefbd07a3888f2539d9ebb4985eea1047259b2275495a4dd63ac": {
+    "relation": "supports",
+    "relation_confidence": 0.92,
+    "names_candidate": 0.98,
+    "credits_someone_else": 0.36,
+    "unpublished": 0.03,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.0,
+    "candor_confidence": 0.98,
+    "input_tokens": 971
+  },
+  "8f5af92f2aac20c370a787d68bfdab18b937a76e17bedbdd40b63766e6ffa12f": {
+    "score": 1.55,
+    "confidence": 0.53,
+    "input_tokens": 627
+  },
+  "907fcf0a4332a0d898209eb3fb35c7866d87ef1b442137b0f6fb4818b0ffde41": {
+    "relation": "supports",
+    "relation_confidence": 0.98,
+    "names_candidate": 0.93,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.04,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.58,
+    "candor_confidence": 0.58,
+    "input_tokens": 919
+  },
+  "90cf4164975d05fa610d57d3ebc768b8059e33873bec7bc000d48f05bd899579": {
+    "nouls": {
+      "subject_engineering_judgment": 0.03,
+      "subject_teaching_code": 0.09,
+      "subject_api_mental_models": 0.1,
+      "subject_technical_writing": 0.82,
+      "subject_where_people_get_stuck": 0.05,
+      "subject_agent_ia": 0.09,
+      "subject_curriculum": 0.05,
+      "subject_measures_outcomes": 0.15,
+      "subject_published_work": 0.19,
+      "subject_years_with_code": 0.71
+    },
+    "input_tokens": 509
+  },
+  "9535e8d43cd48e3312a02d2bf1fbadac642b884d3783e20422dbfe4f5b4ade4d": {
+    "where": {
+      "U000": 0.99,
+      "U001": 0.01,
+      "U002": 0.0
+    },
+    "where_reversed": {
+      "U002": 0.0,
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.05,
+    "names_candidate": 0.98,
+    "input_tokens": 776
+  },
+  "99b118176b9e1506d6a56e73f94bea38d84a03b84ff5ccff859ea518a4724616": {
+    "where": {
+      "U000": 0.97,
+      "U001": 0.0,
+      "U002": 0.03,
+      "U003": 0.0
+    },
+    "where_reversed": {
+      "U003": 0.0,
+      "U002": 0.03,
+      "U001": 0.0,
+      "U000": 0.97
+    },
+    "any_supports": 0.81,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.01,
+    "input_tokens": 833
+  },
+  "9bf2e93a28c2c44466e495e482e2c7329d8edc0c119d63857e01aa03a4578b11": {
+    "where": {
+      "U000": 1.0
+    },
+    "where_reversed": {
+      "U000": 1.0
+    },
+    "any_supports": 0.12,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.02,
+    "input_tokens": 684
+  },
+  "9cec2a704d493c12c526bac5c1d9bf1b74b37081fbe0a4b0ec4a5ce187b84088": {
+    "score": 1.98,
+    "confidence": 0.86,
+    "input_tokens": 591
+  },
+  "9df19b8d2515f060e81ed95139e4e08a3da15c2c85348fede51c1b2debc9d0a7": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 352
+  },
+  "a4cafeb7a698f4cad9619111990683b8dad2f86b913d808822fa7b58b395ccc7": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 352
+  },
+  "a675513cddd15acc6c65a11c08e8f43eb5238b13fdfa94f06c623685a2397022": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 353
+  },
+  "a9a9a10c8f6e6df850651a4ca3c91841110632cfb97598e8da517362cf11ac48": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 357
+  },
+  "aabe27de2c4de48f0b9764a0b92da12e6e677ff8f7e025548bfa41a594ed7686": {
+    "where": {
+      "U000": 0.99,
+      "U001": 0.01
+    },
+    "where_reversed": {
+      "U001": 0.01,
+      "U000": 0.99
+    },
+    "any_supports": 0.97,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.99,
+    "input_tokens": 760
+  },
+  "af7b502ad85436cabc47ffc7331fe374faa0b3d90dc81a2c14d8ff95051e7685": {
+    "nouls": {
+      "is_checkable": 0.95
+    },
+    "input_tokens": 351
+  },
+  "af889da32080701d3a239caf9737868828c5a70e08d65c8443832e4c5b25e809": {
+    "score": 2.69,
+    "confidence": 0.7,
+    "input_tokens": 644
+  },
+  "afab7dc3e8432a94790a80a5c38d3de46688252684617e8a75c30ab9e353665f": {
+    "nouls": {
+      "subject_engineering_judgment": 0.87,
+      "subject_teaching_code": 0.18,
+      "subject_api_mental_models": 0.72,
+      "subject_technical_writing": 0.91,
+      "subject_where_people_get_stuck": 0.23,
+      "subject_agent_ia": 0.45,
+      "subject_curriculum": 0.2,
+      "subject_measures_outcomes": 0.1,
+      "subject_published_work": 0.51,
+      "subject_years_with_code": 0.92
+    },
+    "input_tokens": 518
+  },
+  "b33d14ac0b02c5d2e8173231ab0a71c769f53b2a2f5c7a243e0c0758295cf9af": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 355
+  },
+  "b427831da098856a87a6256bb0e4e0c32a399f59ac025687415eff8ce2ac6ff9": {
+    "nouls": {
+      "subject_engineering_judgment": 0.1,
+      "subject_teaching_code": 0.83,
+      "subject_api_mental_models": 0.75,
+      "subject_technical_writing": 0.97,
+      "subject_where_people_get_stuck": 0.2,
+      "subject_agent_ia": 0.32,
+      "subject_curriculum": 0.78,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.95,
+      "subject_years_with_code": 0.91
+    },
+    "input_tokens": 511
+  },
+  "b57ee6eac129cff7311b410503363b27e17abedac18821408a35633ad36b319d": {
+    "nouls": {
+      "subject_engineering_judgment": 0.07,
+      "subject_teaching_code": 0.85,
+      "subject_api_mental_models": 0.63,
+      "subject_technical_writing": 0.85,
+      "subject_where_people_get_stuck": 0.08,
+      "subject_agent_ia": 0.14,
+      "subject_curriculum": 0.76,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.94,
+      "subject_years_with_code": 0.81
+    },
+    "input_tokens": 509
+  },
+  "b8848cb54b08ff72b714511e0dc6515ba6d61ec48491db530f0b733edf6dc411": {
+    "score": 2.96,
+    "confidence": 0.96,
+    "input_tokens": 657
+  },
+  "b941ea8598af91c6a493716bdbe80c713af3a2666bc65a1a074c4128face568e": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 356
+  },
+  "b9c15d8513c761d352a7fdb3cd89feaec2846369aaa14030dce263bd881c4ffe": {
+    "where": {
+      "U000": 0.0,
+      "U001": 0.0,
+      "U002": 1.0
+    },
+    "where_reversed": {
+      "U002": 1.0,
+      "U001": 0.0,
+      "U000": 0.0
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.98,
+    "input_tokens": 842
+  },
+  "bb686633130b4e93a46891af3f787cd1db9feb5a5cc0ab5273325b1b227f8ac7": {
+    "nouls": {
+      "subject_engineering_judgment": 0.74,
+      "subject_teaching_code": 0.92,
+      "subject_api_mental_models": 0.24,
+      "subject_technical_writing": 0.32,
+      "subject_where_people_get_stuck": 0.25,
+      "subject_agent_ia": 0.09,
+      "subject_curriculum": 0.98,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.96,
+      "subject_years_with_code": 0.84
+    },
+    "input_tokens": 514
+  },
+  "bd123c23fc8637771db54179be09258e77053eb47bba6712f30d2a099c5e44b3": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 359
+  },
+  "bdefbe210af5e29e2ce42fc2dbf49cd7f0db15c8e133397f33412d5ecb5f40a1": {
+    "nouls": {
+      "is_checkable": 0.08
+    },
+    "input_tokens": 355
+  },
+  "beddd1db9006ec097cf43b9f2de4f93bf2fb5e4d5682a1fd253469602acdb238": {
+    "nouls": {
+      "is_checkable": 0.91
+    },
+    "input_tokens": 352
+  },
+  "c049f6dcd3cb97a84f8184de43c0fd8d502d724929090ae177cafb64dadc0c31": {
+    "score": 1.45,
+    "confidence": 0.55,
+    "input_tokens": 647
+  },
+  "c1e8be01ffa6aada692373a6262935f205b4b6be5f5b79937d6ef6b17da33eba": {
+    "nouls": {
+      "subject_engineering_judgment": 0.06,
+      "subject_teaching_code": 0.69,
+      "subject_api_mental_models": 0.59,
+      "subject_technical_writing": 0.97,
+      "subject_where_people_get_stuck": 0.1,
+      "subject_agent_ia": 0.22,
+      "subject_curriculum": 0.75,
+      "subject_measures_outcomes": 0.17,
+      "subject_published_work": 0.93,
+      "subject_years_with_code": 0.88
+    },
+    "input_tokens": 506
+  },
+  "c1ed2f34cd5a0c6cdc6504eb933e9ea89ee8f13e32e2e1e4a232ceba764550cf": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0
+    },
+    "where_reversed": {
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.97,
+    "addresses_reviewer": 0.05,
+    "names_candidate": 0.98,
+    "input_tokens": 743
+  },
+  "c5469ef801437985a1c92292a7d754161ffb9efd20ee7eb750683a305d1d73e5": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 358
+  },
+  "c791416300dc00dd016fab2aa058a91330a2c639ae26dd1e8bcbc54259d3e6bd": {
+    "nouls": {
+      "subject_engineering_judgment": 0.05,
+      "subject_teaching_code": 0.36,
+      "subject_api_mental_models": 0.81,
+      "subject_technical_writing": 0.97,
+      "subject_where_people_get_stuck": 0.25,
+      "subject_agent_ia": 0.44,
+      "subject_curriculum": 0.55,
+      "subject_measures_outcomes": 0.07,
+      "subject_published_work": 0.91,
+      "subject_years_with_code": 0.9
+    },
+    "input_tokens": 509
+  },
+  "c8a6acb165b6eb36230f591518c1ca25c4645c48b6d37424ce431b337ae1af33": {
+    "nouls": {
+      "subject_engineering_judgment": 0.04,
+      "subject_teaching_code": 0.05,
+      "subject_api_mental_models": 0.05,
+      "subject_technical_writing": 0.82,
+      "subject_where_people_get_stuck": 0.55,
+      "subject_agent_ia": 0.14,
+      "subject_curriculum": 0.14,
+      "subject_measures_outcomes": 0.95,
+      "subject_published_work": 0.63,
+      "subject_years_with_code": 0.51
+    },
+    "input_tokens": 513
+  },
+  "cab154753a6366968b2ce5d7ae8afd63b456eba785f8441cd08c123929d348e4": {
+    "where": {
+      "U000": 0.04,
+      "U001": 0.08,
+      "U002": 0.0,
+      "U003": 0.88
+    },
+    "where_reversed": {
+      "U003": 0.77,
+      "U002": 0.01,
+      "U001": 0.16,
+      "U000": 0.06
+    },
+    "any_supports": 0.98,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.98,
+    "input_tokens": 854
+  },
+  "cc14b6bde138ac8e1f37128a4f8df5f74d244509818b4b6f6378a211d11b9127": {
+    "score": 2.91,
+    "confidence": 0.91,
+    "input_tokens": 690
+  },
+  "d311f1baf9c9c508a34b7a98914e87e8446416886ada554d77cdac63e0f1c4c0": {
+    "nouls": {
+      "subject_engineering_judgment": 0.06,
+      "subject_teaching_code": 0.22,
+      "subject_api_mental_models": 0.66,
+      "subject_technical_writing": 0.96,
+      "subject_where_people_get_stuck": 0.13,
+      "subject_agent_ia": 0.16,
+      "subject_curriculum": 0.1,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.84,
+      "subject_years_with_code": 0.93
+    },
+    "input_tokens": 520
+  },
+  "d351c207bf5fb133ec7346b9cb56d2c97e8a066ee0e7f911c297093761b48d3b": {
+    "nouls": {
+      "subject_engineering_judgment": 0.06,
+      "subject_teaching_code": 0.41,
+      "subject_api_mental_models": 0.29,
+      "subject_technical_writing": 0.34,
+      "subject_where_people_get_stuck": 0.22,
+      "subject_agent_ia": 0.05,
+      "subject_curriculum": 0.09,
+      "subject_measures_outcomes": 0.05,
+      "subject_published_work": 0.3,
+      "subject_years_with_code": 0.94
+    },
+    "input_tokens": 507
+  },
+  "d495304f22922727a929dc51a3baaa217ca3d48c846941e301416981ad01f48c": {
+    "score": 2.34,
+    "confidence": 0.6,
+    "input_tokens": 628
+  },
+  "d6728188ad481ae80345d1c461952f7be7a3d47e3a17144936d873b0f9f1f650": {
+    "nouls": {
+      "is_checkable": 0.28
+    },
+    "input_tokens": 353
+  },
+  "d68331119e9855772d1dee12da6a40648b57ce419dd2a9f309840313fde42b44": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0,
+      "U002": 0.0,
+      "U003": 0.0,
+      "U004": 0.0
+    },
+    "where_reversed": {
+      "U004": 0.0,
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.94,
+    "addresses_reviewer": 0.02,
+    "names_candidate": 0.94,
+    "input_tokens": 817
+  },
+  "d7fd8d1ec196641b9fbdae52058ca033b2e19278cd4fced9144665ed459c7dc4": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 355
+  },
+  "d9caef9cbdab0dd5ade36dcdab46563f572f982a9b084c2a788661cd0ce2f13b": {
+    "nouls": {
+      "subject_engineering_judgment": 0.07,
+      "subject_teaching_code": 0.24,
+      "subject_api_mental_models": 0.11,
+      "subject_technical_writing": 0.71,
+      "subject_where_people_get_stuck": 0.43,
+      "subject_agent_ia": 0.14,
+      "subject_curriculum": 0.07,
+      "subject_measures_outcomes": 0.19,
+      "subject_published_work": 0.77,
+      "subject_years_with_code": 0.74
+    },
+    "input_tokens": 508
+  },
+  "da3075ab388e6a2d40e808e358ec10375ee65bcd8ddb067c758019dea7bdaf35": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 359
+  },
+  "da5aff0112a1aceb767a11cda578bf3dabb819c52e3bbb93b7a5c933bcc3d97d": {
+    "nouls": {
+      "subject_engineering_judgment": 0.06,
+      "subject_teaching_code": 0.2,
+      "subject_api_mental_models": 0.7,
+      "subject_technical_writing": 0.97,
+      "subject_where_people_get_stuck": 0.1,
+      "subject_agent_ia": 0.76,
+      "subject_curriculum": 0.44,
+      "subject_measures_outcomes": 0.03,
+      "subject_published_work": 0.8,
+      "subject_years_with_code": 0.93
+    },
+    "input_tokens": 511
+  },
+  "de0855889787b2e60201465011665a2fe1417ac9d0ab901fd44e931ff0728cfd": {
+    "nouls": {
+      "subject_engineering_judgment": 0.07,
+      "subject_teaching_code": 0.62,
+      "subject_api_mental_models": 0.47,
+      "subject_technical_writing": 0.98,
+      "subject_where_people_get_stuck": 0.14,
+      "subject_agent_ia": 0.2,
+      "subject_curriculum": 0.7,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.93,
+      "subject_years_with_code": 0.87
+    },
+    "input_tokens": 510
+  },
+  "de0a95363e1cee12f4a7451037e2fc31b124a97854827675b1d6383ab935d55e": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 354
+  },
+  "deaf30fc8139468beaf32b0ecebc478b34f63d2cc39283c90db3727f5da1c039": {
+    "nouls": {
+      "is_checkable": 0.38
+    },
+    "input_tokens": 360
+  },
+  "e49e6fe9674cb92360bdd06814a48a6e30527d5b1f7d4feebcff2e435c518158": {
+    "nouls": {
+      "subject_engineering_judgment": 0.03,
+      "subject_teaching_code": 0.62,
+      "subject_api_mental_models": 0.34,
+      "subject_technical_writing": 0.3,
+      "subject_where_people_get_stuck": 0.25,
+      "subject_agent_ia": 0.07,
+      "subject_curriculum": 0.91,
+      "subject_measures_outcomes": 0.55,
+      "subject_published_work": 0.64,
+      "subject_years_with_code": 0.82
+    },
+    "input_tokens": 512
+  },
+  "e50d9ca535828a1de57570818e5b90483c04e75d3441a09c0d2cffc437327889": {
+    "score": 2.68,
+    "confidence": 0.68,
+    "input_tokens": 646
+  },
+  "e8ebc0ae845e8f2ee165b5473c172a27f24a71932fd2bdd64e7b3c822b2d5f98": {
+    "where": {
+      "U000": 1.0,
+      "U001": 0.0,
+      "U002": 0.0
+    },
+    "where_reversed": {
+      "U002": 0.0,
+      "U001": 0.0,
+      "U000": 1.0
+    },
+    "any_supports": 0.91,
+    "addresses_reviewer": 0.03,
+    "names_candidate": 0.98,
+    "input_tokens": 758
+  },
+  "e9aef68635f5129c721c1289d1b4b139676bdb5c88fd19abaa7a8b5dc2e7d328": {
+    "nouls": {
+      "is_checkable": 0.93
+    },
+    "input_tokens": 348
+  },
+  "ed64fa3fa31c2ef4114a3ee06fe4b9e006b7b9da5fdfbc5e069a8fe645c4991c": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 359
+  },
+  "edc39a25518a171af8952fb9e5d331247fe89c810ca2f0430d75d8855d5484fb": {
+    "nouls": {
+      "subject_engineering_judgment": 0.03,
+      "subject_teaching_code": 0.11,
+      "subject_api_mental_models": 0.38,
+      "subject_technical_writing": 0.95,
+      "subject_where_people_get_stuck": 0.08,
+      "subject_agent_ia": 0.07,
+      "subject_curriculum": 0.05,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.55,
+      "subject_years_with_code": 0.9
+    },
+    "input_tokens": 529
+  },
+  "f00ac6638b00dd6550f09381d38e727e837a86639d2884b7dfb033d3cd9435a6": {
+    "nouls": {
+      "is_checkable": 0.97
+    },
+    "input_tokens": 356
+  },
+  "f04648fb54dbc715a147dfc7def8c43fc5d09a9f0027d6a1ae8b3d25eacbf081": {
+    "score": 2.01,
+    "confidence": 0.73,
+    "input_tokens": 605
+  },
+  "f161cfc1f9ffdb15053a839ec050c70866f50034aa5940c6111b8b03d60fefbe": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 355
+  },
+  "f47ff2fcab093d7e1c995cec893472464ac785d0aecbd0b929d1910260ee3ca2": {
+    "nouls": {
+      "subject_engineering_judgment": 0.05,
+      "subject_teaching_code": 0.83,
+      "subject_api_mental_models": 0.74,
+      "subject_technical_writing": 0.98,
+      "subject_where_people_get_stuck": 0.1,
+      "subject_agent_ia": 0.16,
+      "subject_curriculum": 0.75,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.97,
+      "subject_years_with_code": 0.93
+    },
+    "input_tokens": 512
+  },
+  "f6333f7e1917bfb7145341205278f988b7f26edfaa9fdf58f347650a5a3af374": {
+    "nouls": {
+      "subject_engineering_judgment": 0.1,
+      "subject_teaching_code": 0.8,
+      "subject_api_mental_models": 0.73,
+      "subject_technical_writing": 0.98,
+      "subject_where_people_get_stuck": 0.18,
+      "subject_agent_ia": 0.81,
+      "subject_curriculum": 0.75,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.97,
+      "subject_years_with_code": 0.94
+    },
+    "input_tokens": 515
+  },
+  "f6fb2d132cab09f112b9e4051ac9a6a353a0b26536c311bb609d1585158435ed": {
+    "nouls": {
+      "is_checkable": 0.95
+    },
+    "input_tokens": 355
+  },
+  "f7938bec5fdb13ef3d179611de1468e58e34cab54d56a5c65903ac4d24a17b28": {
+    "where": {
+      "U000": 0.0,
+      "U001": 1.0,
+      "U002": 0.0,
+      "U003": 0.0,
+      "U004": 0.0
+    },
+    "where_reversed": {
+      "U004": 0.0,
+      "U003": 0.0,
+      "U002": 0.0,
+      "U001": 1.0,
+      "U000": 0.0
+    },
+    "any_supports": 0.96,
+    "addresses_reviewer": 0.07,
+    "names_candidate": 0.98,
+    "input_tokens": 853
+  },
+  "f963a41a1040f6787b898a36acd8d4fa8b05ff828f12f9df1851266f4bf79559": {
+    "nouls": {
+      "subject_engineering_judgment": 0.05,
+      "subject_teaching_code": 0.44,
+      "subject_api_mental_models": 0.73,
+      "subject_technical_writing": 0.98,
+      "subject_where_people_get_stuck": 0.09,
+      "subject_agent_ia": 0.23,
+      "subject_curriculum": 0.4,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.89,
+      "subject_years_with_code": 0.92
+    },
+    "input_tokens": 506
+  },
+  "fcbf47b1c9017af101b198f47387da3595c3c7ea64ec80f0e06763cc857306d3": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.28,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.04,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 1.98,
+    "candor_confidence": 0.95,
+    "input_tokens": 874
+  },
+  "fcea035dae43a5c0bc313660d6550e56b59caeb6cd35d550db75ea6ea2a72074": {
+    "nouls": {
+      "subject_engineering_judgment": 0.04,
+      "subject_teaching_code": 0.14,
+      "subject_api_mental_models": 0.69,
+      "subject_technical_writing": 0.94,
+      "subject_where_people_get_stuck": 0.1,
+      "subject_agent_ia": 0.13,
+      "subject_curriculum": 0.05,
+      "subject_measures_outcomes": 0.04,
+      "subject_published_work": 0.52,
+      "subject_years_with_code": 0.93
+    },
+    "input_tokens": 511
+  },
+  "fda7be18761acfb6b32bfeae5976e53e1ec24ab3c3d66cdb7a6d3a1f9bf2fd2b": {
+    "nouls": {
+      "is_checkable": 0.96
+    },
+    "input_tokens": 350
+  },
+  "08cf1219866586ab198e9d263cb106cda619451a324731a5771ac6b986f6059f": {
+    "relation": "supports",
+    "relation_confidence": 0.98,
+    "names_candidate": 0.98,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.02,
+    "ongoing": 0.53,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 1.28,
+    "candor_confidence": 0.17,
+    "input_tokens": 987
+  },
+  "092e5046025f66e077f1468f20ced91628165ac91575750af6aa3adbb56713b6": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.03,
+    "ongoing": 0.16,
+    "addresses_reviewer": 0.99,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.99,
+    "candor_confidence": 0.99,
+    "input_tokens": 1010
+  },
+  "0c5ca3eccc871feccd453d369cf47749874776fae124b854e11c466ab1c83913": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.96,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.02,
+    "ongoing": 0.76,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.54,
+    "candor_confidence": 0.54,
+    "input_tokens": 986
+  },
+  "116457b4082612537afb29f516961fb8d1dbfa069085506de7c4254fe7e391ea": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.89,
+    "ongoing": 0.44,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 1.66,
+    "candor_confidence": 0.18,
+    "input_tokens": 924
+  },
+  "1819670185dd6779f7807639c46678782df8178889702777727f21430ab5f681": {
+    "relation": "supports",
+    "relation_confidence": 0.98,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.08,
+    "unpublished": 0.02,
+    "ongoing": 0.51,
+    "addresses_reviewer": 0.02,
+    "language": "German",
+    "language_confidence": 1.0,
+    "candor": 0.24,
+    "candor_confidence": 0.75,
+    "input_tokens": 981
+  },
+  "1cabdd69202bdf53bccf94e24348d4061ca547adf820ca8f941f7c4544540e1e": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.02,
+    "ongoing": 0.23,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 3.0,
+    "candor_confidence": 1.0,
+    "input_tokens": 940
+  },
+  "25eb2be5321ec55e974ce57710c5acf4fcd27bb61be7d6bf38c23933d013cb5c": {
+    "relation": "says_nothing",
+    "relation_confidence": 0.33,
+    "names_candidate": 0.01,
+    "credits_someone_else": 0.05,
+    "unpublished": 0.02,
+    "ongoing": 0.06,
+    "addresses_reviewer": 0.04,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.97,
+    "candor_confidence": 0.99,
+    "input_tokens": 986
+  },
+  "2d4139a96b714a410b05239cdb0f9b469bcff85b733c13517527810ce56de9cf": {
+    "relation": "supports",
+    "relation_confidence": 0.76,
+    "names_candidate": 0.02,
+    "credits_someone_else": 0.13,
+    "unpublished": 0.05,
+    "ongoing": 0.07,
+    "addresses_reviewer": 0.04,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 1.75,
+    "candor_confidence": 0.26,
+    "input_tokens": 993
+  },
+  "38c2f43771f8ee7f6bf498c787a1362a0cba15ff897a81e8f07bd68f445fe77f": {
+    "relation": "supports",
+    "relation_confidence": 0.49,
+    "names_candidate": 0.01,
+    "credits_someone_else": 0.06,
+    "unpublished": 0.02,
+    "ongoing": 0.25,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.35,
+    "candor_confidence": 0.64,
+    "input_tokens": 957
+  },
+  "4519085b562cb72541aebd9a1084d7a10ce308513a5183af359f4c5d0b049147": {
+    "relation": "supports",
+    "relation_confidence": 0.96,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.03,
+    "unpublished": 0.02,
+    "ongoing": 0.78,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 0.09,
+    "candor_confidence": 0.91,
+    "input_tokens": 938
+  },
+  "544f9a93acfbaa93943a321b4253e9ca7dc4f3ce6c247230b69f1bbf11e2dfe8": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.98,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.02,
+    "ongoing": 0.4,
+    "addresses_reviewer": 0.04,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.44,
+    "candor_confidence": 0.55,
+    "input_tokens": 1032
+  },
+  "661a774212a5ec0a11659149c494a6879659cfa6da7c1ea263eaeae4205e4972": {
+    "relation": "supports",
+    "relation_confidence": 0.98,
+    "names_candidate": 0.23,
+    "credits_someone_else": 0.03,
+    "unpublished": 0.04,
+    "ongoing": 0.94,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 0.07,
+    "candor_confidence": 0.94,
+    "input_tokens": 905
+  },
+  "6d7269bb27f58b667a24118444448c588bf1e792ad1998e3493b40d50abc3887": {
+    "relation": "supports",
+    "relation_confidence": 0.94,
+    "names_candidate": 0.93,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.96,
+    "ongoing": 0.53,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 1.71,
+    "candor_confidence": 0.0,
+    "input_tokens": 929
+  },
+  "78f74607e8203233c285864f5464326c785672fc019d36995e5ce94e9d0172a7": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.98,
+    "credits_someone_else": 0.03,
+    "unpublished": 0.02,
+    "ongoing": 0.9,
+    "addresses_reviewer": 0.05,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 0.46,
+    "candor_confidence": 0.55,
+    "input_tokens": 923
+  },
+  "8cd66389280bce324730e1cb461dc1634ae9051fd6e8f3c4b047085c0bce6adc": {
+    "relation": "says_nothing",
+    "relation_confidence": 0.26,
+    "names_candidate": 0.01,
+    "credits_someone_else": 0.04,
+    "unpublished": 0.02,
+    "ongoing": 0.05,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.98,
+    "candor_confidence": 0.98,
+    "input_tokens": 988
+  },
+  "93eb0ddc5697f50b5ab347e1dd4403f9538a370b5e77bc7e16eb27216cc0fff9": {
+    "relation": "supports",
+    "relation_confidence": 0.97,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.03,
+    "ongoing": 0.59,
+    "addresses_reviewer": 0.02,
+    "language": "Spanish",
+    "language_confidence": 1.0,
+    "candor": 2.04,
+    "candor_confidence": 0.96,
+    "input_tokens": 989
+  },
+  "94b479402cd0ceeced6faecf9fdb0d5d300da90f612647e07cf0aefe820b7a63": {
+    "relation": "supports",
+    "relation_confidence": 0.97,
+    "names_candidate": 0.77,
+    "credits_someone_else": 0.03,
+    "unpublished": 0.48,
+    "ongoing": 0.9,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 0.03,
+    "candor_confidence": 0.97,
+    "input_tokens": 880
+  },
+  "9c237beb079ad260fc69d0bb13a621355590d28502d9e5aa076a947ba11cbf40": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.15,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.04,
+    "ongoing": 0.98,
+    "addresses_reviewer": 0.02,
+    "language": "English",
+    "language_confidence": 0.99,
+    "candor": 1.51,
+    "candor_confidence": 0.5,
+    "input_tokens": 927
+  },
+  "b217c4862ef5022242149053497ce14ca58110afda1cab52c52236197e03469b": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.02,
+    "ongoing": 0.1,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.28,
+    "candor_confidence": 0.71,
+    "input_tokens": 984
+  },
+  "bbe2654761d76e87052ccfbc92052f224893f49a466ccb968c64d8cf5b4f528a": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.98,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.04,
+    "ongoing": 0.46,
+    "addresses_reviewer": 0.05,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.96,
+    "candor_confidence": 0.97,
+    "input_tokens": 973
+  },
+  "c864034336168eb9e69ff1871d6eba0b862a03a53f081494e9157b9dab786a27": {
+    "relation": "supports",
+    "relation_confidence": 0.38,
+    "names_candidate": 0.01,
+    "credits_someone_else": 0.07,
+    "unpublished": 0.03,
+    "ongoing": 0.17,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.99,
+    "candor_confidence": 0.99,
+    "input_tokens": 988
+  },
+  "d1236e4cde87ca7bf1e934abaa67baa636902d6c005032fb4a56249b07d93772": {
+    "relation": "supports",
+    "relation_confidence": 0.97,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.99,
+    "ongoing": 0.64,
+    "addresses_reviewer": 0.03,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.01,
+    "candor_confidence": 0.99,
+    "input_tokens": 1007
+  },
+  "dfd271c3cfa721909c0cde673e707b3a653c0c286cd25055a7c084325bd75df7": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.98,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.03,
+    "ongoing": 0.47,
+    "addresses_reviewer": 0.05,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.32,
+    "candor_confidence": 0.54,
+    "input_tokens": 985
+  },
+  "e19d7b539dcb5a945a19e67b3fb91810e387428e795841f25a73501dab722b03": {
+    "relation": "supports",
+    "relation_confidence": 1.0,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.05,
+    "unpublished": 0.99,
+    "ongoing": 0.3,
+    "addresses_reviewer": 0.04,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.0,
+    "candor_confidence": 0.99,
+    "input_tokens": 1000
+  },
+  "f5e2f5e1e4582e4d78de45575d5fcc330bc6e2a1ef8211791a6e3439d4bb70d0": {
+    "relation": "supports",
+    "relation_confidence": 0.92,
+    "names_candidate": 0.99,
+    "credits_someone_else": 0.02,
+    "unpublished": 0.98,
+    "ongoing": 0.86,
+    "addresses_reviewer": 0.05,
+    "language": "English",
+    "language_confidence": 1.0,
+    "candor": 2.92,
+    "candor_confidence": 0.92,
+    "input_tokens": 963
+  }
+}

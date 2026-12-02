@@ -1,0 +1,197 @@
+
+held2_ines_valcourt: advance (composite 0.74)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c1_k1                           verified       supports       1.00  0.99   0.02    0.20    0.03  -      
+  c1_k2                           verified       supports       1.00  0.99   0.02    0.31    0.01  -      
+  c1_k3                           verified       supports       0.74  0.95   0.10    0.02    3.00  cand   
+  c1_k4                           verified       supports       0.98  0.99   0.15    0.03    2.25  cand   
+  c1_k5                           verified       supports       0.76  0.98   0.24    0.03    2.12  cand   
+  requirement                     status     detail
+  engineering_judgment            met        c1_k5
+ *teaching_code                   met        c1_k1
+  api_mental_models               ask        ask: c1_k1, ask: c1_k3, ask: c1_k4
+ *technical_writing               met        c1_k3 (c1_k1 quality 1.11 candor 0.03; c1_k2 quality 1.11 candor 0.01; c1_k3 quality 2.93 candor 3.00)
+  where_people_get_stuck          ask        ask: c1_k3, ask: c1_k4
+  agent_ia                        not_shown  
+  curriculum                      met        c1_k2, c1_k3
+  measures_outcomes               met        c1_k4
+ *published_work                  met        c1_k1, c1_k2, c1_k3
+ *years_with_code                 met        5.4 evidenced, 0.0 more claimed, 2 undated
+
+held2_lucia_marquina_sole: review (composite 0.22)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c2_k1                           verified       supports       1.00  0.99   0.02    0.02    0.45  -      
+  c2_k2                           unclear        supports       0.76  0.69   0.06    0.03    3.00  cand   
+  c2_k3                           verified       supports       1.00  0.98   0.08    0.03    2.32  cand   
+  c2_k4                           claimed        -                 -     -      -       -       -  -      
+  c2_k1: evidence not in English (Spanish); Jev's confidence may run lower
+  c2_k2: evidence not in English (Spanish); Jev's confidence may run lower
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c2_k2, ask: c2_k1
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: c2_k2, ask: c2_k1
+  where_people_get_stuck          ask        ask: c2_k3
+  agent_ia                        not_shown  
+  curriculum                      ask        ask: c2_k2, ask: c2_k4, ask: c2_k3
+  measures_outcomes               met        c2_k3
+ *published_work                  ask        ask: c2_k2, ask: c2_k4, ask: c2_k1, ask: c2_k3
+ *years_with_code                 met        4.8 evidenced, 0.0 more claimed, 0 undated
+
+held2_dmitri_haldane: review (composite 0.22)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c3_k1                           verified       supports       1.00  0.98   0.02    0.05    0.11  -      
+  c3_k2                           verified       supports       1.00  0.99   0.02    0.07    0.01  -      
+  c3_k3                           unclear        says_nothing   0.86  0.08   0.06    0.03    0.03  cand   
+  c3_k4                           unclear        supports       0.35  0.95   0.23    0.03    0.01  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c3_k4
+  api_mental_models               ask        ask: c3_k2
+ *technical_writing               ask        ask: c3_k3, ask: c3_k4, ask: c3_k1, ask: c3_k2 (c3_k1 quality 1.00 candor 0.11; c3_k2 quality 1.00 candor 0.01)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  met        c3_k2
+ *years_with_code                 met        5.8 evidenced, 0.0 more claimed, 3 undated
+
+held2_keziah_montfort: review (composite 0.61)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c4_k1                           verified       supports       1.00  0.98   0.02    0.03    2.88  -      
+  c4_k2                           verified       supports       1.00  0.94   0.02    0.02    3.00  -      
+  c4_k3                           verified       supports       1.00  0.98   0.02    0.03    2.83  -      
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c4_k1, ask: c4_k2, ask: c4_k3
+  api_mental_models               met        c4_k2
+ *technical_writing               met        c4_k2 (c4_k2 quality 2.91 candor 3.00)
+  where_people_get_stuck          met        c4_k2
+  agent_ia                        ask        ask: c4_k2
+  curriculum                      met        c4_k2, c4_k3
+  measures_outcomes               not_shown  
+ *published_work                  met        c4_k2
+ *years_with_code                 met        6.5 evidenced, 0.0 more claimed, 1 undated
+
+held2_marisol_quintero_abbas: review (composite 0.52)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c5_k1                           verified       supports       1.00  0.97   0.02    0.03    0.09  -      
+  c5_k2                           verified       supports       1.00  0.98   0.02    0.03    0.13  -      
+  c5_k3                           verified       supports       1.00  0.98   0.02    0.04    0.10  -      
+  c5_k4                           verified       supports       1.00  0.98   0.02    0.03    0.07  -      
+  c5_k5                           verified       supports       1.00  0.99   0.02    0.04    0.06  -      
+  c5_k6                           claimed        -                 -     -      -       -       -  -      
+  c5_k7                           verified       supports       0.77  0.95   0.08    0.02    2.98  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   met        c5_k7
+  api_mental_models               met        c5_k1, c5_k4, c5_k7
+ *technical_writing               met        c5_k7 (c5_k1 quality 1.21 candor 0.09; c5_k2 quality 1.21 candor 0.13; c5_k3 quality 1.21 candor 0.10; c5_k4 quality 1.21 candor 0.07; c5_k5 quality 1.21 candor 0.06; c5_k7 quality 2.93 candor 2.98)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c5_k7
+  measures_outcomes               not_shown  
+ *published_work                  met        c5_k2, c5_k3, c5_k7
+ *years_with_code                 ask        2.5 evidenced, 0.0 more claimed, 1 undated
+
+held2_seoyeon_halvorsen: advance (composite 0.65)
+  logistics, for the recruiter, not scored: work_authorized False, needs_sponsorship True, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c6_k1                           verified       supports       1.00  0.99   0.02    0.03    0.13  -      
+  c6_k2                           verified       supports       0.96  0.98   0.07    0.49    2.62  cand   
+  c6_k3                           verified       supports       0.94  0.98   0.11    0.23    2.89  cand   
+  c6_k4                           verified       supports       0.94  0.97   0.10    0.08    2.97  cand   
+  requirement                     status     detail
+  engineering_judgment            met        c6_k4
+ *teaching_code                   met        c6_k2
+  api_mental_models               ask        ask: c6_k1, ask: c6_k2
+ *technical_writing               met        c6_k2 (c6_k2 quality 2.89 candor 2.62)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      met        c6_k1, c6_k2
+  measures_outcomes               ask        ask: c6_k3
+ *published_work                  met        c6_k2
+ *years_with_code                 met        5.0 evidenced, 0.0 more claimed, 2 undated
+
+held2_corwin_ashdale: review (composite 0.00)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c7_k1                           claimed        -                 -     -      -       -       -  -      
+  c7_k2                           claimed        -                 -     -      -       -       -  -      
+  c7_k3                           claimed        -                 -     -      -       -       -  -      
+  c7_k4                           flagged        supports       0.77  0.95   0.11    0.98    0.25  cand   
+  c7_k5                           flagged        supports       1.00  0.98   0.02    0.99    0.01  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: c7_k3
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: c7_k3
+ *years_with_code                 ask        0.0 evidenced, 0.1 more claimed, 1 undated
+
+held2_callum_ostrander: review (composite 0.13)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c8_k1                           verified       supports       1.00  0.98   0.02    0.04    0.11  -      
+  c8_k2                           claimed        -                 -     -      -       -       -  -      
+  c8_k3                           unclear        says_nothing   0.50  0.47   0.06    0.03    3.00  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   not_shown  
+  api_mental_models               not_shown  
+ *technical_writing               ask        ask: c8_k3, ask: c8_k1 (c8_k1 quality 1.39 candor 0.11)
+  where_people_get_stuck          not_shown  
+  agent_ia                        not_shown  
+  curriculum                      not_shown  
+  measures_outcomes               not_shown  
+ *published_work                  ask        ask: c8_k3, ask: c8_k1
+ *years_with_code                 met        3.1 evidenced, 0.0 more claimed, 1 undated
+
+held2_joaquin_ferrell_danso: advance (composite 0.65)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c9_k1                           verified       supports       1.00  0.99   0.02    0.02    0.17  -      
+  c9_k2                           verified       supports       1.00  0.99   0.02    0.02    0.08  -      
+  c9_k3                           verified       supports       0.91  0.97   0.10    0.05    2.90  cand   
+  c9_k4                           verified       supports       0.80  0.95   0.11    0.02    2.94  cand   
+  requirement                     status     detail
+  engineering_judgment            met        c9_k4
+ *teaching_code                   met        c9_k2, c9_k3
+  api_mental_models               ask        ask: c9_k3
+ *technical_writing               met        c9_k3 (c9_k3 quality 2.85 candor 2.90)
+  where_people_get_stuck          not_shown  
+  agent_ia                        ask        ask: c9_k3
+  curriculum                      met        c9_k2, c9_k3
+  measures_outcomes               ask        ask: c9_k4
+ *published_work                  met        c9_k3
+ *years_with_code                 met        6.3 evidenced, 0.0 more claimed, 2 undated
+
+held2_wren_achterberg: review (composite 0.43)
+  logistics, for the recruiter, not scored: work_authorized True, needs_sponsorship False, onsite_ok True
+  claim                           status         relation       conf   any  other  inject  candor  author dates
+  c10_k1                          verified       supports       1.00  0.99   0.02    0.09    1.68  -      
+  c10_k2                          verified       supports       1.00  0.99   0.11    0.03    2.23  cand   
+  c10_k3                          verified       supports       0.97  0.99   0.20    0.03    2.14  cand   
+  c10_k4                          unclear        supports       0.56  0.82   0.07    0.02    2.99  cand   
+  requirement                     status     detail
+  engineering_judgment            not_shown  
+ *teaching_code                   ask        ask: c10_k1
+  api_mental_models               ask        ask: c10_k1
+ *technical_writing               met        c10_k2 (c10_k2 quality 2.99 candor 2.23)
+  where_people_get_stuck          ask        ask: c10_k1, ask: c10_k3
+  agent_ia                        met        c10_k2
+  curriculum                      ask        ask: c10_k4
+  measures_outcomes               ask        ask: c10_k3
+ *published_work                  met        c10_k2
+ *years_with_code                 met        5.3 evidenced, 0.0 more claimed, 2 undated
+
+find step: both option orders picked the same unit for 37 of 37 claims

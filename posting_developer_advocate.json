@@ -1,0 +1,102 @@
+{
+  "id": "typesafe-developer-advocate",
+  "title": "Developer Advocate",
+  "source": "https://jobs.ashbyhq.com/typesafe-ai/4537eb37-94a3-43d6-9760-6f41c125aba4",
+  "retrieved": "2026-11-24",
+  "retrieved_via": "https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiJobPosting (jobPosting title, descriptionHtml)",
+  "note": "Requirement text copied word for word from the posting's 'What we're looking for' and 'Nice to have' lists. Weights and must flags are ours, set before any run against this posting. No requirement here is about the quality of writing: content_production asks for experience producing content, and compelling_demos is about demos, not prose. So none uses judge: artifact (declared change 2).",
+  "requirements": [
+    {
+      "id": "public_presenter",
+      "kind": "judgment",
+      "weight": 3,
+      "must": true,
+      "text": "A strong public presenter. People want to listen to you. You hold a room, whether it's 20 people at a meetup or 2,000 at a keynote.",
+      "subject": "presenting to an audience, such as a talk, a keynote, or a meetup",
+      "rationale": "Weight 3 and a must: the posting calls the role 'the public face of TypeSafe' and lists talks first."
+    },
+    {
+      "id": "teach_mixed_audience",
+      "kind": "judgment",
+      "weight": 3,
+      "must": true,
+      "text": "You can teach a mixed audience. You explain hard ideas simply for newcomers without losing the experts in the room, and you can go deep when the advanced folks push.",
+      "subject": "teaching technical ideas to an audience",
+      "rationale": "Weight 3 and a must: 'teach large audiences what's possible' is named as the job itself."
+    },
+    {
+      "id": "hard_questions",
+      "kind": "judgment",
+      "weight": 2,
+      "must": false,
+      "text": "You handle hard questions well. You can speak candidly about limitations and criticism in front of an audience, stay calm, and come out with more trust than you went in with.",
+      "subject": "answering questions or criticism from an audience",
+      "rationale": "Weight 2, not a must: it matters, but it shows live, so documents rarely evidence it and an interview should test it."
+    },
+    {
+      "id": "compelling_demos",
+      "kind": "judgment",
+      "weight": 3,
+      "must": true,
+      "text": "You build compelling demos, and you know what makes one compelling. You can tell the difference between a demo that lands and one that doesn't.",
+      "subject": "building demos",
+      "rationale": "Weight 3 and a must: 'Every talk you give should come with a demo you made yourself.'"
+    },
+    {
+      "id": "builds_independently",
+      "kind": "judgment",
+      "weight": 2,
+      "must": false,
+      "text": "You build independently. You can ship working demos on your own. Using AI coding tools is encouraged, but you understand what you've built well enough to explain it and answer questions about it live.",
+      "subject": "building and shipping working software on one's own",
+      "rationale": "Weight 2, not a must: it overlaps compelling_demos, which already carries the must, so it adds weight without a second gate."
+    },
+    {
+      "id": "new_technology",
+      "kind": "judgment",
+      "weight": 1,
+      "must": false,
+      "text": "You love building with new technology. You stay current on what's new in AI and are excited to try it. Original or contrarian opinions you can defend are a plus.",
+      "subject": "building with new technology, including AI",
+      "rationale": "Weight 1, not a must: enthusiasm is hard to evidence in documents and easy to claim."
+    },
+    {
+      "id": "believes_mission",
+      "kind": "judgment",
+      "weight": 1,
+      "must": false,
+      "text": "You believe in what we're building. You're enthusiastic about TypeSafe and our mission, and it shows.",
+      "subject": "interest in TypeSafe or its mission",
+      "rationale": "Weight 1, not a must: it is about TypeSafe specifically, so prior public evidence is not expected."
+    },
+    {
+      "id": "years_swe_or_advocate",
+      "kind": "years",
+      "weight": 3,
+      "must": true,
+      "more_than_years": 3,
+      "years_of": "work as a software engineer or a developer advocate",
+      "text": "Have >3 yrs experience as a SWE or developer advocate",
+      "subject": "work as a software engineer or a developer advocate",
+      "rationale": "Weight 3 and a must: the posting states a minimum, and the count is arithmetic in code."
+    },
+    {
+      "id": "developer_following",
+      "kind": "judgment",
+      "weight": 1,
+      "must": false,
+      "text": "An established following or reputation in the developer community",
+      "subject": "a following or reputation in the developer community",
+      "rationale": "Weight 1, not a must: the posting lists it under 'Nice to have'."
+    },
+    {
+      "id": "content_production",
+      "kind": "judgment",
+      "weight": 1,
+      "must": false,
+      "text": "Experience producing audio, video, or other content",
+      "subject": "producing audio, video, or other content",
+      "rationale": "Weight 1, not a must: the posting lists it under 'Nice to have'."
+    }
+  ]
+}

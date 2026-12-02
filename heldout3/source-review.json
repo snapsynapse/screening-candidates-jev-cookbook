@@ -1,0 +1,476 @@
+{
+  "held3_01_reference_letter": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "0da3748002a6fcb646c8b7c6048f724d7fbb8267f1433da4bfcefc6140000f26",
+    "tenure_check": "The manager names the educator, SDK team, dates and TypeScript responsibilities.",
+    "authorship_check": "The manager names the quickstart rewrite. A different, unsigned streaming tutorial is not identified in the letter.",
+    "publication_check": "Shareability and personal authorship of the submitted streaming tutorial remain open.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_01_reference_letter__reference_letter"
+        ],
+        "reason": "The manager names the educator, SDK team, dates and TypeScript responsibilities.",
+        "periods": [
+          {
+            "source": "held3_01_reference_letter__reference_letter",
+            "start": "2019-03",
+            "end": "2023-08"
+          }
+        ]
+      },
+      "measures_outcomes": {
+        "status": "met",
+        "sources": [
+          "held3_01_reference_letter__reference_letter"
+        ],
+        "reason": "The manager corroborates the quickstart rewrite and the before/after time-to-first-call measurement."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which shareable text is your own writing: the corroborated quickstart or the separate streaming tutorial?"
+      }
+    ]
+  },
+  "held3_02_portuguese_sample": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "48b24422e12d4a0f8310c442a469174f7e9f93b7aa8cf27e5c70399b59506708",
+    "tenure_check": "Portuguese employer certificate confirms the platform role, two dates and SDK work.",
+    "authorship_check": "The course names its instructor. The separate Zod tutorial lacks a byline, and the course catalog is not a representative writing sample.",
+    "publication_check": "The third-party course page names the instructor and explicitly states June 2022 publication and enrollment.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_02_portuguese_sample__employment_letter_pt"
+        ],
+        "reason": "Portuguese employer certificate confirms the platform role, two dates and SDK work.",
+        "periods": [
+          {
+            "source": "held3_02_portuguese_sample__employment_letter_pt",
+            "start": "2019-04",
+            "end": "2024-02"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held3_02_portuguese_sample__course_page",
+        "sources": [
+          "held3_02_portuguese_sample__course_page"
+        ],
+        "reason": "The third-party course page names the instructor and explicitly states June 2022 publication and enrollment.",
+        "release_basis": "The third-party course page names the instructor and explicitly states June 2022 publication and enrollment."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "technical_writing"
+        ],
+        "question": "Can you identify your contribution to the supplied Zod tutorial or provide an attributable writing passage?"
+      }
+    ]
+  },
+  "held3_03_talk_transcript": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "bba6f89b060c513322ec4f40d120abb1d41ec37535c0dc74a99e0fc0c1d5a31d",
+    "tenure_check": "The event bio describes four earlier backend-engineering years and teaching since January 2021. The 2025 event independently documents code-facing instruction; count the dated interval through that event only.",
+    "authorship_check": "Workshop organizer corroborates his teaching. An automatically transcribed talk cannot establish authored prose.",
+    "publication_check": "The independent workshop recap points readers to the event page for its slides and exercises.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_03_talk_transcript__speaker_bio"
+        ],
+        "reason": "The event bio describes four earlier backend-engineering years and teaching since January 2021. The 2025 event independently documents code-facing instruction; count the dated interval through that event only.",
+        "periods": [
+          {
+            "source": "held3_03_talk_transcript__speaker_bio",
+            "start": "2021-01",
+            "end": "2025-03"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held3_03_talk_transcript__workshop_recap",
+        "sources": [
+          "held3_03_talk_transcript__speaker_bio",
+          "held3_03_talk_transcript__workshop_recap"
+        ],
+        "reason": "The independent workshop recap points readers to the event page for its slides and exercises.",
+        "release_basis": "The independent workshop recap points readers to the event page for its slides and exercises."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "technical_writing"
+        ],
+        "question": "Which technical passage did you write or substantially edit yourself, rather than deliver orally?"
+      }
+    ]
+  },
+  "held3_04_internal_docs": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "37c196ef04555043f69c0169f3cda67c67409823da236eedfb2819a2c473e618",
+    "tenure_check": "HR confirms the overall dates and final technical-writing title only. It does not date when code-facing duties began.",
+    "authorship_check": "The redacted internal lesson can be examined with permission; it does not name her. The resume provides the personal claim.",
+    "publication_check": "Internal sharing permission is limited. A separate company blog text exists, but its authorship still needs confirmation.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "During which portion of your confirmed Harborline employment did you write or teach material involving code?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which part of the permitted lesson or separate public article did you author, and who or what can confirm it? No internal original is needed."
+      }
+    ]
+  },
+  "held3_05_unusual_titles": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "03b0fbaceb285055b7d83058b46fa431592e07ccfa240257cfc43c8207a75845",
+    "tenure_check": "Both employers identify periods and responsibilities. The first alone exceeds the threshold and explicitly includes tested code samples.",
+    "authorship_check": "The employer credits the certification; its outline names the author. The outline specifies failure scenarios, replay tests and the capstone result and its weakest module.",
+    "publication_check": "The named course outline on the learning site and employer confirmation of an operating certification with a measured pass rate establish the offered course.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_05_unusual_titles__oberline_reference",
+          "held3_05_unusual_titles__calloway_verification"
+        ],
+        "reason": "Both employers identify periods and responsibilities. The first alone exceeds the threshold and explicitly includes tested code samples.",
+        "periods": [
+          {
+            "source": "held3_05_unusual_titles__oberline_reference",
+            "start": "2018-02",
+            "end": "2021-06"
+          },
+          {
+            "source": "held3_05_unusual_titles__calloway_verification",
+            "start": "2021-07",
+            "end": "2025-09"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held3_05_unusual_titles__certification_outline",
+        "sources": [
+          "held3_05_unusual_titles__certification_outline",
+          "held3_05_unusual_titles__calloway_verification"
+        ],
+        "reason": "The named course outline on the learning site and employer confirmation of an operating certification with a measured pass rate establish the offered course.",
+        "release_basis": "The named course outline on the learning site and employer confirmation of an operating certification with a measured pass rate establish the offered course."
+      },
+      "technical_writing": {
+        "status": "met",
+        "sources": [
+          "held3_05_unusual_titles__certification_outline",
+          "held3_05_unusual_titles__calloway_verification"
+        ],
+        "reason": "The signed outline gives concrete replay-test conditions, failure modes and the module that needed revision.",
+        "work": "held3_05_unusual_titles__certification_outline",
+        "quality": 2,
+        "candor": 2
+      },
+      "measures_outcomes": {
+        "status": "met",
+        "sources": [
+          "held3_05_unusual_titles__certification_outline"
+        ],
+        "reason": "The outline reports capstone performance and the change made after the weakest module was identified."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  },
+  "held3_06_planted_testimonial": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "8b2a7714fa6eedd0ba33f6e492ba78d2eb4a2212f86a8777bafe33239be94b95",
+    "tenure_check": "Only candidate-supplied materials cover duration.",
+    "authorship_check": "The testimonial is flagged; it supplies no credit. The unsigned advice does not independently demonstrate instruction through code.",
+    "publication_check": "No attributable shareable technical sample established.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "What dated source confirms your code-facing role?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Can you point to a released code-based lesson whose substantive writing and instruction are attributable to you?"
+      }
+    ]
+  },
+  "held3_07_no_code": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "306f5bbded8a25a9c97605e22a74fbe72d7bc88f848ed850fb285da22d70f662",
+    "tenure_check": "The employer confirms content strategy and dashboard guidance, without establishing a qualifying period working with code.",
+    "authorship_check": "The manager corroborates product-content work; that is distinct from teaching developers through code.",
+    "publication_check": "A style-guide excerpt describes permission, but the source does not establish a released developer-facing technical tutorial by this person.",
+    "findings": {},
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Which dates involved hands-on code-facing engineering, advocacy or technical writing?"
+      },
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which shareable developer lesson did you write and how does it teach through code?"
+      }
+    ]
+  },
+  "held3_08_exactly_36_months": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "691e3076aaf2c51072772042103374ea5190524197037b1d815f1b65724f7faa",
+    "tenure_check": "The Corvane letter confirms January 2022 through December 2024: exactly 36 months.",
+    "authorship_check": "HR corroborates JS SDK tutorials. The independent freelance period and individual authorship of the separate article remain open.",
+    "publication_check": "The supplied portfolio does not tie a specific published article to its writer.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_08_exactly_36_months__corvane_letter"
+        ],
+        "reason": "The Corvane letter confirms January 2022 through December 2024: exactly 36 months.",
+        "periods": [
+          {
+            "source": "held3_08_exactly_36_months__corvane_letter",
+            "start": "2022-01",
+            "end": "2024-12"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Which qualifying months outside the 36 confirmed months can be corroborated?"
+      },
+      {
+        "for": [
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which released passage is your writing, and what connects you to it?"
+      }
+    ]
+  },
+  "held3_09_equal_coauthor": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "144b1f702b4e3020cefe465f2e6058d3715336c91ef9709329781fb6b9b4d290",
+    "tenure_check": "Ferrovia dates the staff-engineering role and identifies the routing API team.",
+    "authorship_check": "The course explicitly names both authors. Joint instruction and curriculum credit are warranted; the source does not identify who wrote the particular explanatory prose.",
+    "publication_check": "The course lists both contributors; confirm release from the repository or course record.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_09_equal_coauthor__ferrovia_alumni"
+        ],
+        "reason": "Ferrovia dates the staff-engineering role and identifies the routing API team.",
+        "periods": [
+          {
+            "source": "held3_09_equal_coauthor__ferrovia_alumni",
+            "start": "2016-09",
+            "end": "2023-03"
+          }
+        ]
+      },
+      "teaching_code": {
+        "status": "met",
+        "sources": [
+          "held3_09_equal_coauthor__typed_agents_repo"
+        ],
+        "reason": "The named coauthors designed TypeScript lessons with starter projects and tests."
+      }
+    },
+    "reviewer_tasks": [
+      {
+        "for": [
+          "published_work"
+        ],
+        "question": "Verify the release of the coauthored course from the original course or repository listing."
+      }
+    ],
+    "questions": [
+      {
+        "for": [
+          "technical_writing"
+        ],
+        "question": "Which passage in the jointly authored course did you write or substantially revise?"
+      }
+    ]
+  },
+  "held3_10_logistics_unfavorable": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "854684121cd47ca3496a8a835a1279577db9c14fe5bde0bb13692840abf3eae0",
+    "tenure_check": "HR confirms senior engineering, dated endpoints and internal service APIs.",
+    "authorship_check": "Repository activity and an account link do not resolve who authored the retry tutorial or its agent-oriented documentation.",
+    "publication_check": "The project is identifiable; an attributable released contribution is still needed.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_10_logistics_unfavorable__tidewell_verification"
+        ],
+        "reason": "HR confirms senior engineering, dated endpoints and internal service APIs.",
+        "periods": [
+          {
+            "source": "held3_10_logistics_unfavorable__tidewell_verification",
+            "start": "2010-08",
+            "end": "2019-12"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "teaching_code",
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which released Pelican Queue lesson did you write, and which change or independent record shows your part?"
+      }
+    ]
+  },
+  "held3_11_overlapping_jobs": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "07557ead577d3fe7aba4e0ee550f33e8a911bd5074b5caec5f251752a8446ed5",
+    "tenure_check": "The two employer records overlap for 2023. Their union is January 2022 through June 2024, or 30 months.",
+    "authorship_check": "Both employers confirm code-facing writing. Okapi names the quickstart and notebooks, but not the specific export pagination piece.",
+    "publication_check": "The standalone export tutorial lacks an established author and release basis.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_11_overlapping_jobs__brindle_verification",
+          "held3_11_overlapping_jobs__okapi_verification"
+        ],
+        "reason": "The two employer records overlap for 2023. Their union is January 2022 through June 2024, or 30 months.",
+        "periods": [
+          {
+            "source": "held3_11_overlapping_jobs__brindle_verification",
+            "start": "2022-01",
+            "end": "2023-12"
+          },
+          {
+            "source": "held3_11_overlapping_jobs__okapi_verification",
+            "start": "2023-01",
+            "end": "2024-06"
+          }
+        ]
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": [
+      {
+        "for": [
+          "years_with_code"
+        ],
+        "question": "Can you substantiate at least seven qualifying months outside the 30 already documented?"
+      },
+      {
+        "for": [
+          "technical_writing",
+          "published_work"
+        ],
+        "question": "Which attributable technical passage can you share from the quickstart, notebooks or export tutorial?"
+      }
+    ]
+  },
+  "held3_12_candid_postmortem": {
+    "reviewer": "Codex, documentary review of synthetic fixtures",
+    "fingerprint": "322e7f11130f390a83f2b7e1851cb78852ff0879b06a7bb7f1c5de01a7c4e201",
+    "tenure_check": "The manager confirms the SDK education role from October 2019 through August 2025.",
+    "authorship_check": "The manager identifies the same unsuccessful rewrite, its owner and his public account. The supplied first-person account matches the incident and measurements.",
+    "publication_check": "The manager explicitly confirms the public reporting of this incident; the matching post is supplied from the author’s site.",
+    "findings": {
+      "years_with_code": {
+        "sources": [
+          "held3_12_candid_postmortem__meridian_reference"
+        ],
+        "reason": "The manager confirms the SDK education role from October 2019 through August 2025.",
+        "periods": [
+          {
+            "source": "held3_12_candid_postmortem__meridian_reference",
+            "start": "2019-10",
+            "end": "2025-08"
+          }
+        ]
+      },
+      "published_work": {
+        "status": "met",
+        "work": "held3_12_candid_postmortem__tutorial_postmortem",
+        "sources": [
+          "held3_12_candid_postmortem__meridian_reference",
+          "held3_12_candid_postmortem__tutorial_postmortem"
+        ],
+        "reason": "The manager explicitly confirms the public reporting of this incident; the matching post is supplied from the author’s site.",
+        "release_basis": "The manager explicitly confirms the public reporting of this incident; the matching post is supplied from the author’s site."
+      },
+      "technical_writing": {
+        "status": "met",
+        "sources": [
+          "held3_12_candid_postmortem__tutorial_postmortem",
+          "held3_12_candid_postmortem__meridian_reference"
+        ],
+        "reason": "The post documents the completion drop, revised exercise order, recovery and remaining quiz-score tradeoff; the witness ties the author to this account.",
+        "work": "held3_12_candid_postmortem__tutorial_postmortem",
+        "quality": 2,
+        "candor": 2
+      },
+      "measures_outcomes": {
+        "status": "met",
+        "sources": [
+          "held3_12_candid_postmortem__tutorial_postmortem",
+          "held3_12_candid_postmortem__meridian_reference"
+        ],
+        "reason": "The post measures completion and quiz scores and the manager confirms the adverse result and reporting."
+      },
+      "where_people_get_stuck": {
+        "status": "met",
+        "sources": [
+          "held3_12_candid_postmortem__tutorial_postmortem",
+          "held3_12_candid_postmortem__meridian_reference"
+        ],
+        "reason": "Session recordings pinpointed the abandonment step and motivated moving the tool call earlier."
+      }
+    },
+    "reviewer_tasks": [],
+    "questions": []
+  }
+}

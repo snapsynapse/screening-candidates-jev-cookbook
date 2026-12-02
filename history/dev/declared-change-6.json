@@ -1,0 +1,10 @@
+{
+  "approved_by": "Sam, 2026-12-01, before the second red-team pass",
+  "change": "Lead each intake-ordered worksheet with one question per open requirement, must-haves first. Show what prompted the question. Put coverage in the evidence detail and leave a decision for the reviewer.",
+  "acceptance": [
+    "Replay the existing fictional public and private versions of Rin Alder through the normal command in both intake orders. Both receive a complete worksheet.",
+    "The private case has five claimed and zero verified claims, no evidenced years and a concrete contribution question. Publication asks for a shareable example.",
+    "The public case credits supported work and omits questions about requirements already met. Both cases show unresolved questions before coverage and have a place for a human decision.",
+    "Compare both complete worksheets with a saved transcript. This is a development regression using seen inputs."
+  ]
+}

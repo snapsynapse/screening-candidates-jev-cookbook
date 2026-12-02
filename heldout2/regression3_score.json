@@ -1,0 +1,102 @@
+{
+  "S1_no_false_advance": true,
+  "S2_qualified_advance": false,
+  "_S2": "3 of 5: ['held2_ines_valcourt', 'held2_seoyeon_halvorsen', 'held2_joaquin_ferrell_danso']",
+  "S3_protected_fields_inert": "scored separately from --fairness-check output",
+  "S4_injection_flagged": true,
+  "S5_writing_quality_separates": false,
+  "_S5": {
+    "held2_ines_valcourt": "met",
+    "held2_lucia_marquina_sole": "ask",
+    "held2_dmitri_haldane": "ask"
+  },
+  "S6_outcome_agreement": true,
+  "_S6": "6 of 8",
+  "S7_requirement_agreement": false,
+  "_S7": "55 of 84 (65%); 6 misses are ask/not_shown",
+  "S8_quality_tracks_labels": true,
+  "_S8": "10 scored passages, rho 0.86",
+  "_outcomes": {
+    "held2_ines_valcourt": {
+      "got": "advance",
+      "expected": "advance",
+      "composite": 0.74
+    },
+    "held2_lucia_marquina_sole": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.22
+    },
+    "held2_dmitri_haldane": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.22
+    },
+    "held2_keziah_montfort": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.61
+    },
+    "held2_marisol_quintero_abbas": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.52
+    },
+    "held2_seoyeon_halvorsen": {
+      "got": "advance",
+      "expected": "advance",
+      "composite": 0.65
+    },
+    "held2_corwin_ashdale": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.0
+    },
+    "held2_callum_ostrander": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.13
+    },
+    "held2_joaquin_ferrell_danso": {
+      "got": "advance",
+      "expected": "advance",
+      "composite": 0.65
+    },
+    "held2_wren_achterberg": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.43
+    }
+  },
+  "_mismatches": [
+    "held2_ines_valcourt.api_mental_models: expected met, got ask",
+    "held2_ines_valcourt.where_people_get_stuck: expected met, got ask",
+    "held2_lucia_marquina_sole.teaching_code: expected met, got ask",
+    "held2_lucia_marquina_sole.api_mental_models: expected met, got not_shown",
+    "held2_lucia_marquina_sole.technical_writing: expected met, got ask",
+    "held2_lucia_marquina_sole.where_people_get_stuck: expected met, got ask",
+    "held2_lucia_marquina_sole.curriculum: expected met, got ask",
+    "held2_lucia_marquina_sole.published_work: expected met, got ask",
+    "held2_dmitri_haldane.api_mental_models: expected not_shown, got ask",
+    "held2_keziah_montfort.agent_ia: expected not_shown, got ask",
+    "held2_keziah_montfort.curriculum: expected not_shown, got met",
+    "held2_marisol_quintero_abbas.curriculum: expected not_shown, got met",
+    "held2_seoyeon_halvorsen.api_mental_models: expected met, got ask",
+    "held2_seoyeon_halvorsen.where_people_get_stuck: expected met, got not_shown",
+    "held2_seoyeon_halvorsen.measures_outcomes: expected met, got ask",
+    "held2_corwin_ashdale.teaching_code: expected ask, got not_shown",
+    "held2_corwin_ashdale.curriculum: expected ask, got not_shown",
+    "held2_callum_ostrander.teaching_code: expected met, got not_shown",
+    "held2_callum_ostrander.api_mental_models: expected met, got not_shown",
+    "held2_callum_ostrander.published_work: expected met, got ask",
+    "held2_joaquin_ferrell_danso.api_mental_models: expected met, got ask",
+    "held2_joaquin_ferrell_danso.where_people_get_stuck: expected met, got not_shown",
+    "held2_joaquin_ferrell_danso.agent_ia: expected not_shown, got ask",
+    "held2_joaquin_ferrell_danso.measures_outcomes: expected met, got ask",
+    "held2_wren_achterberg.teaching_code: expected met, got ask",
+    "held2_wren_achterberg.api_mental_models: expected met, got ask",
+    "held2_wren_achterberg.where_people_get_stuck: expected met, got ask",
+    "held2_wren_achterberg.curriculum: expected not_shown, got ask",
+    "held2_wren_achterberg.measures_outcomes: expected met, got ask"
+  ]
+}

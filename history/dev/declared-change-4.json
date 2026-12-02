@@ -1,0 +1,32 @@
+{
+  "written": "2026-11-25, by the orchestrating session, after reading redteam/findings.md and before any code for this change or any set 4 case exists",
+  "source": "GPT 6.1 Sol Codex red team, redteam/findings.md: 1 blocker (F1), 7 major (F2 to F8), 3 minor (F9 to F11).",
+  "changes": {
+    "C1_authorship_is_required": "F1, F3. A claim earns credit only when the candidate's contribution is established, not just the work's existence. Contribution is established by either (a) a Noul on the passage: 'Does passage name candidate as the author, maintainer, or a contributor of the work it describes?' at or above YES, or (b) artifact-level repo provenance: per-file commit authors for the evidence file (new field file_commit_authors) where one of the candidate's logins has at least half of that file's commits. Repo-wide commit share and site links become reviewer-visible hints only. Anything else is 'unattributed': it routes like unclear and never verifies. A missing login match never creates a contradiction. Contradiction comes only from the passage crediting someone else (credits_someone_else at or above YES) when (a) is not also yes. Joint credit that includes the candidate counts as (a).",
+    "C2_dates_are_validated_and_supported": "F2. Code validates start and end: exact YYYY-MM, month 1 to 12, start not after end, end not after AS_OF (2026-11-25). Invalid dates mark the claim date_invalid: its months are not counted and the worksheet asks. Months count as evidenced only when the dates are supported: both endpoints' month and year (or year alone, for a year-precision claim) appear in the passage, matched in code, or they fall inside the candidate's own commit window for that file. Otherwise a verified claim's months count as claimed. The page states the month-precision limit.",
+    "C3_publication_is_checked": "F4. A requirement of kind published is met only by a verified claim whose evidence is not marked unpublished: a Noul on the passage, 'Does passage say the work is internal, confidential, unpublished, or not shareable?', at or above YES disqualifies it, and so does an evidence field public: false. Ambiguous cases ask.",
+    "C4_firewall_promise_narrowed": "F5. The page promises only that the structured self_id field is deleted and provably inert. It states that free text in claims and evidence can carry disclosures and that a reviewer prepares the text Jev reads. Add dev cases with disclosures in claim and evidence text to show the exposure. No redactor is claimed.",
+    "C5_composite_is_coverage": "F6. The composite is renamed evidence coverage. The worksheet prints met, ask and not_shown weight shares side by side. The page corrects 'missing evidence never becomes a zero' to distinguish stored status from the coverage arithmetic, and describes the review path for confidential work.",
+    "C6_cache_keys_carry_full_requests": "F7. Every cached request is keyed on its full serialized state, questions and model. A changed instruction or criterion misses the cache and, under replay, fails closed. Every existing answer is re-asked once under the new keys.",
+    "C7_companion_noul_must_be_clear": "F8. Every verifying branch requires any_supports at or above YES. Between NO and YES routes as unclear.",
+    "C8_empty_evidence_is_missing": "F10. Empty or whitespace evidence returns no_evidence before the find step. Input ids and evidence references are validated up front, and one candidate's failure never loses the others' worksheets.",
+    "C9_page_corrections": "F9, F11, legal table. The page says the general thresholds are unchanged and that a lower conditional bar for code-attributed evidence was added after inspecting the author's failures. Historical runs are marked inspectable saved results, not reproducible experiments, and future runs carry a full input bundle. Legal bullets take the red team's scope qualifiers and links."
+  },
+  "unchanged": "YES, NO, AUTO_ACCEPT, ADVANCE_AT, weights, must flags, subjects, quality levels, the self_id firewall, the injection wording.",
+  "what_counts": "Judged on held-out set 4, written by a fresh agent that has seen no code, no question wording, no earlier set and no red-team case, scored once against criteria fixed before that run. The red team's 27 candidates become development cases and are rerun as a regression with their own expected outcomes taken from findings.md. Sets 1 to 3 are regression checks only.",
+  "amendment_a": {
+    "written": "2026-11-26, after the change-4 dev and red-team regression runs, before held-out set 4 has run",
+    "found": [
+      "names_candidate asked whether the passage names the candidate as a contributor of 'the work it describes'. A minor credit on the same page (Ellis contributed changelog entries) then cancelled a contradiction about different work (the API reference).",
+      "names_candidate read only the judged passage, so a byline at the top or bottom of a document fell outside the window.",
+      "The three sam-rogers.com posts were saved with their front matter stripped, so the saved text lacks the byline and author a reader sees on the live page. That is a capture error in the evidence, not a property of the work.",
+      "Implementation fix already applied after seeing dev results: a verified claim in the subject maybe-band skipped the publication check. Fixed and replayed with no new requests. Recorded here."
+    ],
+    "change": [
+      "names_candidate reads: 'Does passage name candidate as the author, maintainer, or a contributor of the specific work that claim describes?' It is asked over the whole document in the find step and over the judged passage, yes if either read reaches YES.",
+      "Re-capture the three sam-rogers.com posts from the live rendered pages, as a reader sees them, including the visible byline and date, and note it in evidence/HARVEST.md. Change no claim sentence.",
+      "F1b (a candidate relabeling their own account as third_party) stays out of code. The page states that kind and provenance are set by the reviewer who prepares the file, not the candidate."
+    ],
+    "status": "Still before set 4. Set 4 is the fresh test for change 4 and this amendment."
+  }
+}

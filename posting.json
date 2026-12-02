@@ -1,0 +1,110 @@
+{
+  "id": "typesafe-developer-educator",
+  "title": "Developer Educator",
+  "source": "https://jobs.ashbyhq.com/typesafe-ai/c8769001-4b63-431d-9468-6369ee872834",
+  "retrieved": "2026-11-24",
+  "requirements": [
+    {
+      "id": "engineering_judgment",
+      "kind": "judgment",
+      "weight": 2,
+      "must": false,
+      "text": "Strong engineering judgment. You use AI coding tools well, and you know when generated code is wrong, fragile, or teaching bad habits.",
+      "subject": "using AI coding tools and reviewing the code they generate",
+      "rationale": "Weight 2, not a must: the posting asks for it, but judging generated code is shown in an interview more than in public documents.",
+      "interview_question": "What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?"
+    },
+    {
+      "id": "teaching_code",
+      "kind": "judgment",
+      "weight": 3,
+      "must": true,
+      "text": "Skill in teaching, especially for code. You know how to sequence concepts, choose examples, and teach technical topics through code.",
+      "subject": "teaching technical topics through code",
+      "rationale": "Weight 3 and a must: teaching technical topics through code is the core of a Developer Educator role.",
+      "interview_question": "Pick one coding exercise. Where did learners get stuck, and what did you personally change?"
+    },
+    {
+      "id": "api_mental_models",
+      "kind": "judgment",
+      "weight": 2,
+      "must": false,
+      "text": "You build accurate mental models of new APIs quickly, or you've gone deep on a niche API and can show it.",
+      "subject": "learning a new API, or working in depth with a specialized API",
+      "rationale": "Weight 2, not a must: the posting offers two ways to meet it, so no single kind of evidence is required.",
+      "interview_question": "Which API behavior surprised you, and how did you check your understanding?"
+    },
+    {
+      "id": "technical_writing",
+      "kind": "judgment",
+      "weight": 3,
+      "must": true,
+      "text": "Excellent technical writing. Your writing is specific, accurate, calibrated, rigorous, and transparent about what works and what doesn't.",
+      "subject": "writing documentation, tutorials, references, guides, or other technical writing",
+      "judge": "artifact",
+      "rationale": "Weight 3 and a must: the role's output is technical writing, so it carries the most weight with teaching. Judged on the artifact (declared change 2): a claim can say someone wrote docs, but only the passage can show the writing is specific, accurate, calibrated, rigorous and transparent.",
+      "interview_question": "Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works."
+    },
+    {
+      "id": "where_people_get_stuck",
+      "kind": "judgment",
+      "weight": 2,
+      "must": false,
+      "text": "You understand where people get stuck, especially with AI products, and have experience that shows it.",
+      "subject": "finding where people get stuck with a product, especially an AI product",
+      "rationale": "Weight 2, not a must: valuable, but usually shown through other work rather than a separate artifact.",
+      "interview_question": "How did you discover where users were getting stuck, and what did you do with that information?"
+    },
+    {
+      "id": "agent_ia",
+      "kind": "judgment",
+      "weight": 2,
+      "must": false,
+      "text": "Information architecture that accounts for agents. You keep on top of the rapidly changing landscape of how agents access and process documentation.",
+      "subject": "structuring documentation for AI agents to find and read",
+      "rationale": "Weight 2, not a must: a distinctive ask for this posting, but newer practice that many strong educators haven't published yet.",
+      "interview_question": "What documentation decision did you make for an agent reader, and how did you test it?"
+    },
+    {
+      "id": "curriculum",
+      "kind": "judgment",
+      "weight": 2,
+      "must": false,
+      "text": "Curriculum and instructional design experience.",
+      "subject": "designing a curriculum or instruction",
+      "rationale": "Weight 2, not a must: listed as experience the posting wants, not as the core of the job.",
+      "interview_question": "What teaching decision was yours, and what led you to choose that sequence or exercise?"
+    },
+    {
+      "id": "measures_outcomes",
+      "kind": "judgment",
+      "weight": 2,
+      "must": false,
+      "text": "You take responsibility for outcomes and measure your own effectiveness.",
+      "subject": "measuring the results of one's own work",
+      "rationale": "Weight 2, not a must: the posting asks for it, and few candidates can show it in public documents.",
+      "interview_question": "Which outcome did you measure, and what decision changed because of the result?"
+    },
+    {
+      "id": "published_work",
+      "kind": "published",
+      "weight": 2,
+      "must": true,
+      "text": "Published technical writing, tutorials, or courses you can share.",
+      "subject": "publishing technical writing, tutorials, or courses",
+      "rationale": "Weight 2 and a must: the posting asks for work 'you can share', which is a hard condition, while the quality of that work is weighed under the other requirements.",
+      "interview_question": "Is there a published example you can share and identify your part in?"
+    },
+    {
+      "id": "years_with_code",
+      "kind": "years",
+      "weight": 3,
+      "must": true,
+      "more_than_years": 3,
+      "text": "More than 3 years of experience as a software engineer, developer advocate, or technical writer working with code.",
+      "subject": "work as a software engineer, a developer advocate, or a technical writer working with code",
+      "rationale": "Weight 3 and a must: the posting states it as a minimum ('More than 3 years'), so it is a gate, and it is arithmetic done in code.",
+      "interview_question": "Which months or years did you work with code, and what was your role during those periods?"
+    }
+  ]
+}

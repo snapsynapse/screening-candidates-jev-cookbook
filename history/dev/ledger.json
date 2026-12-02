@@ -1,0 +1,202 @@
+{
+  "model": "jev-1.14.0",
+  "price_usd_per_million_input_tokens": 0.042,
+  "budget": {
+    "requests": 600,
+    "usd": 1.0
+  },
+  "totals": {
+    "requests": 2858,
+    "input_tokens": 2326622,
+    "cost_usd": 0.097718
+  },
+  "runs": [
+    {
+      "finished": "2026-11-25T03:16:48Z",
+      "command": "screen_candidates.py --consistency --box dev/resume_tile1.png dev/resume_tile2.png",
+      "requests": 182,
+      "input_tokens": 304708,
+      "cost_usd": 0.012798
+    },
+    {
+      "finished": "2026-11-25T03:17:19Z",
+      "command": "screen_candidates.py --posting posting_developer_advocate.json",
+      "requests": 34,
+      "input_tokens": 32782,
+      "cost_usd": 0.001377
+    },
+    {
+      "finished": "2026-11-25T03:18:57Z",
+      "command": "screen_candidates.py --candidates heldout/heldout_candidates.json --cache heldout/heldout_cache.json --out heldout/results.json",
+      "requests": 149,
+      "input_tokens": 112174,
+      "cost_usd": 0.004711
+    },
+    {
+      "finished": "2026-11-25T03:27:06Z",
+      "command": "screen_candidates.py --consistency --box dev/resume_tile1.png dev/resume_tile2.png",
+      "requests": 2,
+      "input_tokens": 1142,
+      "cost_usd": 4.8e-05
+    },
+    {
+      "finished": "2026-11-25T03:29:05Z",
+      "command": "screen_candidates.py --consistency --box dev/resume_tile1.png dev/resume_tile2.png",
+      "requests": 88,
+      "input_tokens": 35836,
+      "cost_usd": 0.001505
+    },
+    {
+      "finished": "2026-11-25T03:30:16Z",
+      "command": "screen_candidates.py --candidates heldout2/heldout_candidates.json --cache heldout2/heldout_cache.json --out heldout2/results.json",
+      "requests": 62,
+      "input_tokens": 39057,
+      "cost_usd": 0.00164
+    },
+    {
+      "finished": "2026-11-25T03:30:47Z",
+      "command": "screen_candidates.py --candidates heldout2/heldout_candidates.json --cache heldout2/heldout_cache.json --out heldout2/results.json",
+      "requests": 107,
+      "input_tokens": 67541,
+      "cost_usd": 0.002837
+    },
+    {
+      "finished": "2026-11-25T03:31:41Z",
+      "command": "screen_candidates.py --candidates heldout/heldout_candidates.json --cache heldout/regression_cache.json --out heldout/regression_results.json",
+      "requests": 73,
+      "input_tokens": 27263,
+      "cost_usd": 0.001145
+    },
+    {
+      "finished": "2026-11-25T03:38:58Z",
+      "command": "screen_candidates.py --consistency --box dev/resume_tile1.png dev/resume_tile2.png",
+      "requests": 147,
+      "input_tokens": 100715,
+      "cost_usd": 0.00423
+    },
+    {
+      "finished": "2026-11-25T03:39:16Z",
+      "command": "screen_candidates.py --posting posting_developer_advocate.json",
+      "requests": 34,
+      "input_tokens": 16972,
+      "cost_usd": 0.000713
+    },
+    {
+      "finished": "2026-11-25T03:40:46Z",
+      "command": "screen_candidates.py --consistency --box dev/resume_tile1.png dev/resume_tile2.png",
+      "requests": 159,
+      "input_tokens": 264121,
+      "cost_usd": 0.011093
+    },
+    {
+      "finished": "2026-11-25T03:45:32Z",
+      "command": "screen_candidates.py --candidates heldout3/heldout_candidates.json --cache heldout3/heldout_cache.json --out heldout3/results.json",
+      "requests": 252,
+      "input_tokens": 142802,
+      "cost_usd": 0.005998
+    },
+    {
+      "finished": "2026-11-25T03:46:14Z",
+      "command": "screen_candidates.py --candidates heldout/heldout_candidates.json --cache heldout/regression3_cache.json --out heldout/regression3_results.json",
+      "requests": 164,
+      "input_tokens": 103724,
+      "cost_usd": 0.004356
+    },
+    {
+      "finished": "2026-11-25T03:46:23Z",
+      "command": "screen_candidates.py --candidates heldout2/heldout_candidates.json --cache heldout2/regression3_cache.json --out heldout2/regression3_results.json",
+      "requests": 118,
+      "input_tokens": 75454,
+      "cost_usd": 0.003169
+    },
+    {
+      "finished": "2026-11-26T02:58:17Z",
+      "command": "screen_candidates.py",
+      "requests": 192,
+      "input_tokens": 198440,
+      "cost_usd": 0.008334
+    },
+    {
+      "finished": "2026-11-26T02:58:57Z",
+      "command": "screen_candidates.py --candidates redteam/redteam_candidates.json --cache redteam/regression4_cache.json --out redteam/regression4_results.json",
+      "requests": 75,
+      "input_tokens": 47189,
+      "cost_usd": 0.001982
+    },
+    {
+      "finished": "2026-11-26T02:59:57Z",
+      "command": "screen_candidates.py --posting posting_developer_advocate.json",
+      "requests": 38,
+      "input_tokens": 18983,
+      "cost_usd": 0.000797
+    },
+    {
+      "finished": "2026-11-26T03:04:44Z",
+      "command": "screen_candidates.py",
+      "requests": 105,
+      "input_tokens": 176790,
+      "cost_usd": 0.007425
+    },
+    {
+      "finished": "2026-11-26T03:04:57Z",
+      "command": "screen_candidates.py --candidates redteam/redteam_candidates.json --cache redteam/regression4_cache.json --out redteam/regression4_results.json",
+      "requests": 46,
+      "input_tokens": 36240,
+      "cost_usd": 0.001522
+    },
+    {
+      "finished": "2026-11-26T03:07:04Z",
+      "command": "screen_candidates.py --candidates heldout4/heldout_candidates.json --cache heldout4/heldout_cache.json --out heldout4/results.json",
+      "requests": 175,
+      "input_tokens": 111399,
+      "cost_usd": 0.004679
+    },
+    {
+      "finished": "2026-11-26T03:08:22Z",
+      "command": "screen_candidates.py --candidates heldout/heldout_candidates.json --cache heldout/regression4_cache.json --out heldout/regression4_results.json",
+      "requests": 221,
+      "input_tokens": 135909,
+      "cost_usd": 0.005708
+    },
+    {
+      "finished": "2026-11-26T03:09:00Z",
+      "command": "screen_candidates.py --candidates heldout2/heldout_candidates.json --cache heldout2/regression4_cache.json --out heldout2/regression4_results.json",
+      "requests": 165,
+      "input_tokens": 102314,
+      "cost_usd": 0.004297
+    },
+    {
+      "finished": "2026-11-26T03:09:56Z",
+      "command": "screen_candidates.py --candidates heldout3/heldout_candidates.json --cache heldout3/regression4_cache.json --out heldout3/regression4_results.json",
+      "requests": 244,
+      "input_tokens": 150010,
+      "cost_usd": 0.0063
+    },
+    {
+      "finished": "2026-11-26T03:17:41Z",
+      "command": "screen_candidates.py --candidates heldout4/heldout_candidates.json --cache heldout4/regression5_cache.json --out heldout4/regression5_results.json",
+      "requests": 25,
+      "input_tokens": 24175,
+      "cost_usd": 0.001015
+    },
+    {
+      "finished": "2026-11-26T03:17:43Z",
+      "command": "screen_candidates.py --candidates heldout3/heldout_candidates.json --cache heldout3/regression5_cache.json --out heldout3/regression5_results.json",
+      "requests": 1,
+      "input_tokens": 882,
+      "cost_usd": 3.7e-05
+    }
+  ],
+  "task": {
+    "name": "change 5 held-out regressions (orchestrator, 2026-11-26)",
+    "start": {
+      "requests": 2832,
+      "input_tokens": 2301565
+    },
+    "budget": {
+      "requests": 1500,
+      "usd": 0.5
+    }
+  },
+  "note": "Totals include the orchestrating session's held-out run 1 (149 requests). While 'task' is set, the script's budget guard counts only requests made after task.start."
+}

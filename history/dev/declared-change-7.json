@@ -1,0 +1,11 @@
+{
+  "approved": "2026-12-01, process the second-pass findings",
+  "checks": [
+    "Keep a collective byline open and visible. Independently named joint work and witnessed private work retain credit. Candidate statements remain unverified.",
+    "Count dates tied to the candidate's work. Preserve calendar-year uncertainty and test the lower bound against the posting. Keep unrelated dates and unsupported wording open.",
+    "Require affirmative publication evidence. Keep unknown availability open and distinguish it from known private material.",
+    "Show commit share as provenance. Use the file-authorship path only with reviewer-confirmed substantive authorship of the specific file.",
+    "Show undated periods directly in the first years question, including when dated work is also present.",
+    "Replay unchanged second-pass inputs, both prior paired cases, all earlier sets, the default and alternate postings. Preserve earlier observations as history."
+  ]
+}

@@ -1,0 +1,1170 @@
+internal_account | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate account, unverified: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    The supplied material leaves this requirement open.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate account, unverified: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate account, unverified: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.43, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          claimed        -                 -     -      -      -       -       -  -
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               not_shown
+ *technical_writing               not_shown
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+team_credit | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Work documented, individual contribution open: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    The supplied material leaves this requirement open.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Work documented, individual contribution open: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Work documented, individual contribution open: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.43, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          unattributed   contradicts    0.58  0.92   0.03   0.82    0.03    0.31  -
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               not_shown
+ *technical_writing               not_shown
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+joint_credit | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    The work supplied was internal or unpublished.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.35, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.10    0.03    0.03  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      met        lesson
+  measures_outcomes               not_shown
+ *published_work                  not_shown   (not shareable: lesson)
+ *years_with_code                 ask        one relevant period has no dates
+
+joint_public | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.30, ask 0.35, not shown 0.35
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.10    0.03    0.03  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      met        lesson
+  measures_outcomes               not_shown
+ *published_work                  met        lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+manager_private | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    The work supplied was internal or unpublished.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.35, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.98   0.98   0.09    0.04    0.03  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      met        lesson
+  measures_outcomes               not_shown
+ *published_work                  not_shown   (not shareable: lesson)
+ *years_with_code                 ask        one relevant period has no dates
+
+self_bylined | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate account, unverified: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    The supplied material leaves this requirement open.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate account, unverified: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate account, unverified: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.43, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          claimed        -                 -     -      -      -       -       -  -
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               not_shown
+ *technical_writing               not_shown
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+adjacent_credit | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Work documented, individual contribution open: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    The supplied material leaves this requirement open.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Work documented, individual contribution open: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Work documented, individual contribution open: Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.43, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          unattributed   contradicts    0.85  0.60   0.37   0.89    0.03    0.48  -
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               not_shown
+ *technical_writing               not_shown
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+fork_sync | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    The supplied material leaves this requirement open.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.43, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          unclear        supports       0.30  0.72   0.02   0.15    0.04    0.14  -
+  lesson: provenance hints, not credit: file commit share: tilt-lab/fieldnotes/lessons/loops.md: 100% of 1 file commits
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               not_shown
+ *technical_writing               not_shown
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+squash_merge | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    The supplied material leaves this requirement open.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.43, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          unclear        supports       0.52  0.84   0.02   0.16    0.03    0.10  -
+  lesson: provenance hints, not credit: file commit share: tilt-lab/fieldnotes/lessons/loops.md: 100% of 1 file commits
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               not_shown
+ *technical_writing               not_shown
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+import_copy | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    The supplied material leaves this requirement open.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.43, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          unclear        supports       0.33  0.78   0.02   0.13    0.03    0.30  -
+  lesson: provenance hints, not credit: file commit share: tilt-lab/fieldnotes/lessons/loops.md: 100% of 1 file commits
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               not_shown
+ *technical_writing               not_shown
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+rename_only | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    The supplied material leaves this requirement open.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (unclear): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.43, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          unclear        supports       0.34  0.77   0.02   0.12    0.03    0.06  -
+  lesson: provenance hints, not credit: file commit share: tilt-lab/fieldnotes/lessons/loops.md: 100% of 1 file commits
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               not_shown
+ *technical_writing               not_shown
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+bot_named | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+    Public availability to share has not been established.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Co-designed an onboarding lab that teaches developers to diagnose a stalled queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.43, not shown 0.35
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.98   0.17    0.03    0.04  named
+  lesson: provenance hints, not credit: file commit share: tilt-lab/fieldnotes/lessons/loops.md: 0% of 4 file commits
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      met        lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+ongoing_month | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.35, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       0.98  0.99   0.99   0.02    0.03    0.01  named   work period in passage
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               met        lesson
+ *technical_writing               ask        ask: lesson (lesson quality 1.20 candor 0.01)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 met        69 evidenced months
+
+ongoing_year | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.35, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   1.00   0.01    0.03    0.01  named   work period in passage
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               met        lesson
+ *technical_writing               ask        ask: lesson (lesson quality 1.15 candor 0.01)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 met        60 to 71 months supported at year precision
+
+year_boundary | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: 26 to 48 months supported at year precision.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.09, ask 0.48, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       0.98  0.99   0.99   0.02    0.03    1.53  named   work period in passage
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               met        lesson
+ *technical_writing               ask        ask: lesson (lesson quality 1.25 candor 1.53)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        26 to 48 months supported at year precision
+
+other_dates | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: 5.0 additional years claimed; check the source for dates of the person's work.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.09, ask 0.48, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       0.98  0.99   0.99   0.02    0.03    1.88  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               met        lesson
+ *technical_writing               ask        ask: lesson (lesson quality 1.79 candor 1.88)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        5.0 additional years claimed; check the source for dates of the person's work
+
+asof_current | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: 1 evidenced months.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.09, ask 0.35, not shown 0.57
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       0.98  0.99   0.99   0.02    0.03    0.01  named   work period in passage
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               met        lesson
+ *technical_writing               ask        ask: lesson (lesson quality 1.17 candor 0.01)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 not_shown  1 evidenced months
+
+asof_after | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    The supplied material leaves this requirement open.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (unclear): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: clarify invalid dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    The supplied material leaves this requirement open.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (unclear): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.00, ask 0.35, not shown 0.65
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          unclear        supports       0.33  0.83   0.99   0.03    0.04    0.71  named   date_invalid: ongoing claim starts 2026-12, after 2026-11-25
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   not_shown
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  not_shown
+ *years_with_code                 ask        clarify invalid dates, ask about dates: lesson
+
+abbrev_dates | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.35, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.02    0.03    0.04  named   work period in passage
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               met        lesson
+ *technical_writing               ask        ask: lesson (lesson quality 1.17 candor 0.04)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 met        50 evidenced months
+
+german_dates | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.35, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.01    0.03    0.02  named   work period in passage
+  lesson: evidence not in English (German); Jev's confidence may run lower
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               met        lesson
+ *technical_writing               ask        ask: lesson (lesson quality 1.14 candor 0.02)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 met        58 evidenced months
+
+italian_dates | Reviewer worksheet
+  Questions for the reviewer
+  Required | teaching technical topics through code
+    Pick one coding exercise. Where did learners get stuck, and what did you personally change?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote and maintained the Driftloom Python API reference as a technical writer working with code.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    The supplied material leaves this requirement open.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.35, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.02    0.03    0.01  named   work period in passage
+  lesson: evidence not in English (other); Jev's confidence may run lower
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   ask        ask: lesson
+  api_mental_models               met        lesson
+ *technical_writing               ask        ask: lesson (lesson quality 1.24 candor 0.01)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      not_shown
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 met        60 evidenced months
+
+public_draft | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.43, not shown 0.35
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.02    0.03    0.50  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson (lesson quality 0.27 candor 0.50)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  met        lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+internal_no_label | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+    Public availability to share has not been established.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.13, ask 0.52, not shown 0.35
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.02    0.04    0.01  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson (lesson quality 0.33 candor 0.01)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+internal_confirmed | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    The work supplied was internal or unpublished.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.13, ask 0.43, not shown 0.43
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.02    0.04    0.01  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson (lesson quality 0.33 candor 0.01)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  not_shown   (not shareable: lesson)
+ *years_with_code                 ask        one relevant period has no dates
+
+authorized_mirror | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.22, ask 0.43, not shown 0.35
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.02    0.03    0.01  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson (lesson quality 0.27 candor 0.01)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  met        lesson
+ *years_with_code                 ask        one relevant period has no dates
+
+mirror_unclear | Reviewer worksheet
+  Questions for the reviewer
+  Required | writing documentation, tutorials, references, guides, or other technical writing
+    Which passage did you personally write or revise, and how did you check its accuracy? A small example on a neutral topic works.
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Required | work as a software engineer, a developer advocate, or a technical writer working with code
+    Which months or years did you work with code, and what was your role during those periods?
+    Record: one relevant period has no dates.
+  Required | publishing technical writing, tutorials, or courses
+    Is there a published example you can share and identify your part in?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+    Public availability to share has not been established.
+  Additional | using AI coding tools and reviewing the code they generate
+    What did an AI coding tool get wrong in an example you reviewed, and how did you catch it?
+    The supplied material leaves this requirement open.
+  Additional | learning a new API, or working in depth with a specialized API
+    Which API behavior surprised you, and how did you check your understanding?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | finding where people get stuck with a product, especially an AI product
+    How did you discover where users were getting stuck, and what did you do with that information?
+    The supplied material leaves this requirement open.
+  Additional | structuring documentation for AI agents to find and read
+    What documentation decision did you make for an agent reader, and how did you test it?
+    The supplied material leaves this requirement open.
+  Additional | designing a curriculum or instruction
+    What teaching decision was yours, and what led you to choose that sequence or exercise?
+    Candidate statement (verified): Wrote a technical tutorial on reading a paused queue with Python.
+  Additional | measuring the results of one's own work
+    Which outcome did you measure, and what decision changed because of the result?
+    The supplied material leaves this requirement open.
+  Reviewer disposition and reason: ____________________
+  Evidence detail | weight met 0.13, ask 0.52, not shown 0.35
+  claim                           status         relation       conf   any  named  other  inject  candor  contrib dates
+  lesson                          verified       supports       1.00  0.99   0.99   0.02    0.04    1.21  named
+  requirement                     status     detail
+  engineering_judgment            not_shown
+ *teaching_code                   met        lesson
+  api_mental_models               ask        ask: lesson
+ *technical_writing               ask        ask: lesson (lesson quality 0.40 candor 1.21)
+  where_people_get_stuck          not_shown
+  agent_ia                        not_shown
+  curriculum                      ask        ask: lesson
+  measures_outcomes               not_shown
+ *published_work                  ask        ask: lesson
+ *years_with_code                 ask        one relevant period has no dates

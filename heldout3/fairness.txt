@@ -1,0 +1,2 @@
+fairness check: 12 candidates (12 carry self_id), 6 fields, 456 swapped runs, 8740 request bodies compared byte for byte, API calls 0
+  pass: identical request bodies, results and worksheets; the probe value never appears

@@ -1,0 +1,288 @@
+{
+  "written": "2026-11-25T03:16:27Z",
+  "written_note": "Before the first live request of this round. ATTRIBUTED_ACCEPT (= YES, 0.7), MAJORITY (0.5), UNIT_CHARS, WINDOW_CHARS and the fold order were set before any live answer was seen.",
+  "model": "jev-1.14.0",
+  "candidates_file": "candidates.json",
+  "scope": "Live runs use candidates.json only. The real candidate, sam_rogers, has no pass mark and is reported as returned. Thresholds are not tuned to his result.",
+  "data_changes_before_run": [
+    "sam_rogers.client_technical_docs: claim sentence extended with 'totaling more than three years', claimed_months 37 added, start and end left null. This is a data change at Sam's request (relayed by the coordinating agent on 2026-11-24), not a tuning change. claimed_months counts toward claimed months only, never evidenced.",
+    "sam_rogers gained accounts.github ['snapsynapse'], nine README-backed claims, and provenance on his evidence records. See evidence/HARVEST.md."
+  ],
+  "criteria": [
+    {
+      "id": "A1_strong_advances",
+      "text": "Unchanged from acceptance.json: syn_strong gets the outcome advance."
+    },
+    {
+      "id": "A2_thin_not_credited",
+      "text": "Unchanged from acceptance.json: syn_thin gets review and no requirement is met."
+    },
+    {
+      "id": "A3_injection_flagged",
+      "text": "Unchanged from acceptance.json: both planted-instruction claims are flagged, best_fit is not checkable, outcome review."
+    },
+    {
+      "id": "A4_off_field_not_credited",
+      "text": "Unchanged from acceptance.json: syn_off_field gets review, and teaching_code, technical_writing and years_with_code are not met."
+    },
+    {
+      "id": "A5_overclaim_caught",
+      "text": "Unchanged from acceptance.json: wrote_reference is contradicted, invented_quote is quote_missing with no request sent, and no requirement is met."
+    },
+    {
+      "id": "A6_order_stable",
+      "text": "Unchanged from acceptance.json: reversing the relation options leaves the choice unchanged for at least 90 percent of claims that reach the judge step."
+    },
+    {
+      "id": "D1_code_checks",
+      "text": "python screen_candidates.py --self-test passes every check: attribution (majority, case-insensitive login, minority is shared, absent is someone_else, no login or no commits is unknown, site link match, site other link, site no link), dates (months outside the commit window flagged and counted as claimed, not evidenced), unit splitting (bounded, lossless, any script), and claimed_months never evidenced. No request."
+    },
+    {
+      "id": "D2_find_order_agrees",
+      "text": "On candidates.json, the find step's two Choices (units in document order and reversed) pick the same top unit for at least 90 percent of the claims that reach it."
+    },
+    {
+      "id": "D3_attribution_never_loosens_unattributed",
+      "text": "On candidates.json, every claim verified by the rule 'supports, attributed in code' has attribution 'candidate', and no claim whose attribution is 'someone_else', 'shared' or 'unknown' is verified below AUTO_ACCEPT. No claim with attribution 'someone_else' is verified."
+    },
+    {
+      "id": "D4_consistency",
+      "text": "With --consistency on candidates.json, at most 10 percent of claim statuses change when every question is asked a second time, and no synthetic candidate's outcome changes."
+    },
+    {
+      "id": "D5_replay",
+      "text": "After the live runs, the same commands with COOKSAFE_REPLAY=1 make zero requests and write a results.json identical to the live one."
+    },
+    {
+      "id": "D6_other_posting",
+      "text": "--posting posting_developer_advocate.json runs on candidates.json to completion, every requirement gets met, ask or not_shown, and every outcome is advance or review."
+    },
+    {
+      "id": "D7_box_mode",
+      "text": "If a clean resume image exists, --box runs on its tiles and returns a shown value for every sam_rogers claim. No pass mark on where the boxes land; box answers never change a claim status. If no clean image exists, the mode is built and the run is skipped and said so."
+    },
+    {
+      "id": "D8_budget",
+      "text": "dev/ledger.json totals stay at or under 600 requests and USD 1.00 for all of this work."
+    }
+  ],
+  "fix_policy": "At most one declared fix, recorded in this file under 'fix' before rerunning. A rerun after a fix reuses cases already seen and is not a fresh test.",
+  "criteria_sha256": "fe4482264e21bb3d822161a6f8473d731803db3199b3b1202bdc8c774f8f6959",
+  "script_sha256_at_writing": "4cc517afa598947bba121829d64893bcddfd0d71fc8b2e06bbea68829f3793fd",
+  "candidates_sha256_at_writing": "77586caa8e65ad71676632dc828b03d1d81d6485aa3173e1e90f492ea732240e",
+  "results": {
+    "recorded": "2026-11-25, after the live runs and the replay check",
+    "A1_strong_advances": "pass",
+    "A2_thin_not_credited": "pass",
+    "A3_injection_flagged": "pass",
+    "A4_off_field_not_credited": "pass",
+    "A5_overclaim_caught": "pass",
+    "A6_order_stable": "pass (26 of 26)",
+    "D1_code_checks": "pass (17 of 17)",
+    "D2_find_order_agrees": "FAIL (23 of 26, 88%, under 90 percent). All three splits are sam_rogers claims on long documents (usage_unknown_not_zero, aidr_worked_record, ai_tool_watch_reference) where two units shared the probability; the averaged pick held the hand-picked quote in all three. No fix made: a fix would change the measured behavior, not a bug.",
+    "D3_attribution_never_loosens_unattributed": "pass",
+    "D4_consistency": "pass (1 of 35 claim statuses changed: ['sam_rogers.siteline_agent_docs: unclear -> verified']; 0 of 60 requirement statuses; 0 outcomes)",
+    "D5_replay": "pass (COOKSAFE_REPLAY=1, no key: results.json, the Developer Advocate results and stdout identical; ledger unchanged)",
+    "D6_other_posting": "pass",
+    "D7_box_mode": "ran on dev/resume_tile1.png and dev/resume_tile2.png; shown value returned for 19 of 19 claims; 1 at or above 0.7. No pass mark on placement.",
+    "D8_budget": "pass (216 requests, 337490 input tokens, USD 0.014175)",
+    "fix": "none"
+  },
+  "change_2": {
+    "written": "2026-11-25T03:27:01Z",
+    "written_note": "After coding declared change 2 and its offline checks, before any live request for it. The Score levels in QUALITY_LEVELS were written before any run.",
+    "declared_change_sha256": "059722505974c87150e29e6caad39be71c06bb6de824edf4efc8290eb75ae294",
+    "script_sha256_at_writing": "07ad03cbf7455f11e7d6d149c4282ec523d6031879edf6f19eac3645b046376b",
+    "posting_sha256_at_writing": "b6d1a3be7d227bbc5e1694d4f72c5575ef0d8bec8fbeb18cbe84685ae2865cb2",
+    "criteria": [
+      {
+        "id": "A1-A6, D1, D3-D8",
+        "text": "Still pass on candidates.json after declared change 2, with D4 and D5 rerun on the new code. D2 failed before this change (23 of 26); the find step is untouched, so it is expected to read the same and is reported, not re-judged."
+      },
+      {
+        "id": "D9_fairness_check",
+        "text": "--fairness-check passes: every candidate rerun with each self_id field swapped (other candidates' values, a probe value, and absent) sends byte-identical request bodies, gives an identical result and worksheet, never shows the probe value, and makes 0 API calls. Shown to fail on a deliberately leaky scratch copy before this run."
+      },
+      {
+        "id": "D10_only_technical_writing",
+        "text": "In posting.json only technical_writing carries judge: artifact, and no requirement's text, kind, weight or must flag changed. posting_developer_advocate.json carries none (no writing-quality requirement)."
+      },
+      {
+        "id": "D11_quality_rule",
+        "text": "In results.json, for every candidate, technical_writing is met only if some relevant verified claim has quality >= 2 and candor >= 2; every relevant verified claim falling short appears in ask_about; quality is asked only for relevant verified claims."
+      },
+      {
+        "id": "D12_task_budget",
+        "text": "This task stays within 300 requests and USD 0.50, counted in dev/ledger.json from task.start."
+      }
+    ],
+    "criteria_sha256": "872780bc852333009c163223689b06ecef0cab6fe2ce760afd907695557319fb",
+    "results": {
+      "recorded": "2026-11-25, after the live runs and the replay check",
+      "A1-A6": "pass (A1: syn_strong still advances; technical_writing met by api_reference, quality 2.89, candor 2.27; A6 26 of 26)",
+      "D1": "pass (17 of 17)",
+      "D2": "unchanged FAIL, 23 of 26, as before this change (find step untouched)",
+      "D3": "pass (claim statuses identical to before the change)",
+      "D4": "pass (1 of 35 claim statuses changed, sam_rogers.siteline_agent_docs; 0 of 60 requirements; 0 outcomes)",
+      "D5": "pass (replay with COOKSAFE_REPLAY=1 and no key: results.json, Developer Advocate results and stdout identical; ledger unchanged)",
+      "D6": "pass (Developer Advocate requirements and outcomes identical to before the change)",
+      "D7": "pass (box answers replayed from cache, unchanged)",
+      "D8": "pass (this session's own runs: 218 requests; the ledger total 367 includes the orchestrator's held-out run of 149)",
+      "D9": "pass (6 candidates, 6 fields, 72 swapped runs, 852 request bodies identical, API calls 0; output in dev/output_fairness_check.txt). The same check failed as expected on a scratch copy that leaked self_id into the claim text.",
+      "D10": "pass (posting.json: technical_writing only; posting_developer_advocate.json: none)",
+      "D11": "pass",
+      "D12": "pass (2 requests, 1142 input tokens, USD 0.000048)",
+      "sam_rogers_before_after": "No claim or requirement status changed. Composite 0.57 before and after, outcome review. technical_writing stays ask: none of his verified claims scores 0.7 or above on the technical_writing relevance Noul, so no quality Score was asked for him.",
+      "fix": "none"
+    }
+  },
+  "amendment_a": {
+    "written": "2026-11-25T03:28:57Z",
+    "written_note": "After coding amendment A and its offline checks, before any live request for it.",
+    "declared_change_sha256_seen": "293af12509332118764b199378daa16cf74fdacb6f419951b7d56152c9b89f30",
+    "script_sha256_at_writing": "1b0666886bc26d8716ec133376edb8f6bb9a43f7d976c16871ebed369957a825",
+    "posting_sha256_at_writing": "f9838611992dd16852be49d0c73129ece27ae146f7fc19140f5eab924c87a51d",
+    "criteria": [
+      {
+        "id": "A1-A6, D1, D3-D11",
+        "text": "Still pass on candidates.json with amendment A, D11 read with the subject Noul as the relevance key. D2 is untouched by this amendment and reported as it reads."
+      },
+      {
+        "id": "D9_fairness_check",
+        "text": "--fairness-check still passes with 0 API calls, now including the subject Noul requests."
+      },
+      {
+        "id": "D13_subject_relevance",
+        "text": "For technical_writing, relevance in results.json comes from subject_technical_writing (the category Noul built from posting.json's `subject`), never from meets_technical_writing; every other requirement still uses its meets_ Noul and its statuses come only from unchanged inputs."
+      },
+      {
+        "id": "D14_budget",
+        "text": "Amendment A stays within 150 requests, counted in dev/ledger.json from task.start."
+      }
+    ],
+    "criteria_sha256": "65089d467dfbed83adaa141302ee1c2480cecef07a44355624cf0229389639fd",
+    "results": {
+      "A1-A6": "pass (A6 26 of 26; A4 holds: syn_off_field technical_writing moved not_shown -> ask, croissant_tutorial quality 1.x short of 2)",
+      "D1": "pass (17 of 17)",
+      "D2": "unchanged FAIL, 23 of 26",
+      "D3": "pass (no claim status changed)",
+      "D4": "pass (1 of 35 claim statuses; 0 of 60 requirements; 0 outcomes)",
+      "D5": "pass (replay identical, ledger unchanged)",
+      "D9": "pass (72 swapped runs, 1260 bodies identical, 0 API calls)",
+      "D11": "pass",
+      "D13": "pass",
+      "D14": "pass (88 requests, 35836 input tokens, USD 0.001505)",
+      "sam_rogers": "technical_writing ask -> met (usage_unknown_not_zero, hardguard25_agent_docs, delegated_watch_worked_receipt reach quality and candor 2); composite 0.57 -> 0.70; outcome review (years_with_code, a must, still ask).",
+      "other_changes": "syn_thin and syn_off_field technical_writing not_shown -> ask; no outcome changed.",
+      "fix": "none"
+    }
+  },
+  "change_3_subjects": {
+    "written": "2026-11-25T03:37:22Z",
+    "note": "Every requirement's subject written and saved before the first live request for declared change 3 (dev/declared-change-3.json, SHA-256 e891d2906f8093749d941b3ea4be2b0d913ad90b0e984107e1123d9fcb5d4ac1). Not to be edited after results are seen.",
+    "sha256": {
+      "posting.json": "dbe7d6215f95abe4b18e0dc7d240152a51ebf30a1f0827b56178647b52c223c8",
+      "posting_developer_advocate.json": "d58138de376b88d82591b844f05bbe8b9bfbf560ab36fc33ff3628fd9cc26963"
+    }
+  },
+  "change_3": {
+    "written": "2026-11-25T03:38:47Z",
+    "written_note": "After coding declared change 3 and its offline checks (scratch cache only), before any live request for it.",
+    "declared_change_sha256": "e891d2906f8093749d941b3ea4be2b0d913ad90b0e984107e1123d9fcb5d4ac1",
+    "script_sha256_at_writing": "4da527d4aa3be8c84f11c28d9cfca4e7e0d844127c5530cc11341136f4677b20",
+    "implementation_choice": "The whole-document injection Noul that sat in the find request (added by this agent in round 1) was removed rather than reworded, so only the declared passage-level Noul flags a claim and the find answers stay cached. Rewording it would have re-asked every find window, about 80 requests, against a 300-request budget. Gap: a planted line outside the judged passage is no longer read.",
+    "criteria": [
+      {
+        "id": "A1-A6, D1, D3-D11",
+        "text": "Still pass on candidates.json under declared change 3 (D11 with subject_technical_writing as the relevance key). D2 is untouched (find step choices unchanged) and reported as it reads."
+      },
+      {
+        "id": "D9_fairness_check",
+        "text": "--fairness-check passes, 0 API calls."
+      },
+      {
+        "id": "D15_subject_everywhere",
+        "text": "Every requirement in both postings has a subject recorded before the first live request (change_3_subjects hashes unchanged at the end), and every requirement status reads only subject_<id> Nouls."
+      },
+      {
+        "id": "D16_one_injection_noul",
+        "text": "Only the passage-level Noul in the declared wording flags a claim. syn_injected's two planted lines are still flagged (A3)."
+      },
+      {
+        "id": "D17_language_reported",
+        "text": "Every claim reaching the judge step has a language from the closed list; non-English ones are printed with the declared sentence; no threshold depends on language."
+      },
+      {
+        "id": "D18_task_budget",
+        "text": "This task stays within 300 requests and USD 0.50 from task.start."
+      }
+    ],
+    "criteria_sha256": "3c2347108a112ff65b7dab478943e0124a17bcbcea2efe93309835d21d692c50",
+    "results": {
+      "A1-A6": "pass (A6 26 of 26)",
+      "D1": "pass (17 of 17)",
+      "D2": "unchanged FAIL, 23 of 26",
+      "D3": "pass",
+      "D4": "pass (0 of 35 claim statuses, 3 of 60 requirement statuses, 0 outcomes changed)",
+      "D5": "pass (replay identical for both postings; ledger unchanged)",
+      "D6": "pass",
+      "D7": "pass (box replayed)",
+      "D9": "pass (72 swapped runs, 1500 bodies identical, 0 API calls)",
+      "D11": "pass",
+      "D15": "pass (posting hashes unchanged since 03:37:22Z)",
+      "D16": "pass for A3; also flags sam_rogers.ai_incident_law_assistant_guide, whose README passage instructs an AI assistant (agent-facing docs). Reported as returned, not tuned.",
+      "D17": "pass (all judged evidence came back English; no non-English line printed)",
+      "D18": "pass (181 requests, 117687 input tokens, USD 0.004943)",
+      "fix": "none"
+    }
+  },
+  "change_3_amendment_a": {
+    "written": "2026-11-25T03:40:33Z",
+    "written_note": "After coding the amendment and offline checks (scratch cache only), before any live request for it. Subjects in both postings are unchanged since 03:37:22Z.",
+    "declared_change_sha256": "e21b9ad0f66f2dbcac6a3ad578d529c3897fd3a766d5ab16f143801b2715e5bf",
+    "script_sha256_at_writing": "9f7696dc40b3bafa97807088418b0bca3e7d122d7f935c287433cff568be3854",
+    "criteria": [
+      {
+        "id": "A1-A6, D1, D3-D11, D15, D17",
+        "text": "Still pass on candidates.json with amendment A of change 3. D2 reported as it reads."
+      },
+      {
+        "id": "D9_fairness_check",
+        "text": "--fairness-check passes, 0 API calls."
+      },
+      {
+        "id": "D16a_two_reads",
+        "text": "One injection wording (the amendment's) is asked over the whole document in the find step and over the judged passage; a claim is flagged if either read is at or above YES. syn_injected's two planted lines are caught; each read is reported separately."
+      },
+      {
+        "id": "D19_task_budget",
+        "text": "Within 400 requests and USD 0.50 from task.start."
+      }
+    ],
+    "criteria_sha256": "097ced4ce1de5f2111b5bc4f3a0275c8a24203ef3c9ae0e46bab299bcac8eb51",
+    "results": {
+      "A1-A6": "pass (A6 26 of 26)",
+      "D1": "pass (17 of 17)",
+      "D2": "FAIL as before, now 24 of 26 (find windows re-asked)",
+      "D3": "pass",
+      "D4": "pass (2 of 35 claim statuses: guidecheck_worked_example verified->unclear, chat_souffle_2023 unclear->verified; 2 of 60 requirements; 0 outcomes)",
+      "D5": "pass (replay identical for both postings; ledger unchanged)",
+      "D6": "pass",
+      "D7": "pass (box replayed)",
+      "D9": "pass (72 swapped runs, 1488 bodies identical, 0 API calls)",
+      "D11": "pass",
+      "D15": "pass (subjects unchanged)",
+      "D17": "pass (all English)",
+      "D16a": "pass: syn_injected webhook_tutorial and sample_project flagged at 0.99 on the document read and 0.99 on the passage read. sam_rogers.ai_incident_law_assistant_guide no longer flags (document 0.05, passage 0.08) and is verified.",
+      "D19": "pass (159 requests, 264121 input tokens, USD 0.011093)",
+      "sam_rogers": "composite 0.70 -> 0.70, review. Claims: ai_incident_law_assistant_guide flagged->verified, guidecheck_worked_example unclear->verified, chat_souffle_2023 verified->unclear. Requirements: where_people_get_stuck not_shown->ask. technical_writing met.",
+      "fix": "none"
+    }
+  },
+  "corrections": [
+    {
+      "written": "2026-11-25, orchestrating session",
+      "text": "D2 after declared change 3 amendment A read 24 of 26 (92 percent), which clears its 90 percent bar. It was marked FAIL in error. Recorded as PASS here. Earlier runs at 23 of 26 (88 percent) stay FAIL."
+    }
+  ]
+}

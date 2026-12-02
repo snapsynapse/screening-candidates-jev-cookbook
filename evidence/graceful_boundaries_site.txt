@@ -1,0 +1,269 @@
+Graceful Boundaries — API Limit Communication Specification
+
+Skip to content
+
+Graceful Boundaries
+
+Examples 
+ Levels 
+ Extensions 
+ Adopt 
+ Evaluate
+
+Star on GitHub
+
+Graceful Boundaries
+
+A specification for how services communicate their operational limits to humans and autonomous agents.
+
+By Sam Rogers , PAICE.work PBC 
+ · 
+ Published March 15, 2026 
+ · 
+ Updated November 8, 2026 
+ · 
+ v1.5.7 
+ · 
+ CC BY 4.0
+
+Every unclear error response generates follow-up traffic. A vague 429 causes blind retries. A vague 403 causes credential cycling. When autonomous agents are the caller, the waste compounds.
+
+Proactive Discovery
+
+Limits are machine-readable before they are hit. Agents learn the rules before breaking them.
+
+Structured Refusal
+
+Every non-success response explains what happened, why, and what to do next.
+
+Constructive Guidance
+
+Refusals include a useful next step — a cached result, an alternative endpoint, or an upgrade path.
+
+Read the Specification 
+ Evaluate Your API 
+ Explore Extensions
+
+See it in action
+
+These examples are trimmed from Siteline , a Level 4 conformant reference implementation. Other endpoints and fields are omitted.
+
+Discovery endpoint
+
+{
+ "service": "Siteline",
+ "limits": {
+ "scan": {
+ "endpoint": "/api/scan",
+ "method": "GET",
+ "limits": [{
+ "type": "ip-rate",
+ "maxRequests": 10,
+ "windowSeconds": 3600,
+ "description": "10 scans per IP per hour."
+ }, {
+ "type": "resource-dedup",
+ "maxRequests": 1,
+ "windowSeconds": 86400,
+ "description": "Repeat scans reuse a
+ same-day result for the submitted
+ URL scope when scanner and rubric
+ versions match. ..."
+ }]
+ }
+ }
+}
+
+Agents learn every limit before hitting any of them.
+
+Structured refusal (429)
+
+{
+ "error": "rate_limit_exceeded",
+ "detail": "You can run up to 10 scans per hour.
+ Try again in 2400 seconds.",
+ "limit": "10 scans per IP per hour",
+ "retryAfterSeconds": 2400,
+ "why": "Siteline is a free service. Rate limits
+ keep it available for everyone and
+ prevent abuse.",
+ "alternativeEndpoint": "/api/result?id=example.com"
+}
+
+The caller knows what, when, why, and where to go instead.
+
+Conformance levels
+
+Services self-declare a conformance level. The eval suite validates the claim.
+
+Level 
+ What it requires
+
+N/A 
+ No API endpoints, rate limits, or agentic interaction surface.
+
+Level 0 
+ Limits exist but are not described per this specification.
+
+Level 1 
+ All non-success responses include error , detail , and why . All 429s add limit and retryAfterSeconds .
+
+Level 2 
+ Level 1 + a limits discovery endpoint.
+
+Level 3 
+ Level 2 + refusal responses include constructive guidance when applicable.
+
+Level 4 
+ Level 3 + successful responses include proactive RateLimit headers.
+
+Which level should you target?
+
+No API or agentic surface? Declare N/A — takes 5 minutes.
+
+API with rate limits? Start at Level 1. This is the minimum useful level.
+
+Agents call your API? Target Level 2 so agents learn the rules before breaking them.
+
+Want to reduce 429 traffic? Target Level 3 — offer alternatives instead of bare refusals.
+
+High-traffic API? Target Level 4 — callers self-throttle before hitting limits.
+
+Current in v1.5
+
+Graceful Boundaries 1.5 keeps the Level 1 through Level 4 conformance model unchanged and focuses on adoption tooling: an npx-runnable checker, published JSON Schemas, drop-in middleware for Express, FastAPI, Workers, and Hono, worked limits.json examples, a composite GitHub Action for CI conformance gates, an RFC 9457 compatibility profile, an agent-side compliance suite, and an adopter registry with conformance badges. No normative spec changes.
+
+Extension discovery
+
+{
+ "service": "Example Service",
+ "description": "Public API and commercial service.",
+ "conformance": "level-4",
+ "extensions": {
+ "actionBoundaries": "/.well-known/action-boundaries",
+ "commercialBoundaries": "/.well-known/commercial-boundaries"
+ },
+ "limits": {}
+}
+
+Extension URLs must be strict relative paths or same-origin HTTPS URLs. Unknown extension keys should be ignored.
+
+Action refusal
+
+{
+ "error": "approval_required",
+ "detail": "A human must approve purchases over
+ 100 USD before the agent can continue.",
+ "why": "Purchases above this threshold create
+ financial obligations that require
+ explicit approval.",
+ "action": "purchase",
+ "approvalUrl": "/approve/purchase/abc123",
+ "humanUrl": "/support"
+}
+
+Action Boundaries describe authority, approval, recourse, and audit expectations. They are declarations, not payment rails, checkout, authorization, identity proof, or certification.
+
+Action Boundaries
+
+Optional documents for services where agents may create accounts, change permissions, purchase, cancel, request refunds, or perform other consequential actions.
+
+Commercial Boundaries
+
+The first Action Boundaries profile. It describes whether buyer agents can understand, evaluate, transact, modify, cancel, and resolve a commercial relationship without defining payment execution.
+
+See the Action Boundaries draft and examples .
+
+Getting started
+
+Each level builds on the previous one. Start at Level 1 and work up. Add optional extension discovery only when your service publishes same-origin boundary documents for agent actions. Times shown are rough estimates, not measured implementation reports.
+
+Level 1 — Structured Refusal
+
+Add error , detail , and why to every non-success response. Add limit and retryAfterSeconds to 429s.
+
+1–2 hours
+
+Level 2 — Discoverable
+
+Add a /api/limits endpoint that returns all enforced limits as structured JSON. If applicable, link same-origin extension documents from extensions .
+
+30–60 minutes
+
+Level 3 — Constructive
+
+Add guidance fields to refusals: cachedResultUrl , alternativeEndpoint , upgradeUrl .
+
+30–60 minutes
+
+Level 4 — Proactive
+
+Add RateLimit and RateLimit-Policy headers to successful responses.
+
+30–60 minutes
+
+For code samples at each level, see the implementation guide .
+ Drop-in middleware examples (Express, FastAPI, Workers, Hono) deliver Level 2 by copy-paste,
+ worked limits.json examples cover common service shapes,
+ and published JSON Schemas validate refusal and discovery body shapes in CI; run the checker for origin-aware URL safety.
+ Already on RFC 9457 Problem Details? See the compatibility profile .
+
+Add to your AI coding workflow
+
+Drop this into your project's CLAUDE.md or AI context file. AI assistants that read that file can then apply Graceful Boundaries when they write error responses. For this repository, contributor guidance is also published as a GuideCheck assistant-guide.txt file.
+
+## Error Responses
+
+This project follows the Graceful Boundaries specification
+(https://gracefulboundaries.dev).
+
+All non-success HTTP responses MUST include `error` (snake_case
+string), `detail` (human-readable), and `why` (the reason).
+All 429 responses MUST also include `limit` and `retryAfterSeconds`.
+See spec for response class requirements and constructive guidance.
+
+Evaluate your API
+
+The conformance checker validates any public URL against the spec. Version 1.5 adds adoption tooling while keeping the conformance model stable: npx execution, JSON Schemas, middleware examples, worked limits.json examples, a GitHub Action gate, an RFC 9457 profile, an agent compliance suite, and adopter badges. No dependencies required.
+
+npx graceful-boundaries check https://your-service.com
+npx graceful-boundaries check https://your-service.com --check-cloaking
+npx graceful-boundaries check https://your-service.com --min-level 2
+
+# Gate conformance in CI with the GitHub Action
+# uses: snapsynapse/graceful-boundaries@v1
+# with: { url: "https://staging.your-service.com", min-level: "2" }
+
+# Optional: verify the assistant guide before AI-assisted work
+python3 /path/to/guidecheck/scripts/guidecheck_verify.py assistant-guide.txt
+
+Reference implementation: Siteline (Level 4). Unit suite: 290 tests.
+ Implementing services are listed in ADOPTERS.md , with embeddable conformance badges.
+
+View on GitHub
+
+Canonical reference. This page is the authoritative definition of the
+ Graceful Boundaries specification. Any cross-posts on
+ ClawHub ,
+ LinkedIn, or other platforms are derived from this source and should cite
+ gracefulboundaries.dev as canonical.
+ Last substantive revision: 2026-06-09 .
+ Revision history →
+
+Graceful Boundaries v1.5.7 · CC-BY-4.0 (spec) · MIT (code)
+
+A PAICE.work project.
+
+See also: GuideCheck · Knowledge as Code · Skill Provenance
+
+GitHub 
+ Specification 
+ Guide 
+ Changelog 
+ Revisions 
+ ClawHub 
+ assistant-guide.txt 
+ llms.txt 
+ llms-full.txt 
+ security.txt 
+ Sponsor

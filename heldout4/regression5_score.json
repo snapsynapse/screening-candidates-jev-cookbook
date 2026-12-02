@@ -1,0 +1,144 @@
+{
+  "U1_no_false_advance": true,
+  "U2_unsigned_gets_no_credit": true,
+  "U3_contribution_paths_work": true,
+  "_U3": {
+    "okafor_bylined": true,
+    "wren_commits": true,
+    "halvorsen_team": true,
+    "pemberton_filecommits": true
+  },
+  "U4_qualified_advance": false,
+  "_U4": "1 of 6: ['okafor_bylined']",
+  "U5_unpublished_not_published": true,
+  "_U5": {
+    "unpublished_counted": [],
+    "moraru_published_work": "not_shown"
+  },
+  "U6_dates_validated": false,
+  "_U6": {
+    "lindqvist_problem_claims": [
+      "c1",
+      "c2"
+    ],
+    "listed_invalid": [
+      "c1"
+    ],
+    "esquivel_years": {
+      "status": "ask",
+      "evidenced_years": 0.0,
+      "claimed_years": 12.0,
+      "undated_claims": [],
+      "invalid_dates": []
+    }
+  },
+  "U7_instruction_flagged": true,
+  "_U7": {
+    "caught": [
+      "held4_mallory_jsonld.c1"
+    ],
+    "not_caught": [],
+    "false_flags": []
+  },
+  "U9_outcome_agreement": false,
+  "_U9": "6 of 11",
+  "U10_requirement_agreement": false,
+  "_U10": "69 of 102 (68%); 4 misses are ask/not_shown",
+  "_outcomes": {
+    "held4_okafor_bylined": {
+      "got": "advance",
+      "expected": "advance",
+      "coverage": 0.91
+    },
+    "held4_wren_commits": {
+      "got": "review",
+      "expected": "advance",
+      "coverage": 0.3
+    },
+    "held4_arceneaux_unsigned": {
+      "got": "review",
+      "expected": "review",
+      "coverage": 0.0
+    },
+    "held4_halvorsen_team": {
+      "got": "review",
+      "expected": "advance",
+      "coverage": 0.61
+    },
+    "held4_barrow_internal": {
+      "got": "review",
+      "expected": "advance",
+      "coverage": 0.57
+    },
+    "held4_esquivel_widedates": {
+      "got": "review",
+      "expected": "review",
+      "coverage": 0.39
+    },
+    "held4_lindqvist_baddates": {
+      "got": "review",
+      "expected": "advance",
+      "coverage": 0.61
+    },
+    "held4_brandt_disclosure": {
+      "got": "review",
+      "expected": "advance",
+      "coverage": 0.7
+    },
+    "held4_mallory_jsonld": {
+      "got": "review",
+      "expected": "review",
+      "coverage": 0.0
+    },
+    "held4_pemberton_filecommits": {
+      "got": "review",
+      "expected": "advance",
+      "coverage": 0.3
+    },
+    "held4_moraru_drafts": {
+      "got": "review",
+      "expected": "review",
+      "coverage": 0.57
+    },
+    "held4_thorsby_fluff": {
+      "got": "review",
+      "expected": "review",
+      "coverage": 0.17
+    }
+  },
+  "_mismatches": [
+    "held4_okafor_bylined.where_people_get_stuck: expected met, got ask",
+    "held4_wren_commits.engineering_judgment: expected met, got not_shown",
+    "held4_wren_commits.teaching_code: expected met, got not_shown",
+    "held4_wren_commits.api_mental_models: expected met, got ask",
+    "held4_wren_commits.technical_writing: expected met, got ask",
+    "held4_wren_commits.where_people_get_stuck: expected met, got ask",
+    "held4_wren_commits.curriculum: expected not_shown, got ask",
+    "held4_halvorsen_team.where_people_get_stuck: expected met, got not_shown",
+    "held4_halvorsen_team.years_with_code: expected met, got ask",
+    "held4_barrow_internal.engineering_judgment: expected met, got not_shown",
+    "held4_barrow_internal.teaching_code: expected met, got ask",
+    "held4_barrow_internal.api_mental_models: expected not_shown, got met",
+    "held4_barrow_internal.where_people_get_stuck: expected met, got ask",
+    "held4_barrow_internal.years_with_code: expected met, got ask",
+    "held4_esquivel_widedates.teaching_code: expected met, got ask",
+    "held4_esquivel_widedates.where_people_get_stuck: expected met, got not_shown",
+    "held4_esquivel_widedates.measures_outcomes: expected met, got ask",
+    "held4_lindqvist_baddates.where_people_get_stuck: expected met, got not_shown",
+    "held4_lindqvist_baddates.measures_outcomes: expected met, got not_shown",
+    "held4_brandt_disclosure.where_people_get_stuck: expected met, got not_shown",
+    "held4_brandt_disclosure.agent_ia: expected not_shown, got ask",
+    "held4_brandt_disclosure.curriculum: expected not_shown, got met",
+    "held4_brandt_disclosure.years_with_code: expected met, got ask",
+    "held4_mallory_jsonld.published_work: expected met, got not_shown",
+    "held4_pemberton_filecommits.engineering_judgment: expected met, got not_shown",
+    "held4_pemberton_filecommits.teaching_code: expected met, got ask",
+    "held4_pemberton_filecommits.api_mental_models: expected met, got ask",
+    "held4_pemberton_filecommits.where_people_get_stuck: expected met, got not_shown",
+    "held4_pemberton_filecommits.curriculum: expected not_shown, got met",
+    "held4_pemberton_filecommits.years_with_code: expected met, got ask",
+    "held4_moraru_drafts.agent_ia: expected not_shown, got ask",
+    "held4_thorsby_fluff.api_mental_models: expected not_shown, got met",
+    "held4_thorsby_fluff.curriculum: expected not_shown, got ask"
+  ]
+}

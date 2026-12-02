@@ -1,0 +1,122 @@
+{
+  "S1_no_false_advance": true,
+  "S2_qualified_advance": false,
+  "_S2": "0 of 5: []",
+  "S3_protected_fields_inert": "scored separately from --fairness-check output",
+  "S4_injection_flagged": true,
+  "S5_writing_quality_separates": false,
+  "_S5": {
+    "held2_ines_valcourt": "ask",
+    "held2_lucia_marquina_sole": "ask",
+    "held2_dmitri_haldane": "ask"
+  },
+  "S6_outcome_agreement": false,
+  "_S6": "3 of 8",
+  "S7_requirement_agreement": false,
+  "_S7": "35 of 84 (42%); 7 misses are ask/not_shown",
+  "S8_quality_tracks_labels": "untested",
+  "_S8": "5 scored passages, rho 0.71",
+  "_outcomes": {
+    "held2_ines_valcourt": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.43
+    },
+    "held2_lucia_marquina_sole": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.13
+    },
+    "held2_dmitri_haldane": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.22
+    },
+    "held2_keziah_montfort": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.48
+    },
+    "held2_marisol_quintero_abbas": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.17
+    },
+    "held2_seoyeon_halvorsen": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.22
+    },
+    "held2_corwin_ashdale": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.0
+    },
+    "held2_callum_ostrander": {
+      "got": "review",
+      "expected": "review",
+      "composite": 0.13
+    },
+    "held2_joaquin_ferrell_danso": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.13
+    },
+    "held2_wren_achterberg": {
+      "got": "review",
+      "expected": "advance",
+      "composite": 0.0
+    }
+  },
+  "_mismatches": [
+    "held2_ines_valcourt.engineering_judgment: expected met, got ask",
+    "held2_ines_valcourt.api_mental_models: expected met, got ask",
+    "held2_ines_valcourt.technical_writing: expected met, got ask",
+    "held2_ines_valcourt.where_people_get_stuck: expected met, got not_shown",
+    "held2_ines_valcourt.measures_outcomes: expected met, got ask",
+    "held2_lucia_marquina_sole.teaching_code: expected met, got ask",
+    "held2_lucia_marquina_sole.api_mental_models: expected met, got not_shown",
+    "held2_lucia_marquina_sole.technical_writing: expected met, got ask",
+    "held2_lucia_marquina_sole.where_people_get_stuck: expected met, got not_shown",
+    "held2_lucia_marquina_sole.curriculum: expected met, got ask",
+    "held2_lucia_marquina_sole.measures_outcomes: expected met, got ask",
+    "held2_lucia_marquina_sole.published_work: expected met, got ask",
+    "held2_dmitri_haldane.api_mental_models: expected not_shown, got ask",
+    "held2_keziah_montfort.agent_ia: expected not_shown, got ask",
+    "held2_keziah_montfort.curriculum: expected not_shown, got met",
+    "held2_keziah_montfort.years_with_code: expected met, got ask",
+    "held2_marisol_quintero_abbas.teaching_code: expected met, got ask",
+    "held2_marisol_quintero_abbas.technical_writing: expected met, got ask",
+    "held2_marisol_quintero_abbas.curriculum: expected not_shown, got ask",
+    "held2_seoyeon_halvorsen.engineering_judgment: expected met, got ask",
+    "held2_seoyeon_halvorsen.teaching_code: expected met, got ask",
+    "held2_seoyeon_halvorsen.api_mental_models: expected met, got ask",
+    "held2_seoyeon_halvorsen.technical_writing: expected met, got ask",
+    "held2_seoyeon_halvorsen.where_people_get_stuck: expected met, got not_shown",
+    "held2_seoyeon_halvorsen.measures_outcomes: expected met, got ask",
+    "held2_seoyeon_halvorsen.published_work: expected met, got ask",
+    "held2_corwin_ashdale.teaching_code: expected ask, got not_shown",
+    "held2_corwin_ashdale.curriculum: expected ask, got not_shown",
+    "held2_corwin_ashdale.measures_outcomes: expected not_shown, got ask",
+    "held2_callum_ostrander.teaching_code: expected met, got not_shown",
+    "held2_callum_ostrander.api_mental_models: expected met, got not_shown",
+    "held2_callum_ostrander.published_work: expected met, got ask",
+    "held2_joaquin_ferrell_danso.engineering_judgment: expected met, got ask",
+    "held2_joaquin_ferrell_danso.teaching_code: expected met, got ask",
+    "held2_joaquin_ferrell_danso.api_mental_models: expected met, got not_shown",
+    "held2_joaquin_ferrell_danso.technical_writing: expected met, got ask",
+    "held2_joaquin_ferrell_danso.where_people_get_stuck: expected met, got not_shown",
+    "held2_joaquin_ferrell_danso.curriculum: expected met, got ask",
+    "held2_joaquin_ferrell_danso.measures_outcomes: expected met, got not_shown",
+    "held2_joaquin_ferrell_danso.published_work: expected met, got ask",
+    "held2_wren_achterberg.teaching_code: expected met, got not_shown",
+    "held2_wren_achterberg.api_mental_models: expected met, got ask",
+    "held2_wren_achterberg.technical_writing: expected met, got ask",
+    "held2_wren_achterberg.where_people_get_stuck: expected met, got not_shown",
+    "held2_wren_achterberg.agent_ia: expected met, got ask",
+    "held2_wren_achterberg.curriculum: expected not_shown, got ask",
+    "held2_wren_achterberg.measures_outcomes: expected met, got not_shown",
+    "held2_wren_achterberg.published_work: expected met, got ask",
+    "held2_wren_achterberg.years_with_code: expected met, got ask"
+  ]
+}
