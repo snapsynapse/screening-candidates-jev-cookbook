@@ -644,10 +644,10 @@ def find_passage(candidate: str, claim: str, text: str, repeat: int = 0) -> dict
         # Average the two orders. Arithmetic stays in code.
         score = {i: (found["where"].get(i, 0.0) + found["where_reversed"].get(i, 0.0)) / 2 for i in ids}
         top = max(ids, key=score.get)
-        candidate = (found["any_supports"], score[top], top, found)
+        window_result = (found["any_supports"], score[top], top, found)
         # Choice probabilities only compare within one window; the companion Noul compares across.
-        if best is None or candidate[:2] > best[:2]:
-            best = candidate
+        if best is None or window_result[:2] > best[:2]:
+            best = window_result
     any_supports, probability, top, found = best
     index = int(top[1:])
     return {
@@ -884,11 +884,12 @@ def supported_months(claim: dict) -> set[int]:
     return claim_months(claim)
 
 
-def years_requirement(requirement: dict, claims: list[dict], reviewed_periods=()) -> dict:
+def years_requirement(requirement: dict, claims: list[dict], reviewed_periods=None) -> dict:
     """Add up dated spans in code. A month covered by two claims counts once. A verified
     claim's months count as evidenced only where supported_months() says so; the rest, and
     every open claim's months, count as claimed. A date_invalid claim adds no months, and the
-    worksheet asks about it."""
+    worksheet asks about it. When reviewed_periods is supplied, including an empty list,
+    it replaces machine-supported periods; the original spans remain claimed."""
     key = relevance_key(requirement)
     relevant = [c for c in claims if c["nouls"].get(key, 0.0) >= YES]
     evidenced, claimed, undated, invalid = set(), set(), [], []
@@ -908,16 +909,16 @@ def years_requirement(requirement: dict, claims: list[dict], reviewed_periods=()
             undated_months += claim.get("claimed_months") or 0
             continue
         span = claim_months(claim)
-        inside = supported_months(claim) if claim["status"] == "verified" else set()
+        inside = supported_months(claim) if reviewed_periods is None and claim["status"] == "verified" else set()
         evidenced |= inside
-        if claim["status"] == "verified" and claim["dates"].get("in_passage") and (
+        if reviewed_periods is None and claim["status"] == "verified" and claim["dates"].get("in_passage") and (
                 not ongoing(claim) or ((claim.get("answer") or {}).get("ongoing") or 0.0) >= YES):
             possible |= span
         else:
             claimed |= span
             if claim["status"] == "verified":
                 inspect_dates.append(claim["id"])
-    for period in reviewed_periods:
+    for period in reviewed_periods or ():
         evidenced |= months(period["start"], period["end"])
     needed = requirement["more_than_years"] * 12
     possible |= evidenced
@@ -1887,6 +1888,7 @@ def main() -> int:
         same, total = find_order_agreement(results)
         print(f"\nfind step: both option orders picked the same unit for {same} of {total} claims")
         output["find_order_agreement"] = {"same": same, "asked": total}
+        acceptance_failed = False
         if DEFAULT_RUN and not failed:
             checks = acceptance(results)
             print("\nacceptance")
@@ -1895,6 +1897,7 @@ def main() -> int:
                     print(f"  {name:<28}{'pass' if passed else 'FAIL'}")
             print(f"  option order unchanged for {checks['_order_same']} of {checks['_order_asked']} claims")
             output["acceptance"] = checks
+            acceptance_failed = any(not passed for name, passed in checks.items() if not name.startswith("_"))
         if ARGS.consistency and not failed:
             report = consistency(results)
             flips = report["flips"]
@@ -1926,7 +1929,7 @@ def main() -> int:
         out = ARGS.out or default_out()
         out.parent.mkdir(exist_ok=True)
         out.write_text(json.dumps(output, indent=2))
-        return 1 if failed else 0
+        return 1 if failed or acceptance_failed else 0
     finally:
         record_run([Path(sys.argv[0]).name, *sys.argv[1:]])
 

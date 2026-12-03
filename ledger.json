@@ -1,0 +1,29 @@
+{
+  "model": "jev-1.14.0",
+  "price_usd_per_million_input_tokens": 0.042,
+  "budget": {
+    "requests": 600,
+    "usd": 1.0
+  },
+  "totals": {
+    "requests": 33,
+    "input_tokens": 82389,
+    "cost_usd": 0.00346
+  },
+  "runs": [
+    {
+      "finished": "2026-12-03T03:46:13Z",
+      "command": "screening_candidates.py --out /private/tmp/screening-live-validation/default-live-results.json",
+      "requests": 16,
+      "input_tokens": 38819,
+      "cost_usd": 0.00163
+    },
+    {
+      "finished": "2026-12-03T03:46:15Z",
+      "command": "screening_candidates.py --candidates sam/candidate.json --cache sam/cache.json --source-review sam/source-review.json --out /private/tmp/screening-live-validation/sam-live-results.json",
+      "requests": 17,
+      "input_tokens": 43570,
+      "cost_usd": 0.00183
+    }
+  ]
+}

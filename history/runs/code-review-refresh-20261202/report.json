@@ -1,0 +1,107 @@
+{
+  "date_local": "2026-12-02",
+  "timezone": "America/Denver",
+  "model": "jev-1.14.0",
+  "kind": "regression on previously seen cases",
+  "cache_refresh": [
+    {
+      "case": "default",
+      "exit_status": 1,
+      "entries_before": 230,
+      "entries_after": 246,
+      "new_entries": 16,
+      "changed_existing_entries": 0,
+      "errors": {},
+      "failed_acceptance": [
+        "A1_strong_advances",
+        "A5_overclaim_caught"
+      ]
+    },
+    {
+      "case": "sam",
+      "exit_status": 0,
+      "entries_before": 1125,
+      "entries_after": 1142,
+      "new_entries": 17,
+      "changed_existing_entries": 0,
+      "errors": {},
+      "failed_acceptance": []
+    }
+  ],
+  "live_usage": {
+    "requests": 33,
+    "input_tokens": 82389,
+    "cost_usd": 0.00346
+  },
+  "replays": [
+    {
+      "case": "default",
+      "exit_status": 1,
+      "screening_errors": {},
+      "failed_acceptance": [
+        "A1_strong_advances",
+        "A5_overclaim_caught"
+      ],
+      "matches_live_output": true
+    },
+    {
+      "case": "sam",
+      "exit_status": 0,
+      "screening_errors": {},
+      "failed_acceptance": [],
+      "matches_live_output": true,
+      "coverage": 0.78,
+      "outcome": "review",
+      "shares": {
+        "met": 0.78,
+        "ask": 0.22,
+        "not_shown": 0.0
+      }
+    }
+  ],
+  "notebook": {
+    "code_cells": 24,
+    "executed_cells": 24,
+    "errors": [
+      {
+        "cell": 32,
+        "type": "RuntimeError",
+        "message": "acceptance failed: A1_strong_advances, A5_overclaim_caught"
+      }
+    ],
+    "allow_errors": true,
+    "replay_only": true,
+    "workspace": "isolated temporary repository copy"
+  },
+  "sha256": {
+    "screening_candidates.py": "d016007b57c88faabfe422af8f3db80abb994719626e8d4c409e3383e2e5a6df",
+    "screening_candidates_cache.json": "07b5fd796da2c4f01d4c3f994352f8802b24277945887481d98c80c200517800",
+    "sam/cache.json": "19aef613ad53917d4f1b7f6231294a72318cda215173666eaeb08469713ea1c1",
+    "sam/source-review.json": "1423e22319c0b01e9fe5b2b5e72c9dec867ed0243f04851c317405b0692ac43f",
+    "posting.json": "81d2950f07dd346e93f0f8cb6ceeec905882d6cccb64c606296b23c0d9d2d8a9",
+    "candidates.json": "f5bfbbb47dbe6cf206b05213fbedbf81a8900aedd04ac2197b32d983c10aa28f",
+    "sam/candidate.json": "02a432c61da6cf4c90ac670278abe69f904ab4aa41b57832940c91c3c2cc37eb"
+  },
+  "offline_checks": {
+    "unit_regressions": {
+      "passed": 9,
+      "total": 9
+    },
+    "self_checks": {
+      "passed": 61,
+      "total": 61
+    },
+    "source_review": {
+      "cases": 48,
+      "status": "passed"
+    },
+    "worksheet_pair": "passed in both intake orders",
+    "fairness": {
+      "status": "passed",
+      "swapped_runs": 96,
+      "request_bodies_compared": 1632,
+      "live_calls": 0
+    },
+    "git_diff_check": "passed"
+  }
+}

@@ -34,11 +34,13 @@ Literal
 COOKSAFE_REPLAY=1 python screening_candidates.py --candidates heldout4/heldout_candidates.json --cache heldout4/regression5_cache.json --source-review heldout4/source-review.json --out "$(mktemp -d)/results.json"
 ```
 
-For a tenure finding, list the cited source IDs and exact start/end months for each supported interval. Use the latest defensible start when only a start year is known. For other requirements, record the finding, its reason and source IDs. A positive publication finding identifies the shareable work and release basis. A writing finding identifies the attributed artifact and rates its quality and candor on the existing 0–3 rubric. A `reviewer_tasks` or `questions` item lists the requirements it addresses in `for` and the action in `question`. One request can resolve several requirements. The program calculates coverage and outcome. The reviewer cannot enter an advance decision into this file.
+For a tenure finding, list the cited source IDs and exact start/end months for each supported interval. These periods replace machine-supported tenure; an empty list removes all machine tenure credit. The original machine assessment stays in the output for comparison. Use the latest defensible start when only a start year is known. For other requirements, record the finding, its reason and source IDs. A positive publication finding identifies the shareable work and release basis. A writing finding identifies the attributed artifact and rates its quality and candor on the existing 0–3 rubric. A `reviewer_tasks` or `questions` item lists the requirements it addresses in `for` and the action in `question`. One request can resolve several requirements. The program calculates coverage and outcome. The reviewer cannot enter an advance decision into this file.
 
 The reviewed JSON preserves the original claim judgments and machine assessment for each changed requirement. The worksheet prints outstanding reviewer checks separately from candidate follow-up. If further evidence would still leave coverage below the threshold, the worksheet identifies a conditional follow-up. The candidate has no outstanding request when the file already supports advancement.
 
 ## Setup
+
+The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Jev 1.14.0 calls. Both replay without cache misses. The original acceptance criteria `A1_strong_advances` and `A5_overclaim_caught` still fail, so the default CLI returns a nonzero status and the notebook raises an error at that check. All 24 notebook code cells were executed with error continuation; no other cell errored. Sam’s reviewed replay succeeds at 0.78 coverage. This refresh is a regression on seen cases. [Validation record](history/runs/code-review-refresh-20261202/report.json).
 
 > [card] [Run in Colab](https://colab.research.google.com/github/snapsynapse/screening-candidates-jev-cookbook/blob/main/screening_candidates.ipynb)
 >
