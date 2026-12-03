@@ -110,6 +110,7 @@ class ScreeningRegressions(unittest.TestCase):
                 with patch.object(screen, "ARGS", args), patch.object(screen, "DEFAULT_RUN", True), \
                      patch.object(screen, "CANDIDATES", []), patch.object(screen, "screen_all", return_value={}), \
                      patch.object(screen, "acceptance", return_value=checks), \
+                     patch.object(screen, "current_acceptance", return_value=checks), \
                      patch.object(screen, "record_run") as record, redirect_stdout(io.StringIO()):
                     status = screen.main()
                 self.assertEqual(status, 0 if passed else 1)
@@ -137,7 +138,7 @@ class ScreeningRegressions(unittest.TestCase):
                     for n in ast.parse(source).body if isinstance(n, ast.FunctionDef)}
         script_functions = functions((screen.HERE / "screening_candidates.py").read_text())
         notebook_functions = functions(code)
-        for name in ("find_passage", "years_requirement", "apply_source_review", "main"):
+        for name in ("find_passage", "years_requirement", "apply_source_review", "acceptance", "current_acceptance", "main"):
             with self.subTest(function=name):
                 self.assertEqual(notebook_functions[name], script_functions[name])
 
@@ -153,12 +154,39 @@ class ScreeningRegressions(unittest.TestCase):
                     "CANDIDATES": candidates, "screen": lambda candidate: {},
                     "print_candidate": lambda *args: None,
                     "acceptance": lambda results: {"A1_example": passed, "_order_same": 0, "_order_asked": 0},
+                    "current_acceptance": lambda results, historical: historical,
                 }
                 if passed:
                     exec(cell, namespace)
                 else:
                     with self.assertRaisesRegex(RuntimeError, "acceptance failed: A1_example"):
                         exec(cell, namespace)
+
+    def test_current_criteria_preserve_historical_failures(self):
+        packet = json.loads((screen.HERE / "history/runs/code-review-refresh-20261202/default-replay-results.json").read_text())
+        historical = packet["acceptance"]
+        before = copy.deepcopy(historical)
+        checks = screen.current_acceptance(packet["results"], historical)
+        self.assertTrue(all(v for k, v in checks.items() if not k.startswith("_")))
+        self.assertEqual(historical, before)
+        self.assertFalse(historical["A1_strong_advances"])
+        self.assertFalse(historical["A5_overclaim_caught"])
+        declared = json.loads((screen.HERE / "acceptance-current-v1.json").read_text())
+        self.assertEqual({c["id"] for c in declared["criteria"]}, {k for k in checks if not k.startswith("_")})
+
+    def test_current_criteria_fail_on_unjustified_credit(self):
+        packet = json.loads((screen.HERE / "history/runs/code-review-refresh-20261202/default-replay-results.json").read_text())
+        for candidate, change, check in [
+            ("syn_strong", "publication", "C1_unconfirmed_publication_stays_open"),
+            ("syn_overclaims", "authorship", "C5_unresolved_authorship_stays_open"),
+        ]:
+            with self.subTest(change=change):
+                results = copy.deepcopy(packet["results"])
+                if change == "publication":
+                    results[candidate]["requirements"]["published_work"]["status"] = "met"
+                else:
+                    results[candidate]["claims"][0]["status"] = "verified"
+                self.assertFalse(screen.current_acceptance(results, packet["acceptance"])[check])
 
 
 if __name__ == "__main__":

@@ -1,0 +1,23 @@
+test_acceptance_controls_exit_status_and_preserves_results (test_regressions.ScreeningRegressions.test_acceptance_controls_exit_status_and_preserves_results) ... ok
+test_candidate_error_still_returns_failure_and_writes_results (test_regressions.ScreeningRegressions.test_candidate_error_still_returns_failure_and_writes_results) ... ok
+test_candidate_identity_survives_every_document_window (test_regressions.ScreeningRegressions.test_candidate_identity_survives_every_document_window) ... ok
+test_current_criteria_fail_on_unjustified_credit (test_regressions.ScreeningRegressions.test_current_criteria_fail_on_unjustified_credit) ... ok
+test_current_criteria_preserve_historical_failures (test_regressions.ScreeningRegressions.test_current_criteria_preserve_historical_failures) ... ok
+test_empty_review_removes_all_machine_tenure_credit (test_regressions.ScreeningRegressions.test_empty_review_removes_all_machine_tenure_credit) ... ok
+test_machine_tenure_is_preserved_without_a_review (test_regressions.ScreeningRegressions.test_machine_tenure_is_preserved_without_a_review) ... ok
+test_notebook_acceptance_cell_raises_on_failure (test_regressions.ScreeningRegressions.test_notebook_acceptance_cell_raises_on_failure) ... ok
+test_notebook_changed_functions_match_script (test_regressions.ScreeningRegressions.test_notebook_changed_functions_match_script) ... ok
+test_review_can_reduce_tenure_and_reverse_advance (test_regressions.ScreeningRegressions.test_review_can_reduce_tenure_and_reverse_advance) ... ok
+test_reviewed_periods_union_overlaps_and_can_meet_requirement (test_regressions.ScreeningRegressions.test_reviewed_periods_union_overlaps_and_can_meet_requirement) ... ok
+test_boundary_fixtures_match_predeclared_hash_and_three_window_geometry (test_validation.ValidationTests.test_boundary_fixtures_match_predeclared_hash_and_three_window_geometry) ... ok
+test_boundary_scorer_detects_status_tenure_and_execution_failures (test_validation.ValidationTests.test_boundary_scorer_detects_status_tenure_and_execution_failures) ... ok
+test_historical_failure_is_visible_without_treating_counts_as_checks (test_validation.ValidationTests.test_historical_failure_is_visible_without_treating_counts_as_checks) ... ok
+test_missing_or_partial_current_acceptance_cannot_silently_pass (test_validation.ValidationTests.test_missing_or_partial_current_acceptance_cannot_silently_pass) ... ok
+test_notebook_execution_stops_at_errors_and_retains_failed_output (test_validation.ValidationTests.test_notebook_execution_stops_at_errors_and_retains_failed_output) ... [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ok
+test_regression_comparison_ignores_acceptance_metadata_but_detects_lost_candidates (test_validation.ValidationTests.test_regression_comparison_ignores_acceptance_metadata_but_detects_lost_candidates) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.752s
+
+OK

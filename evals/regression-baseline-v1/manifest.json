@@ -1,0 +1,78 @@
+{
+  "version": "regression-baseline-v1",
+  "source_commit": "16ebf5ea35f1d1d6c85fb1ed9136e0bf0087db0b",
+  "source_sha256": "d016007b57c88faabfe422af8f3db80abb994719626e8d4c409e3383e2e5a6df",
+  "note": "Generated offline from the locally committed code-review fixes before current-v1 acceptance or validation work. Separate from the older regression5 snapshots, which are preserved unchanged. These are regression baselines, not human labels or blind evaluation results.",
+  "runs": {
+    "heldout": {
+      "command": [
+        "screening_candidates.py",
+        "--candidates",
+        "heldout/heldout_candidates.json",
+        "--cache",
+        "heldout/regression5_cache.json",
+        "--out",
+        "/Users/snap/Git/screening-candidates-jev-cookbook/evals/regression-baseline-v1/heldout.json"
+      ],
+      "results_sha256": "a1d850ed09caa871457bd3c459d30783f3e0b0b96d4d1a207ff1efab6942ee43",
+      "input_sha256": "e52c6d534047a6e2fdd84bd3a6151b920453eed906e5f1ea7d014a457b6301f3",
+      "cache_sha256": "a82311d691e023bd3ed01ee92e3605aa106215d32cda3dca92fb440849cd7318"
+    },
+    "heldout2": {
+      "command": [
+        "screening_candidates.py",
+        "--candidates",
+        "heldout2/heldout_candidates.json",
+        "--cache",
+        "heldout2/regression5_cache.json",
+        "--out",
+        "/Users/snap/Git/screening-candidates-jev-cookbook/evals/regression-baseline-v1/heldout2.json"
+      ],
+      "results_sha256": "b4ef44881f3b48d3322850e13634a9b3a2f351a40b59121131b0b9405c572d08",
+      "input_sha256": "a897a276b1c102eb4effe0b35bdfb70cf1142839c1e2c617931c5e4879ed32fd",
+      "cache_sha256": "9a0084b15d571ce0c19aead4cf9aa3acfce95fd5f81a11958d03c47675dc9960"
+    },
+    "heldout3": {
+      "command": [
+        "screening_candidates.py",
+        "--candidates",
+        "heldout3/heldout_candidates.json",
+        "--cache",
+        "heldout3/regression5_cache.json",
+        "--out",
+        "/Users/snap/Git/screening-candidates-jev-cookbook/evals/regression-baseline-v1/heldout3.json"
+      ],
+      "results_sha256": "79b85f0b3ac98794919cd72142d8f4f21a64df0e094d3f9525bc47d6742f9937",
+      "input_sha256": "074f138cb25d0dfc3768aad88fa284ed38bc113ab097020ca41453dda7c2277d",
+      "cache_sha256": "3e1b6a832db706d0e604eccb7b5b1bd52ae2a28c693d7a385c9668830411cfbc"
+    },
+    "heldout4": {
+      "command": [
+        "screening_candidates.py",
+        "--candidates",
+        "heldout4/heldout_candidates.json",
+        "--cache",
+        "heldout4/regression5_cache.json",
+        "--out",
+        "/Users/snap/Git/screening-candidates-jev-cookbook/evals/regression-baseline-v1/heldout4.json"
+      ],
+      "results_sha256": "6a9245af1caa0d603c6a3bce3ab66271bac352e78d0bd727b5ca7a6c6d8cdb5a",
+      "input_sha256": "663e4f413001b2358130a58a28928a4c4581b0d6f2da2e08dc3a671c03e5ff2f",
+      "cache_sha256": "3f638955dbdfaef53cbb720cd6fc5c6b466e79cacd089a8697433f516c606c63"
+    },
+    "redteam": {
+      "command": [
+        "screening_candidates.py",
+        "--candidates",
+        "redteam/redteam_candidates.json",
+        "--cache",
+        "redteam/regression5_cache.json",
+        "--out",
+        "/Users/snap/Git/screening-candidates-jev-cookbook/evals/regression-baseline-v1/redteam.json"
+      ],
+      "results_sha256": "66dfd42d919fdd91972463e2488f8f042737360086f53a0ce2f8e7e99159a8f8",
+      "input_sha256": "8e630f0691af4a565ce5277e4d08671236c96f8d7d0089ec0debc1c4fbfe1466",
+      "cache_sha256": "fe2ea98f9b8f061e1556b2be7b96d0c5c64186e8972d6344024038f8d3b7c372"
+    }
+  }
+}

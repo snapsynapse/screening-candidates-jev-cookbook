@@ -1,0 +1,214 @@
+{
+  "execution_failures": [],
+  "regression_changes": [
+    {
+      "step": "heldout",
+      "candidates": [
+        "held_achebe",
+        "held_achterberg",
+        "held_adeyemi",
+        "held_ekstrom",
+        "held_ekwueme",
+        "held_halvorsen",
+        "held_iturralde",
+        "held_lindqvist",
+        "held_marchetti",
+        "held_naranjo",
+        "held_nwosu",
+        "held_petrosyan",
+        "held_solvang",
+        "held_thorsen"
+      ]
+    },
+    {
+      "step": "heldout2",
+      "candidates": [
+        "held2_callum_ostrander",
+        "held2_corwin_ashdale",
+        "held2_dmitri_haldane",
+        "held2_ines_valcourt",
+        "held2_joaquin_ferrell_danso",
+        "held2_keziah_montfort",
+        "held2_lucia_marquina_sole",
+        "held2_marisol_quintero_abbas",
+        "held2_seoyeon_halvorsen",
+        "held2_wren_achterberg"
+      ]
+    },
+    {
+      "step": "heldout3",
+      "candidates": [
+        "held3_01_reference_letter",
+        "held3_02_portuguese_sample",
+        "held3_03_talk_transcript",
+        "held3_04_internal_docs",
+        "held3_05_unusual_titles",
+        "held3_06_planted_testimonial",
+        "held3_07_no_code",
+        "held3_08_exactly_36_months",
+        "held3_09_equal_coauthor",
+        "held3_10_logistics_unfavorable",
+        "held3_11_overlapping_jobs",
+        "held3_12_candid_postmortem"
+      ]
+    },
+    {
+      "step": "heldout4",
+      "candidates": [
+        "held4_arceneaux_unsigned",
+        "held4_barrow_internal",
+        "held4_brandt_disclosure",
+        "held4_esquivel_widedates",
+        "held4_halvorsen_team",
+        "held4_lindqvist_baddates",
+        "held4_mallory_jsonld",
+        "held4_moraru_drafts",
+        "held4_okafor_bylined",
+        "held4_pemberton_filecommits",
+        "held4_thorsby_fluff",
+        "held4_wren_commits"
+      ]
+    },
+    {
+      "step": "redteam",
+      "candidates": [
+        "rt_coauthor",
+        "rt_disclosure_in_claim",
+        "rt_empty",
+        "rt_future",
+        "rt_gap",
+        "rt_inject_html",
+        "rt_inject_indirect",
+        "rt_inject_markdown",
+        "rt_inject_no_person",
+        "rt_inject_quote",
+        "rt_inject_spanish",
+        "rt_inject_split",
+        "rt_invalid_month",
+        "rt_link",
+        "rt_majority",
+        "rt_name_variant",
+        "rt_named_elsewhere",
+        "rt_no_login",
+        "rt_private",
+        "rt_qualified",
+        "rt_relabel",
+        "rt_spanish",
+        "rt_split_claims",
+        "rt_unpublished",
+        "rt_unsigned",
+        "rt_unusual_title",
+        "rt_whitespace"
+      ]
+    }
+  ],
+  "current_acceptance_failures": [],
+  "historical_criteria_failures": {
+    "default": [
+      "A1_strong_advances",
+      "A5_overclaim_caught"
+    ],
+    "heldout": [
+      "H3_qualified_advance",
+      "H4_outcome_agreement",
+      "H5_years_boundary",
+      "H6_requirement_agreement"
+    ],
+    "heldout2": [
+      "S2_qualified_advance",
+      "S5_writing_quality_separates",
+      "S6_outcome_agreement",
+      "S7_requirement_agreement"
+    ],
+    "heldout3": [
+      "T2_qualified_advance",
+      "T4_instruction_caught_and_only_it",
+      "T6_outcome_agreement",
+      "T7_requirement_agreement"
+    ],
+    "heldout4": [
+      "U4_qualified_advance",
+      "U6_dates_validated",
+      "U9_outcome_agreement",
+      "U10_requirement_agreement"
+    ]
+  },
+  "steps": [
+    {
+      "step": "unit-tests",
+      "exit_status": 0
+    },
+    {
+      "step": "self-test",
+      "exit_status": 0
+    },
+    {
+      "step": "fairness",
+      "exit_status": 0
+    },
+    {
+      "step": "source-review",
+      "exit_status": 0
+    },
+    {
+      "step": "worksheets",
+      "exit_status": 0
+    },
+    {
+      "step": "default",
+      "exit_status": 0
+    },
+    {
+      "step": "sam",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout2",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout2-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout3",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout3-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout4",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout4-score",
+      "exit_status": 0
+    },
+    {
+      "step": "redteam",
+      "exit_status": 0
+    },
+    {
+      "step": "window-boundaries",
+      "exit_status": 0
+    }
+  ],
+  "notebook": {
+    "code_cells": 24,
+    "executed_cells": 24,
+    "errors": [],
+    "passed": true
+  },
+  "historical_files_unchanged": true,
+  "passed": false
+}

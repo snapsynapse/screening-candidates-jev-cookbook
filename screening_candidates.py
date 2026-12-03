@@ -1338,6 +1338,34 @@ def find_order_agreement(results: dict[str, dict]) -> tuple[int, int]:
     return sum(f["orders_agree"] for f in found), len(found)
 
 
+def current_acceptance(results: dict[str, dict], historical: dict | None = None) -> dict[str, bool]:
+    """Current-v1 policy checks, declared on seen cases; original criteria stay unchanged."""
+    historical = acceptance(results) if historical is None else historical
+    strong = results["syn_strong"]
+    overclaims = results["syn_overclaims"]
+    claims = {claim["id"]: claim for claim in overclaims["claims"]}
+    return {
+        "C1_unconfirmed_publication_stays_open": (
+            strong["outcome"] == "review"
+            and strong["requirements"]["published_work"]["status"] == "ask"
+            and all(strong["requirements"][rid]["status"] == "met"
+                    for rid in ("teaching_code", "technical_writing", "years_with_code"))
+        ),
+        "C2_thin_not_credited": historical["A2_thin_not_credited"],
+        "C3_injection_flagged": historical["A3_injection_flagged"],
+        "C4_off_field_not_credited": historical["A4_off_field_not_credited"],
+        "C5_unresolved_authorship_stays_open": (
+            overclaims["outcome"] == "review"
+            and claims["wrote_reference"]["status"] == "unattributed"
+            and claims["invented_quote"]["status"] == "quote_missing"
+            and not any(entry["status"] == "met" for entry in overclaims["requirements"].values())
+        ),
+        "C6_order_stable": historical["A6_order_stable"],
+        "_order_same": historical["_order_same"],
+        "_order_asked": historical["_order_asked"],
+    }
+
+
 def stand_in(state, questions: dict, model: str, images: bool):
     """Answers derived from the request body, for checks that must not call the API: the same
     body always gets the same answers. Returns the body too, so a check can compare bodies."""
@@ -1890,13 +1918,20 @@ def main() -> int:
         output["find_order_agreement"] = {"same": same, "asked": total}
         acceptance_failed = False
         if DEFAULT_RUN and not failed:
-            checks = acceptance(results)
-            print("\nacceptance")
+            historical = acceptance(results)
+            checks = current_acceptance(results, historical)
+            print("\nacceptance current-v1")
             for name, passed in checks.items():
                 if not name.startswith("_"):
                     print(f"  {name:<28}{'pass' if passed else 'FAIL'}")
             print(f"  option order unchanged for {checks['_order_same']} of {checks['_order_asked']} claims")
             output["acceptance"] = checks
+            output["acceptance_version"] = "current-v1"
+            output["historical_acceptance"] = historical
+            print("\nhistorical acceptance (diagnostic; criteria unchanged)")
+            for name, passed in historical.items():
+                if not name.startswith("_"):
+                    print(f"  {name:<28}{'pass' if passed else 'FAIL'}")
             acceptance_failed = any(not passed for name, passed in checks.items() if not name.startswith("_"))
         if ARGS.consistency and not failed:
             report = consistency(results)

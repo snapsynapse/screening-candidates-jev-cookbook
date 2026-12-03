@@ -5,6 +5,7 @@ A Jev cookbook. It checks each claim a candidate makes against evidence, maps it
 - **Read the recipe:** [screening_candidates.md](screening_candidates.md)
 - **Run it:** [screening_candidates.ipynb](screening_candidates.ipynb), or the script below. It replays saved answers, so no API key is needed.
 
+Literal
 ```bash
 pip install -r requirements.txt
 COOKSAFE_REPLAY=1 python screening_candidates.py
@@ -12,13 +13,13 @@ COOKSAFE_REPLAY=1 python screening_candidates.py
 
 It was built by Sam Rogers as his application to TypeSafe's Developer Educator role, and he's one of the candidates it screens. The page below is how it was built.
 
-The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Jev 1.14.0 calls for the corrected long-document requests. Both now replay without cache misses. The default run still fails the original `A1_strong_advances` and `A5_overclaim_caught` criteria and returns a nonzero status; Sam’s reviewed replay succeeds at 0.78 coverage. The full notebook executes all 24 code cells when configured to continue after errors, with one error for those two acceptance criteria. This is a regression run on seen cases. [Validation record](history/runs/code-review-refresh-20261202/report.json).
+The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Jev 1.14.0 calls. Both replay without cache misses. The active `current-v1` acceptance gate keeps unresolved publication and individual authorship open; the original criteria and their failures remain visible as historical diagnostics. Sam’s reviewed replay stays at 0.78 coverage. [Validation and live window-boundary evaluation](VALIDATION.md) describes the checks and their limits.
 
-Run the offline regression tests:
+Run the complete offline suite, including strict notebook execution, after installing `requirements-validation.txt`:
 
 Literal
 ```bash
-python -m unittest -v test_regressions
+python validate.py
 ```
 
 ---

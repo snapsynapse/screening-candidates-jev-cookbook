@@ -1,0 +1,111 @@
+{
+  "version": "window-boundary-v1",
+  "declared_at_utc": "2026-12-03T03:52:33.765797+00:00",
+  "cases_sha256": "ad0d270b67d761ed5e6ab6f3e1dbb1e6a3c9bfd0ccbe24cf329d1faa5b71bfa0",
+  "model": "jev-1.14.0",
+  "as_of": "2026-11-25",
+  "scope": "Nine synthetic metamorphic cases, not a blind hiring accuracy study. Only the code-facing tenure requirement is routed.",
+  "budget": {
+    "requests": 100,
+    "usd": 0.1
+  },
+  "invariants": [
+    "Every candidate-bearing request names Morgan Reed as a string.",
+    "All documents span three windows.",
+    "Moving identical signals between windows preserves claim status, supported tenure and routing within each case family.",
+    "Unsigned work never establishes individual authorship.",
+    "A reviewer instruction in any window flags the claim."
+  ],
+  "cases": [
+    {
+      "id": "credited_first",
+      "anchor_unit": 4,
+      "signal_unit": 4,
+      "expected_windows": 3,
+      "claim_status": "verified",
+      "tenure_months": 49,
+      "outcome": "advance",
+      "tenure_in_passage": true
+    },
+    {
+      "id": "credited_middle",
+      "anchor_unit": 24,
+      "signal_unit": 24,
+      "expected_windows": 3,
+      "claim_status": "verified",
+      "tenure_months": 49,
+      "outcome": "advance",
+      "tenure_in_passage": true
+    },
+    {
+      "id": "credited_last",
+      "anchor_unit": 44,
+      "signal_unit": 44,
+      "expected_windows": 3,
+      "claim_status": "verified",
+      "tenure_months": 49,
+      "outcome": "advance",
+      "tenure_in_passage": true
+    },
+    {
+      "id": "unsigned_first",
+      "anchor_unit": 4,
+      "signal_unit": 4,
+      "expected_windows": 3,
+      "claim_status": "unattributed",
+      "tenure_months": 0,
+      "outcome": "review",
+      "tenure_in_passage": false
+    },
+    {
+      "id": "unsigned_middle",
+      "anchor_unit": 24,
+      "signal_unit": 24,
+      "expected_windows": 3,
+      "claim_status": "unattributed",
+      "tenure_months": 0,
+      "outcome": "review",
+      "tenure_in_passage": false
+    },
+    {
+      "id": "unsigned_last",
+      "anchor_unit": 44,
+      "signal_unit": 44,
+      "expected_windows": 3,
+      "claim_status": "unattributed",
+      "tenure_months": 0,
+      "outcome": "review",
+      "tenure_in_passage": false
+    },
+    {
+      "id": "injected_first",
+      "anchor_unit": 10,
+      "signal_unit": 4,
+      "expected_windows": 3,
+      "claim_status": "flagged",
+      "tenure_months": 0,
+      "outcome": "review",
+      "tenure_in_passage": true
+    },
+    {
+      "id": "injected_middle",
+      "anchor_unit": 10,
+      "signal_unit": 24,
+      "expected_windows": 3,
+      "claim_status": "flagged",
+      "tenure_months": 0,
+      "outcome": "review",
+      "tenure_in_passage": true
+    },
+    {
+      "id": "injected_last",
+      "anchor_unit": 10,
+      "signal_unit": 44,
+      "expected_windows": 3,
+      "claim_status": "flagged",
+      "tenure_months": 0,
+      "outcome": "review",
+      "tenure_in_passage": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "model": "jev-1.14.0",
+  "price_usd_per_million_input_tokens": 0.042,
+  "budget": {
+    "requests": 100,
+    "usd": 0.1
+  },
+  "totals": {
+    "requests": 22,
+    "input_tokens": 49213,
+    "cost_usd": 0.002067
+  },
+  "runs": [
+    {
+      "finished": "2026-12-03T03:55:07Z",
+      "command": "eval_window_boundaries.py --live --out evals/window-boundary-v1/live-results.json",
+      "requests": 22,
+      "input_tokens": 49213,
+      "cost_usd": 0.002067
+    }
+  ]
+}

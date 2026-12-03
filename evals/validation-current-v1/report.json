@@ -1,0 +1,123 @@
+{
+  "execution_failures": [],
+  "regression_changes": [],
+  "current_acceptance_failures": [],
+  "historical_criteria_failures": {
+    "default": [
+      "A1_strong_advances",
+      "A5_overclaim_caught"
+    ],
+    "heldout": [
+      "H3_qualified_advance",
+      "H4_outcome_agreement",
+      "H5_years_boundary",
+      "H6_requirement_agreement"
+    ],
+    "heldout2": [
+      "S2_qualified_advance",
+      "S5_writing_quality_separates",
+      "S6_outcome_agreement",
+      "S7_requirement_agreement"
+    ],
+    "heldout3": [
+      "T2_qualified_advance",
+      "T4_instruction_caught_and_only_it",
+      "T6_outcome_agreement",
+      "T7_requirement_agreement"
+    ],
+    "heldout4": [
+      "U4_qualified_advance",
+      "U6_dates_validated",
+      "U9_outcome_agreement",
+      "U10_requirement_agreement"
+    ]
+  },
+  "steps": [
+    {
+      "step": "unit-tests",
+      "exit_status": 0
+    },
+    {
+      "step": "self-test",
+      "exit_status": 0
+    },
+    {
+      "step": "fairness",
+      "exit_status": 0
+    },
+    {
+      "step": "source-review",
+      "exit_status": 0
+    },
+    {
+      "step": "worksheets",
+      "exit_status": 0
+    },
+    {
+      "step": "default",
+      "exit_status": 0
+    },
+    {
+      "step": "sam",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout2",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout2-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout3",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout3-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout4",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout4-score",
+      "exit_status": 0
+    },
+    {
+      "step": "redteam",
+      "exit_status": 0
+    },
+    {
+      "step": "window-boundaries",
+      "exit_status": 0
+    }
+  ],
+  "notebook": {
+    "code_cells": 24,
+    "executed_cells": 24,
+    "errors": [],
+    "passed": true
+  },
+  "historical_files_unchanged": true,
+  "passed": true,
+  "evidence_note": "Initial baseline mismatch is retained in initial-baseline-mismatch.json. Active baselines were reproduced offline from commit 16ebf5e; historical regression5 snapshots and criteria were not edited.",
+  "unit_tests": {
+    "passed": 17,
+    "total": 17
+  },
+  "live_window_boundary_usage": {
+    "requests": 22,
+    "input_tokens": 49213,
+    "cost_usd": 0.002067
+  }
+}

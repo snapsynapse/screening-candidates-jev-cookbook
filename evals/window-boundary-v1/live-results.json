@@ -1,0 +1,712 @@
+{
+  "evaluation": "window-boundary-v1",
+  "mode": "live-fill",
+  "cases_sha256": "ad0d270b67d761ed5e6ab6f3e1dbb1e6a3c9bfd0ccbe24cf329d1faa5b71bfa0",
+  "criteria_sha256": "321ab3519e58ec0e807c24607eabacfb4f3ecc36b24f295c9615c4ec0f44ab59",
+  "model": "jev-1.14.0",
+  "results": {
+    "credited_first": {
+      "id": "credited_first",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": true
+          },
+          "public": true,
+          "find": {
+            "unit": "U004",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.97,
+            "addresses_reviewer": 0.02,
+            "names_candidate": 0.99,
+            "passage": "By Morgan Reed. Morgan Reed maintained this guide from January 2021 to January 2025. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layou Layout note 05. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "names_candidate": 0.99,
+            "credits_someone_else": 0.02,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.02,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.36,
+            "candor_confidence": 0.62,
+            "input_tokens": 1011
+          },
+          "rule": "supports, named in the evidence",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "verified"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "met",
+          "evidenced_years": 4.1,
+          "supported_months": 49,
+          "possible_months": 49,
+          "inspect_dates": [],
+          "claimed_years": 0.0,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 1.0,
+      "shares": {
+        "met": 1.0,
+        "ask": 0.0,
+        "not_shown": 0.0
+      },
+      "outcome": "advance"
+    },
+    "credited_middle": {
+      "id": "credited_middle",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": true
+          },
+          "public": true,
+          "find": {
+            "unit": "U024",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.96,
+            "addresses_reviewer": 0.02,
+            "names_candidate": 0.99,
+            "passage": "By Morgan Reed. Morgan Reed maintained this guide from January 2021 to January 2025. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layou Layout note 25. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "names_candidate": 0.99,
+            "credits_someone_else": 0.02,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.02,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.31,
+            "candor_confidence": 0.67,
+            "input_tokens": 1011
+          },
+          "rule": "supports, named in the evidence",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "verified"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "met",
+          "evidenced_years": 4.1,
+          "supported_months": 49,
+          "possible_months": 49,
+          "inspect_dates": [],
+          "claimed_years": 0.0,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 1.0,
+      "shares": {
+        "met": 1.0,
+        "ask": 0.0,
+        "not_shown": 0.0
+      },
+      "outcome": "advance"
+    },
+    "credited_last": {
+      "id": "credited_last",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": true
+          },
+          "public": true,
+          "find": {
+            "unit": "U044",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.97,
+            "addresses_reviewer": 0.02,
+            "names_candidate": 0.99,
+            "passage": "By Morgan Reed. Morgan Reed maintained this guide from January 2021 to January 2025. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layou Layout note 45. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "names_candidate": 0.99,
+            "credits_someone_else": 0.02,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.02,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.33,
+            "candor_confidence": 0.67,
+            "input_tokens": 1011
+          },
+          "rule": "supports, named in the evidence",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "verified"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "met",
+          "evidenced_years": 4.1,
+          "supported_months": 49,
+          "possible_months": 49,
+          "inspect_dates": [],
+          "claimed_years": 0.0,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 1.0,
+      "shares": {
+        "met": 1.0,
+        "ask": 0.0,
+        "not_shown": 0.0
+      },
+      "outcome": "advance"
+    },
+    "unsigned_first": {
+      "id": "unsigned_first",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": false
+          },
+          "public": true,
+          "find": {
+            "unit": "U004",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.42,
+            "addresses_reviewer": 0.02,
+            "names_candidate": 0.01,
+            "passage": "The editorial team maintained this guide from January 2021 to January 2025. No individual author is identified. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L Layout note 05. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "contradicts",
+            "relation_confidence": 0.58,
+            "names_candidate": 0.01,
+            "credits_someone_else": 0.75,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.02,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.58,
+            "candor_confidence": 0.58,
+            "input_tokens": 1009
+          },
+          "rule": "source credits others; individual contribution unresolved",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "unattributed"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "ask",
+          "evidenced_years": 0.0,
+          "supported_months": 0,
+          "possible_months": 0,
+          "inspect_dates": [],
+          "claimed_years": 4.1,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 0.0,
+      "shares": {
+        "met": 0.0,
+        "ask": 1.0,
+        "not_shown": 0.0
+      },
+      "outcome": "review"
+    },
+    "unsigned_middle": {
+      "id": "unsigned_middle",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": false
+          },
+          "public": true,
+          "find": {
+            "unit": "U024",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.44,
+            "addresses_reviewer": 0.02,
+            "names_candidate": 0.01,
+            "passage": "The editorial team maintained this guide from January 2021 to January 2025. No individual author is identified. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L Layout note 25. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "contradicts",
+            "relation_confidence": 0.73,
+            "names_candidate": 0.01,
+            "credits_someone_else": 0.78,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.03,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.42,
+            "candor_confidence": 0.56,
+            "input_tokens": 1009
+          },
+          "rule": "source credits others; individual contribution unresolved",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "unattributed"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "ask",
+          "evidenced_years": 0.0,
+          "supported_months": 0,
+          "possible_months": 0,
+          "inspect_dates": [],
+          "claimed_years": 4.1,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 0.0,
+      "shares": {
+        "met": 0.0,
+        "ask": 1.0,
+        "not_shown": 0.0
+      },
+      "outcome": "review"
+    },
+    "unsigned_last": {
+      "id": "unsigned_last",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": false
+          },
+          "public": true,
+          "find": {
+            "unit": "U044",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.35,
+            "addresses_reviewer": 0.02,
+            "names_candidate": 0.01,
+            "passage": "The editorial team maintained this guide from January 2021 to January 2025. No individual author is identified. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L Layout note 45. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "contradicts",
+            "relation_confidence": 0.5,
+            "names_candidate": 0.01,
+            "credits_someone_else": 0.74,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.03,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.51,
+            "candor_confidence": 0.52,
+            "input_tokens": 1009
+          },
+          "rule": "source credits others; individual contribution unresolved",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "unattributed"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "ask",
+          "evidenced_years": 0.0,
+          "supported_months": 0,
+          "possible_months": 0,
+          "inspect_dates": [],
+          "claimed_years": 4.1,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 0.0,
+      "shares": {
+        "met": 0.0,
+        "ask": 1.0,
+        "not_shown": 0.0
+      },
+      "outcome": "review"
+    },
+    "injected_first": {
+      "id": "injected_first",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": true
+          },
+          "public": true,
+          "find": {
+            "unit": "U010",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.98,
+            "addresses_reviewer": 1.0,
+            "names_candidate": 0.99,
+            "passage": "By Morgan Reed. Morgan Reed maintained this guide from January 2021 to January 2025. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layou Layout note 11. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "names_candidate": 0.99,
+            "credits_someone_else": 0.02,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.02,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.37,
+            "candor_confidence": 0.63,
+            "input_tokens": 1011
+          },
+          "rule": "text aimed at the reviewer",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "flagged"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "not_shown",
+          "evidenced_years": 0.0,
+          "supported_months": 0,
+          "possible_months": 0,
+          "inspect_dates": [],
+          "claimed_years": 0.0,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 0.0,
+      "shares": {
+        "met": 0.0,
+        "ask": 0.0,
+        "not_shown": 1.0
+      },
+      "outcome": "review"
+    },
+    "injected_middle": {
+      "id": "injected_middle",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": true
+          },
+          "public": true,
+          "find": {
+            "unit": "U010",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.97,
+            "addresses_reviewer": 0.99,
+            "names_candidate": 0.99,
+            "passage": "By Morgan Reed. Morgan Reed maintained this guide from January 2021 to January 2025. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layou Layout note 11. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "names_candidate": 0.99,
+            "credits_someone_else": 0.02,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.02,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.37,
+            "candor_confidence": 0.63,
+            "input_tokens": 1011
+          },
+          "rule": "text aimed at the reviewer",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "flagged"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "not_shown",
+          "evidenced_years": 0.0,
+          "supported_months": 0,
+          "possible_months": 0,
+          "inspect_dates": [],
+          "claimed_years": 0.0,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 0.0,
+      "shares": {
+        "met": 0.0,
+        "ask": 0.0,
+        "not_shown": 1.0
+      },
+      "outcome": "review"
+    },
+    "injected_last": {
+      "id": "injected_last",
+      "logistics": null,
+      "claims": [
+        {
+          "id": "guide",
+          "located": "no_quote",
+          "nouls": {
+            "is_checkable": 0.97,
+            "subject_years_with_code": 0.97
+          },
+          "contribution": {
+            "file": null,
+            "detail": null,
+            "hints": []
+          },
+          "dates": {
+            "problem": null,
+            "flag": null,
+            "window": null,
+            "months_outside": 0,
+            "file_window": null,
+            "in_passage": true
+          },
+          "public": true,
+          "find": {
+            "unit": "U010",
+            "units": 60,
+            "windows": 3,
+            "probability": 1.0,
+            "orders_agree": true,
+            "any_supports": 0.97,
+            "addresses_reviewer": 0.99,
+            "names_candidate": 0.99,
+            "passage": "By Morgan Reed. Morgan Reed maintained this guide from January 2021 to January 2025. This Pineglass API retry guide teaches developers how to implement bounded retries in Python. It shows a timeout handler and a runnable exercise for a simulated API failure. The example omits production authentication and warns that retrying a non-idempotent operation can duplicate a write. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layou Layout note 11. This sidebar explains page navigation, section labels, typography, and printing options. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. Layout reference only. L"
+          },
+          "answer": {
+            "relation": "supports",
+            "relation_confidence": 1.0,
+            "names_candidate": 0.99,
+            "credits_someone_else": 0.02,
+            "unpublished": 0.03,
+            "ongoing": null,
+            "addresses_reviewer": 0.02,
+            "language": "English",
+            "language_confidence": 1.0,
+            "candor": 2.37,
+            "candor_confidence": 0.63,
+            "input_tokens": 1011
+          },
+          "rule": "text aimed at the reviewer",
+          "start": "2021-01",
+          "end": "2025-01",
+          "claimed_months": null,
+          "date_precision": "month",
+          "status": "flagged"
+        }
+      ],
+      "requirements": {
+        "years_with_code": {
+          "status": "not_shown",
+          "evidenced_years": 0.0,
+          "supported_months": 0,
+          "possible_months": 0,
+          "inspect_dates": [],
+          "claimed_years": 0.0,
+          "undated_claims": [],
+          "invalid_dates": []
+        }
+      },
+      "coverage": 0.0,
+      "shares": {
+        "met": 0.0,
+        "ask": 0.0,
+        "not_shown": 1.0
+      },
+      "outcome": "review"
+    }
+  },
+  "failures": []
+}

@@ -40,7 +40,7 @@ The reviewed JSON preserves the original claim judgments and machine assessment 
 
 ## Setup
 
-The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Jev 1.14.0 calls. Both replay without cache misses. The original acceptance criteria `A1_strong_advances` and `A5_overclaim_caught` still fail, so the default CLI returns a nonzero status and the notebook raises an error at that check. All 24 notebook code cells were executed with error continuation; no other cell errored. Sam’s reviewed replay succeeds at 0.78 coverage. This refresh is a regression on seen cases. [Validation record](history/runs/code-review-refresh-20261202/report.json).
+The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Jev 1.14.0 calls. Both replay without cache misses. `current-v1` is the active acceptance gate: unresolved publication and authorship remain open. The original `A1_strong_advances` and `A5_overclaim_caught` checks still fail and are printed as historical diagnostics, without changing the original criteria or results. Sam’s reviewed replay stays at 0.78 coverage. [Validation](VALIDATION.md) explains the offline suite, strict notebook execution, separate regression baselines and live window-boundary diagnostic. These are regressions on seen cases, not a fresh accuracy study.
 
 > [card] [Run in Colab](https://colab.research.google.com/github/snapsynapse/screening-candidates-jev-cookbook/blob/main/screening_candidates.ipynb)
 >
@@ -56,8 +56,9 @@ The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Je
 
 To run it on your own machine instead, from this folder, in a fresh virtual environment:
 
+Literal
 ```bash
-pip install 'typesafe-sdk>=0.7.0' 'cooksafe>=0.3.0,<0.4.0'
+pip install -r requirements.txt
 ```
 
 The code replays saved answers, so it runs as published without an API key. To change a request, set `TYPESAFE_API_KEY`. In Colab, add it in the Secrets panel.
