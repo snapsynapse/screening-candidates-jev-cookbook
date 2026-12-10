@@ -1,5 +1,7 @@
 # Screening candidates against a job posting
 
+[![Project Status: Concept – Minimal or no implementation has been done yet, or the repository is only intended to be a limited example, demo, or proof-of-concept.](https://www.repostatus.org/badges/latest/concept.svg)](https://www.repostatus.org/#concept)
+
 A Jev cookbook. It checks each claim a candidate makes against evidence, maps it to a posting's requirements, and hands a reviewer a worksheet. Jev answers narrow questions. Code does attribution, dates, weights and routing. Nothing in it rejects anyone.
 
 - **Read the recipe:** [screening_candidates.md](screening_candidates.md)
