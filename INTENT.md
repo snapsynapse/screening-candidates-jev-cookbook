@@ -52,4 +52,4 @@ Rows not yet assessed for this repository are unassessed, not excepted. One exce
 
 ## Changelog
 
-- 2026-12-19: Created from existing documented decisions. Recorded the model-version decision and declared the Jev 1.16 comparison. Its first run passed five of six checks and found three changed requirement statuses; the pin did not move. Recorded the retained-evidence path exception after a full leak scan, and shortened five absolute paths in `evals/regression-baseline-v1/manifest.json`.
+- 2026-12-19: Created from existing documented decisions. Recorded the model-version decision, added the offline validation workflow in `.github/workflows/validate.yml`, and declared the Jev 1.16 comparison. Its first run passed five of six checks and found three changed requirement statuses; the pin did not move. Recorded the retained-evidence path exception after a full leak scan, and shortened five absolute paths in `evals/regression-baseline-v1/manifest.json`.
