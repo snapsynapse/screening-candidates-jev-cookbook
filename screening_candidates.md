@@ -78,7 +78,7 @@ A replay can only hand back an answer to the exact request that produced it. Eac
 Numbers below came from `jev-1.14.0` between 2026-11-25 and 2026-11-26 (UTC).
 
 ```python
-TYPESAFE_MODEL = "jev-1.14.0"  # the page's model; "jev-latest" runs the newest, live
+TYPESAFE_MODEL = "jev-1.14.0"  # the page's model, pinned; an alias such as "jev-latest" moves between releases, and runs live
 
 YES = 0.7  # a Noul at or above this is a yes
 NO = 0.3  # a Noul at or below this is a no; between the two, a person decides
