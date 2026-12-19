@@ -1,0 +1,22 @@
+{
+  "model": "jev-1.16.0",
+  "price_usd_per_million_input_tokens": 0.042,
+  "budget": {
+    "requests": 500,
+    "usd": 0.05
+  },
+  "totals": {
+    "requests": 349,
+    "input_tokens": 438983,
+    "cost_usd": 0.018437
+  },
+  "runs": [
+    {
+      "finished": "2026-12-19T22:57:39Z",
+      "command": "eval_model_comparison.py --live --out evals/jev-1.16-comparison-v1/live-results.json",
+      "requests": 349,
+      "input_tokens": 438983,
+      "cost_usd": 0.018437
+    }
+  ]
+}

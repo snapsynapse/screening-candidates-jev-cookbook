@@ -34,10 +34,16 @@ def regression_changes(baseline, current):
     return [cid for cid in sorted(before.keys() | after.keys()) if before.get(cid) != after.get(cid)]
 
 
+def comparison_drift(retained, replayed):
+    """A replay of the saved model comparison must report exactly what the live run retained."""
+    return [key for key in ("model", "baseline_model", "criteria_sha256", "checks", "boundary_failures", "comparison", "results")
+            if retained.get(key) != replayed.get(key)]
+
+
 def historical_hashes():
     """The runner must never rewrite original criteria, fixtures, scores or run evidence."""
     files = [HERE / "acceptance.json"]
-    for pattern in ("history/**/*", "heldout*/*", "redteam/*", "redteam2/*"):
+    for pattern in ("history/**/*", "heldout*/*", "redteam/*", "redteam2/*", "evals/jev-1.16-comparison-v1/*"):
         files.extend(p for p in HERE.glob(pattern) if p.is_file())
     return {str(p.relative_to(HERE)): hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
 
@@ -100,7 +106,7 @@ def main():
         return done
 
     for name, arguments in [
-        ("unit-tests", ["-m", "unittest", "-v", "test_regressions", "test_validation"]),
+        ("unit-tests", ["-m", "unittest", "-v", "test_regressions", "test_validation", "test_model_comparison"]),
         ("self-test", ["screening_candidates.py", "--self-test"]),
         ("fairness", ["screening_candidates.py", "--fairness-check"]),
         ("source-review", ["check_source_review.py"]),
@@ -177,6 +183,23 @@ def main():
                 raise ValueError(f"boundary evaluator exited {boundary.returncode}")
         except (OSError, ValueError, KeyError) as error:
             report["execution_failures"].append({"step": "window-boundaries", "error": str(error)})
+
+    # The newer-model comparison: its saved answers must replay to the retained report. What it
+    # found about the newer model is a diagnostic here and never fails the pinned cookbook.
+    compared = run("model-comparison", ["eval_model_comparison.py", "--out", str(output / "model-comparison.json")])
+    if compared is not None:
+        try:
+            if compared.returncode not in (0, 1):
+                raise ValueError(f"comparison exited {compared.returncode}")
+            replayed = json.loads((output / "model-comparison.json").read_text())
+            retained = json.loads((HERE / "evals/jev-1.16-comparison-v1/live-results.json").read_text())
+            drift = comparison_drift(retained, replayed)
+            if drift:
+                report["regression_changes"].append({"step": "model-comparison", "fields": drift})
+            report["model_comparison"] = {"model": replayed["model"], "verdict": replayed["verdict"],
+                                          "differences": failed_criteria(replayed["checks"])}
+        except (OSError, ValueError, KeyError) as error:
+            report["execution_failures"].append({"step": "model-comparison", "error": str(error)})
 
     with tempfile.TemporaryDirectory(prefix="screening-notebook-") as directory:
         workspace = Path(directory) / "repo"

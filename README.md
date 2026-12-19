@@ -17,6 +17,8 @@ It was built by Sam Rogers as his application to TypeSafe's Developer Educator r
 
 The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Jev 1.14.0 calls. Both replay without cache misses. The active `current-v1` acceptance gate keeps unresolved publication and individual authorship open; the original criteria and their failures remain visible as historical diagnostics. Sam’s reviewed replay stays at 0.78 coverage. [Validation and live window-boundary evaluation](VALIDATION.md) describes the checks and their limits.
 
+Jev 1.16 shipped on December 16, 2026. A comparison declared before its first request reran the seen cases on `jev-1.16.0` on December 19: every candidate still routes to review and Sam’s reviewed replay stays at 0.78, but 3 of 80 requirement statuses in the default set changed, so the cookbook stays pinned to `jev-1.14.0`. [The comparison and its results](VALIDATION.md#jev-116-comparison) are in the validation notes.
+
 Run the complete offline suite, including strict notebook execution, after installing `requirements-validation.txt`:
 
 Literal
@@ -63,6 +65,7 @@ The full record, the reviewer's notes and a one-line replay that reproduces the 
 - **2026-11-25.** Decided to apply with a working cookbook. Blind sets 1 to 3 and three declared fixes. First red-team pass: 1 blocker, 7 major, 3 minor.
 - **2026-11-26.** Blind set 4 run once against the red-team fixes. More fixes, labeled as made after seeing set 4.
 - **2026-12-01.** Second red-team pass: 4 major, 2 moderate, 1 minor. Diogo & Hamed interview drops. Worksheet now leads with questions. All 7 findings answered. Reruns on seen cases.
+- **2026-12-19.** Jev 1.16 comparison on seen cases, criteria fixed before the run. 5 of 6 checks pass. The pin stays on 1.14.
 
 ## Who did what
 

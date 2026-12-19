@@ -33,6 +33,17 @@ class ValidationTests(unittest.TestCase):
         after["results"] = {}
         self.assertEqual(validate.regression_changes(before, after), ["one"])
 
+    def test_model_comparison_replay_must_match_the_retained_report(self):
+        retained = {"model": "new", "baseline_model": "old", "criteria_sha256": "abc", "checks": {"M1": True, "M5": False},
+                    "boundary_failures": [], "comparison": {"default": {"outcomes": []}}, "results": {"default": {}},
+                    "mode": "live-fill", "usage": {"requests": 349}}
+        replayed = {**copy.deepcopy(retained), "mode": "replay"}
+        self.assertEqual(validate.comparison_drift(retained, replayed), [])
+        replayed["checks"]["M5"] = True
+        replayed["results"] = {}
+        self.assertEqual(validate.comparison_drift(retained, replayed), ["checks", "results"])
+        self.assertIn("evals/jev-1.16-comparison-v1/live-results.json", validate.historical_hashes())
+
     def test_boundary_fixtures_match_predeclared_hash_and_three_window_geometry(self):
         raw = (boundary.EVAL / "cases.json").read_bytes()
         criteria = json.loads((boundary.EVAL / "criteria.json").read_text())

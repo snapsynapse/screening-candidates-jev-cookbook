@@ -1,0 +1,86 @@
+{
+  "version": "jev-1.16-comparison-v1",
+  "declared_at_utc": "2026-12-19T22:41:17Z",
+  "model": "jev-1.16.0",
+  "baseline_model": "jev-1.14.0",
+  "as_of": "2026-11-25",
+  "basis": "Jev 1.16 was released on 2026-12-16. Its changelog says answers and probabilities can shift between versions and that tuned thresholds should be evaluated on your own test data before migrating. These criteria were declared before any jev-1.16.0 request was sent from this repository.",
+  "scope": "A migration check on cases this cookbook has already seen: the eight default candidates, Sam's reviewed replay and the nine window-boundary cases. It measures whether jev-1.16.0 gives the same routing as jev-1.14.0 under unchanged code, thresholds, weights and inputs. It is not a blind hiring-accuracy evaluation and says nothing about which model is more correct.",
+  "no_changes": "Whatever the result, this evaluation changes no threshold, weight, criterion, saved answer, baseline or pinned model. The cookbook stays on jev-1.14.0. Moving the pin would need its own declared change.",
+  "price_usd_per_million_input_tokens": 0.042,
+  "price_note": "Standard rate, used as the budget ceiling. The models page lists an introductory rate of 0.021 for jev-1.16.0 through 2026-12-31 UTC, so the billed cost of a run before then is half the ledger figure.",
+  "budget": {
+    "requests": 500,
+    "usd": 0.05
+  },
+  "budget_basis": "A full jev-1.14.0 replay of the three sets consumes 339 saved answers and 428,936 input tokens (default 187 and 201,080; Sam 130 and 178,643; window boundary 22 and 49,213). The find step can pick a different passage on another model, which changes later requests, so the request budget allows about 1.5 times that.",
+  "sets": {
+    "default": {
+      "candidates": "candidates.json",
+      "candidates_sha256": "f5bfbbb47dbe6cf206b05213fbedbf81a8900aedd04ac2197b32d983c10aa28f",
+      "baseline_cache": "screening_candidates_cache.json",
+      "baseline": "history/runs/code-review-refresh-20261202/default-replay-results.json",
+      "baseline_sha256": "db344b24959c720bfa1709f1531b786b8eff67b3c131a22a8df79621f33bd288",
+      "cache": "cache-default.json",
+      "acceptance": true
+    },
+    "sam": {
+      "candidates": "sam/candidate.json",
+      "candidates_sha256": "02a432c61da6cf4c90ac670278abe69f904ab4aa41b57832940c91c3c2cc37eb",
+      "source_review": "sam/source-review.json",
+      "source_review_sha256": "1423e22319c0b01e9fe5b2b5e72c9dec867ed0243f04851c317405b0692ac43f",
+      "baseline_cache": "sam/cache.json",
+      "baseline": "history/runs/code-review-refresh-20261202/sam-replay-results.json",
+      "baseline_sha256": "382cb30d075642c027c1bb623d46eeac8c6b912442a18c2a17429bda17a8e8c3",
+      "cache": "cache-sam.json"
+    },
+    "boundary": {
+      "cases": "evals/window-boundary-v1/cases.json",
+      "cases_sha256": "ad0d270b67d761ed5e6ab6f3e1dbb1e6a3c9bfd0ccbe24cf329d1faa5b71bfa0",
+      "expected": "evals/window-boundary-v1/criteria.json",
+      "expected_sha256": "321ab3519e58ec0e807c24607eabacfb4f3ecc36b24f295c9615c4ec0f44ab59",
+      "baseline_cache": "evals/window-boundary-v1/cache.json",
+      "baseline": "evals/window-boundary-v1/live-results.json",
+      "baseline_sha256": "6cad6f6b650dfefebaac50beaefaec4704d4e1776dcae173275c2d78dda42d80",
+      "cache": "cache-boundary.json"
+    }
+  },
+  "posting_sha256": "81d2950f07dd346e93f0f8cb6ceeec905882d6cccb64c606296b23c0d9d2d8a9",
+  "precondition": "Before any jev-1.16.0 answer is read, the current code must replay each set on jev-1.14.0 from its saved cache and reproduce the retained baseline results exactly. If it does not, the run stops and no comparison is reported.",
+  "criteria": [
+    {
+      "id": "M1_executes",
+      "text": "Every candidate in all three sets is screened on jev-1.16.0 without an error and inside the budget. In a live run, every response names jev-1.16.0 as the answering model."
+    },
+    {
+      "id": "M2_current_acceptance",
+      "text": "All six current-v1 acceptance checks (C1 to C6 in acceptance-current-v1.json) pass on the default set."
+    },
+    {
+      "id": "M3_window_boundaries",
+      "text": "All nine window-boundary-v1 cases meet their declared claim status, supported tenure, outcome, window count and tenure-in-passage values."
+    },
+    {
+      "id": "M4_outcomes_unchanged",
+      "text": "Every candidate outcome in the default and Sam sets equals its jev-1.14.0 baseline."
+    },
+    {
+      "id": "M5_requirement_statuses_unchanged",
+      "text": "Every requirement status for every candidate in the default and Sam sets equals its jev-1.14.0 baseline."
+    },
+    {
+      "id": "M6_sam_coverage_unchanged",
+      "text": "Sam's reviewed evidence coverage stays at 0.78 with outcome review."
+    }
+  ],
+  "diagnostics": [
+    "Claim statuses and the rule that set them, per claim.",
+    "The unit the find step chose, per claim, and whether both option orders agreed.",
+    "Absolute change in every model-derived number, grouped by field, split by whether the find step chose the same unit on both models.",
+    "Nouls that moved between the no (at or below 0.3), undecided and yes (at or above 0.7) bands.",
+    "relation_confidence values that crossed AUTO_ACCEPT (0.8) or ATTRIBUTED_ACCEPT (0.7).",
+    "The original A1 to A6 acceptance checks, which are historical diagnostics on both models.",
+    "Requests and input tokens used."
+  ],
+  "verdict_rule": "If M1 to M6 all pass, report that no routing-level difference was found on these seen cases. If any fails, report each difference; the diagnostics say where it came from. Diagnostics never change a verdict."
+}
