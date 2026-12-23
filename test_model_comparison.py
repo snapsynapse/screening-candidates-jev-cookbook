@@ -114,7 +114,8 @@ class ManifestTests(unittest.TestCase):
     def test_declared_inputs_and_baselines_match_their_hashes(self):
         criteria = json.loads((comparison.DEFAULT_EVAL / "criteria.json").read_text())
         self.assertEqual(comparison.input_problems(criteria), [])
-        self.assertEqual((criteria["baseline_model"], criteria["as_of"]), (screen.TYPESAFE_MODEL, screen.AS_OF))
+        self.assertEqual(criteria["baseline_model"], "jev-1.14.0")
+        self.assertEqual(criteria["as_of"], screen.AS_OF)
         self.assertNotEqual(criteria["model"], criteria["baseline_model"])
 
     def test_replay_refuses_to_run_before_any_answer_is_saved_or_onto_an_existing_file(self):

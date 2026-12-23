@@ -219,8 +219,8 @@ def main(argv=None):
         parser.error("--live needs TYPESAFE_API_KEY")
     if not args.live and not any((folder / spec["cache"]).exists() for spec in sets.values()):
         parser.error(f"no saved {model} answers yet; run once with --live")
-    if screen.TYPESAFE_MODEL != baseline_model or screen.AS_OF != criteria["as_of"]:
-        parser.error("pinned model or cutoff differs from the predeclared evaluation")
+    if screen.AS_OF != criteria["as_of"]:
+        parser.error("cutoff differs from the predeclared evaluation")
     changed = input_problems(criteria)
     if changed:
         parser.error("inputs differ from the predeclared manifest: " + ", ".join(changed))

@@ -15,9 +15,9 @@ COOKSAFE_REPLAY=1 python screening_candidates.py
 
 It was built by Sam Rogers as his application to TypeSafe's Developer Educator role, and he's one of the candidates it screens. The page below is how it was built.
 
-The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Jev 1.14.0 calls. Both replay without cache misses. The active `current-v1` acceptance gate keeps unresolved publication and individual authorship open; the original criteria and their failures remain visible as historical diagnostics. Sam’s reviewed replay stays at 0.78 coverage. [Validation and live window-boundary evaluation](VALIDATION.md) describes the checks and their limits.
+The active default and reviewed Sam examples use `jev-1.16.0` with the exact saved answers from the December 19 comparison. They replay without credentials or new requests. The December 2 Jev 1.14 caches and results remain unchanged for historical replay. The active `current-v1` acceptance gate keeps unresolved publication and individual authorship open; the original criteria and their failures remain visible as historical diagnostics. Sam’s reviewed replay stays at 0.78 coverage. [Validation and live window-boundary evaluation](VALIDATION.md) describes the checks and their limits.
 
-Jev 1.16 shipped on December 16, 2026. A comparison declared before its first request reran the seen cases on `jev-1.16.0` on December 19: every candidate still routes to review and Sam’s reviewed replay stays at 0.78, but 3 of 80 requirement statuses in the default set changed, so the cookbook stays pinned to `jev-1.14.0`. [The comparison and its results](VALIDATION.md#jev-116-comparison) are in the validation notes.
+Jev 1.16 shipped on December 16, 2026. A comparison declared before its first request reran the seen cases on December 19: every candidate still routes to review and Sam’s reviewed replay stays at 0.78, but 3 of 80 requirement statuses in the default set changed. The initial decision retained 1.14. The subsequent [1.16 migration](VALIDATION.md#jev-116-migration) activates those saved answers with unchanged thresholds, preserves the original comparison and its failed check, and retains explicit 1.14 replays for the older held-out and red-team fixtures. These are seen-case regressions, not evidence of hiring accuracy.
 
 Run the complete offline suite, including strict notebook execution, after installing `requirements-validation.txt`:
 
@@ -65,11 +65,12 @@ The full record, the reviewer's notes and a one-line replay that reproduces the 
 - **2026-11-25.** Decided to apply with a working cookbook. Blind sets 1 to 3 and three declared fixes. First red-team pass: 1 blocker, 7 major, 3 minor.
 - **2026-11-26.** Blind set 4 run once against the red-team fixes. More fixes, labeled as made after seeing set 4.
 - **2026-12-01.** Second red-team pass: 4 major, 2 moderate, 1 minor. Diogo & Hamed interview drops. Worksheet now leads with questions. All 7 findings answered. Reruns on seen cases.
-- **2026-12-19.** Jev 1.16 comparison on seen cases, criteria fixed before the run. 5 of 6 checks pass. The pin stays on 1.14.
+- **2026-12-19.** Jev 1.16 comparison on seen cases, criteria fixed before the run. 5 of 6 checks pass. The initial decision keeps the pin on 1.14.
+- **2026-12-23.** Separately declared migration activates 1.16 for the default and reviewed Sam examples. Original baselines and explicit 1.14 fixture regressions remain.
 
 ## Who did what
 
-I set the brief, approved each design change and supplied my own evidence. Fable 5.2 and Opus 5.5 helped draft the cookbook. Fresh agents wrote each blind set. GPT 6.1 Sol Codex ran the first red-team pass, and 6.2 Astra Codex ran the second after helping redesign the reviewer worksheet. Every model judgment came from Jev 1.14. About 6,600 Jev requests in total, a whopping $0.37 cost.
+I set the brief, approved each design change and supplied my own evidence. Fable 5.2 and Opus 5.5 helped draft the cookbook. Fresh agents wrote each blind set. GPT 6.1 Sol Codex ran the first red-team pass, and 6.2 Astra Codex ran the second after helping redesign the reviewer worksheet. The original model judgments came from Jev 1.14; the December 19 comparison and active default and reviewed Sam examples use Jev 1.16. About 6,600 Jev requests in total, a whopping $0.37 cost.
 
 ## License
 

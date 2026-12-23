@@ -45,6 +45,9 @@ def historical_hashes():
     files = [HERE / "acceptance.json"]
     for pattern in ("history/**/*", "heldout*/*", "redteam/*", "redteam2/*", "evals/jev-1.16-comparison-v1/*"):
         files.extend(p for p in HERE.glob(pattern) if p.is_file())
+    migration = HERE / "evals/jev-1.16-migration-v1/criteria.json"
+    if migration.exists():
+        files.extend(HERE / name for name in json.loads(migration.read_text())["retained_sha256"])
     return {str(p.relative_to(HERE)): hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
 
 
@@ -106,7 +109,7 @@ def main():
         return done
 
     for name, arguments in [
-        ("unit-tests", ["-m", "unittest", "-v", "test_regressions", "test_validation", "test_model_comparison"]),
+        ("unit-tests", ["-m", "unittest", "-v", "test_regressions", "test_validation", "test_model_comparison", "test_migration"]),
         ("self-test", ["screening_candidates.py", "--self-test"]),
         ("fairness", ["screening_candidates.py", "--fairness-check"]),
         ("source-review", ["check_source_review.py"]),
@@ -129,7 +132,7 @@ def main():
                       HERE / "evals/regression-baseline-v1" / f"{folder}.json", scorer))
     for name, arguments, baseline, scorer in cases:
         target = output / f"{name}-results.json"
-        done = run(name, ["screening_candidates.py", *arguments, "--out", str(target)])
+        done = run(name, ["screening_candidates.py", "--model", "jev-1.14.0", *arguments, "--out", str(target)])
         if done is None:
             continue
         try:
@@ -200,6 +203,44 @@ def main():
                                           "differences": failed_criteria(replayed["checks"])}
         except (OSError, ValueError, KeyError) as error:
             report["execution_failures"].append({"step": "model-comparison", "error": str(error)})
+
+    # Activation is checked separately from the immutable 1.14 baselines.
+    migration = json.loads((HERE / "evals/jev-1.16-migration-v1/criteria.json").read_text())
+    from eval_window_boundaries import assess
+    retained = json.loads((HERE / "evals/jev-1.16-comparison-v1/live-results.json").read_text())
+    report["active_model"] = migration["model"]
+    for name, arguments in (("default", []), ("sam", ["--candidates", "sam/candidate.json",
+                                                      "--source-review", "sam/source-review.json"])):
+        target = output / f"active-{name}.json"
+        done = run(f"active-{name}", ["screening_candidates.py", *arguments, "--out", str(target)])
+        try:
+            if done is None or done.returncode:
+                raise ValueError("active CLI failed")
+            data = json.loads(target.read_text())
+            if data["model"] != migration["model"]:
+                raise ValueError("active CLI selected the wrong model")
+            if data["results"] != retained["results"][name]:
+                report["regression_changes"].append({"step": f"active-{name}", "error": "differs from retained 1.16 comparison"})
+            if name == "default" and current_failures(data):
+                report["current_acceptance_failures"].append({"step": "active-default", "criteria": current_failures(data)})
+            if name == "sam":
+                row = data["results"]["sam_rogers"]
+                if row["coverage"] != 0.78 or row["outcome"] != "review":
+                    report["regression_changes"].append({"step": "active-sam", "error": "review/0.78 changed"})
+        except (OSError, ValueError, KeyError) as error:
+            report["execution_failures"].append({"step": f"active-{name}", "error": str(error)})
+    try:
+        active_boundary = json.loads((output / "model-comparison.json").read_text())["results"]["boundary"]
+        failures = assess(active_boundary, json.loads((HERE / "evals/window-boundary-v1/criteria.json").read_text()))
+        if failures:
+            report["current_acceptance_failures"].append({"step": "active-boundaries", "failures": failures})
+    except (OSError, ValueError, KeyError) as error:
+        report["execution_failures"].append({"step": "active-boundaries", "error": str(error)})
+    changed = [name for name, digest in migration["retained_sha256"].items()
+               if not (HERE / name).is_file() or hashlib.sha256((HERE / name).read_bytes()).hexdigest() != digest]
+    report["migration_retained_files_unchanged"] = not changed
+    if changed:
+        report["regression_changes"].append({"step": "migration-retained-files", "files": changed})
 
     with tempfile.TemporaryDirectory(prefix="screening-notebook-") as directory:
         workspace = Path(directory) / "repo"

@@ -62,7 +62,7 @@ The cache, live usage ledger and successful request-body audit stay beside the f
 
 Three sets are compared: the eight default candidates, Sam's reviewed replay and the nine window-boundary cases. Six declared checks cover execution, `current-v1` acceptance, the window-boundary fields, candidate outcomes, requirement statuses and Sam's coverage. Claim statuses, the passage the find step chose and every model-derived number are reported as diagnostics. Diagnostics never change a check.
 
-The cookbook stays pinned to `jev-1.14.0` whatever the result. This is a migration diagnostic on seen cases. It is not a blind accuracy result and does not say which model is more correct.
+The original comparison committed to keeping the cookbook pinned to `jev-1.14.0` whatever its result. A separately authorized migration is described below. This is a migration diagnostic on seen cases. It is not a blind accuracy result and does not say which model is more correct.
 
 Before it reads any `jev-1.16.0` answer, the runner replays all three sets on `jev-1.14.0` and stops unless the current code reproduces the retained baselines exactly. The `jev-1.16.0` answers have their own caches, ledger and answering-model record in the evaluation folder. The `jev-1.14.0` caches are only read.
 
@@ -114,4 +114,16 @@ Diagnostics, which change no check:
 | Subject Noul mean absolute change | 0.064 | 0.074 | 0.010 |
 | Both find orders agreed, 1.14 then 1.16 | 28 of 30, 30 of 31 | 23 of 25, 24 of 25 | 9 of 9, 9 of 9 |
 
-On these cases `jev-1.16.0` is more often confident enough to clear a bar that was set against `jev-1.14.0`. Routing held, and Sam's reviewed result held, but 23 of the 71 claim statuses across the two candidate sets moved and an off-field candidate gained credit on one requirement. The original A1 to A6 checks give the same passes and failures on both models. The cookbook stays on `jev-1.14.0`. Moving the pin would mean setting the thresholds again against `jev-1.16.0` under a newly declared change, not reusing these.
+On these cases `jev-1.16.0` is more often confident enough to clear a bar that was set against `jev-1.14.0`. Routing held, and Sam's reviewed result held, but 23 of the 71 claim statuses across the two candidate sets moved and an off-field candidate gained credit on one requirement. The original A1 to A6 checks give the same passes and failures on both models. The initial decision kept the cookbook on `jev-1.14.0`. The separately declared migration below evaluates keeping the existing thresholds against these saved answers, with the differences preserved rather than tuned away.
+
+## Jev 1.16 migration
+
+Sam subsequently authorized activation of `jev-1.16.0`. [Migration criteria](evals/jev-1.16-migration-v1/criteria.json) were declared after inspecting the comparison and before changing the pin. This is a seen-case activation and regression check, not a blind accuracy result.
+
+The default and reviewed Sam CLI and notebook examples now use byte-identical copies of the saved 1.16 comparison caches under `caches/jev-1.16.0/`. The archived comparison caches remain separate so future live fills do not alter them. No new model requests are needed. The thresholds, weights, posting, source review and candidate evidence are unchanged. The migration accepts the three disclosed requirement-status differences, including an off-field candidate gaining curriculum credit, without claiming the new findings are more correct. All seen routes remain review; unseen-case behavior remains unassessed.
+
+The complete offline suite now checks the active default and reviewed Sam CLI results against the retained 1.16 comparison, all six current-v1 criteria, all nine 1.16 window-boundary expectations through the comparison replay, and Sam's review outcome at 0.78 coverage. Separately, it runs the historical default, Sam, held-out, source-review and worksheet regressions on explicit 1.14 and checks that the original comparison still reports its M5 difference. The historical window-boundary evaluator uses its declared 1.14 model. Strict notebook execution runs active example cells on 1.16 and historical fixture subprocesses on 1.14. Older held-out and red-team fixtures have not been evaluated on 1.16.
+
+The migration manifest hashes 152 retained data files, including the original caches, source reviews, worksheets, criteria and results. Validation fails if any changes. New CLI outputs name their selected model. An explicit historical cache requires `--model jev-1.14.0`; cache keys include the model and are never relabeled. See [Sam's replay instructions](sam/README.md#replay-it) for both versions.
+
+[Migration validation receipt](evals/jev-1.16-migration-v1/validation-report.json): 34 unit tests passed, all 25 notebook code cells executed, active checks passed, and all 152 retained data files remained unchanged. No new API calls were made.

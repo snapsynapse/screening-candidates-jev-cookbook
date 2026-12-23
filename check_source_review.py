@@ -19,7 +19,7 @@ def main():
     with TemporaryDirectory() as directory:
         temp = Path(directory)
         def run(folder, *args, ok=True):
-            proc = subprocess.run([sys.executable, str(SCRIPT), "--candidates", str(folder / "heldout_candidates.json"),
+            proc = subprocess.run([sys.executable, str(SCRIPT), "--model", "jev-1.14.0", "--candidates", str(folder / "heldout_candidates.json"),
                                    "--cache", str(folder / "regression5_cache.json"), "--out", str(temp / "results.json"), *args],
                                   cwd=HERE, env={**os.environ, "COOKSAFE_REPLAY": "1"}, capture_output=True, text=True)
             assert (proc.returncode == 0) == ok, proc.stderr or proc.stdout[-2000:]
