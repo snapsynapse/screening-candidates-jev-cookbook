@@ -18,7 +18,7 @@ def replay(directory, records, ids, cache):
     inputs.write_text(json.dumps({"candidates": [cases[cid] for cid in ids], "evidence": records["evidence"]}))
     result = directory / "results.json"
     run = subprocess.run(
-        [sys.executable, str(SCRIPT), "--candidates", str(inputs), "--cache", str(cache), "--out", str(result)],
+        [sys.executable, str(SCRIPT), "--model", "jev-1.14.0", "--candidates", str(inputs), "--cache", str(cache), "--out", str(result)],
         env={**os.environ, "COOKSAFE_REPLAY": "1"}, capture_output=True, text=True, check=True,
     )
     text = run.stdout.split("\nfind step:", 1)[0].strip("\n")

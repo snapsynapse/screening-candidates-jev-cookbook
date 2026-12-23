@@ -52,8 +52,9 @@ def main():
     raw = (EVAL / "cases.json").read_bytes()
     if hashlib.sha256(raw).hexdigest() != criteria["cases_sha256"]:
         parser.error("cases differ from the predeclared manifest")
-    if screen.TYPESAFE_MODEL != criteria["model"] or screen.AS_OF != criteria["as_of"]:
-        parser.error("model or cutoff differs from the predeclared evaluation")
+    if screen.AS_OF != criteria["as_of"]:
+        parser.error("cutoff differs from the predeclared evaluation")
+    screen.TYPESAFE_MODEL = criteria["model"]
     cases = json.loads(raw)
     screen.POSTING = cases["posting"]
     screen.REQUIREMENTS = cases["posting"]["requirements"]

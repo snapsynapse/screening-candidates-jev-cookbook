@@ -31,7 +31,7 @@ This replays the supplied completed review of the same candidates. The command w
 
 Literal
 ```bash
-COOKSAFE_REPLAY=1 python screening_candidates.py --candidates heldout4/heldout_candidates.json --cache heldout4/regression5_cache.json --source-review heldout4/source-review.json --out "$(mktemp -d)/results.json"
+COOKSAFE_REPLAY=1 python screening_candidates.py --model jev-1.14.0 --candidates heldout4/heldout_candidates.json --cache heldout4/regression5_cache.json --source-review heldout4/source-review.json --out "$(mktemp -d)/results.json"
 ```
 
 For a tenure finding, list the cited source IDs and exact start/end months for each supported interval. These periods replace machine-supported tenure; an empty list removes all machine tenure credit. The original machine assessment stays in the output for comparison. Use the latest defensible start when only a start year is known. For other requirements, record the finding, its reason and source IDs. A positive publication finding identifies the shareable work and release basis. A writing finding identifies the attributed artifact and rates its quality and candor on the existing 0–3 rubric. A `reviewer_tasks` or `questions` item lists the requirements it addresses in `for` and the action in `question`. One request can resolve several requirements. The program calculates coverage and outcome. The reviewer cannot enter an advance decision into this file.
@@ -40,7 +40,7 @@ The reviewed JSON preserves the original claim judgments and machine assessment 
 
 ## Setup
 
-The default and `sam/` caches were refreshed on December 2, 2026 with 33 live Jev 1.14.0 calls. Both replay without cache misses. `current-v1` is the active acceptance gate: unresolved publication and authorship remain open. The original `A1_strong_advances` and `A5_overclaim_caught` checks still fail and are printed as historical diagnostics, without changing the original criteria or results. Sam’s reviewed replay stays at 0.78 coverage. [Validation](VALIDATION.md) explains the offline suite, strict notebook execution, separate regression baselines and live window-boundary diagnostic. These are regressions on seen cases, not a fresh accuracy study.
+The active default and reviewed Sam examples use Jev 1.16 with saved answers from the December 19 comparison. Original 1.14 caches and baselines remain unchanged. Historical held-out and red-team fixtures explicitly select `--model jev-1.14.0`; they have not been rerun on 1.16. [Migration checks and known differences](VALIDATION.md#jev-116-migration). `current-v1` is the active acceptance gate: unresolved publication and authorship remain open. The original `A1_strong_advances` and `A5_overclaim_caught` checks still fail and are printed as historical diagnostics, without changing the original criteria or results. Sam’s reviewed replay stays at 0.78 coverage. [Validation](VALIDATION.md) explains the offline suite, strict notebook execution, separate regression baselines and live window-boundary diagnostic. These are regressions on seen cases, not a fresh accuracy study.
 
 > [card] [Run in Colab](https://colab.research.google.com/github/snapsynapse/screening-candidates-jev-cookbook/blob/main/screening_candidates.ipynb)
 >
@@ -67,7 +67,7 @@ To run it, from this folder (every path below is relative to it):
 
 ```bash
 python screening_candidates.py                       # the original six and two dev cases
-python screening_candidates.py --candidates heldout4/heldout_candidates.json --cache heldout4/regression5_cache.json
+python screening_candidates.py --model jev-1.14.0 --candidates heldout4/heldout_candidates.json --cache heldout4/regression5_cache.json
 python screening_candidates.py --candidates heldout4/heldout_candidates.json --fairness-check
 python screening_candidates.py --self-test           # 61 code-only checks, no requests
 python screening_candidates.py --posting posting_developer_advocate.json
@@ -75,10 +75,10 @@ python screening_candidates.py --posting posting_developer_advocate.json
 
 A replay can only hand back an answer to the exact request that produced it. Each cached call takes one `Request`, and its cache key is the whole serialized body: the model, the state, and every question with its options in the order Jev reads them. Change one word of a question, one option or the option order, and the key changes. With `COOKSAFE_REPLAY=1` the run then stops with a cache miss instead of returning the old answer. The red team showed the earlier keys didn't do this (F7, below), so every replay this page runs uses answers asked again under these keys.
 
-Numbers below came from `jev-1.14.0` between 2026-11-25 and 2026-11-26 (UTC).
+Historical results below came from `jev-1.14.0`, including the original November runs and later regressions. The active pin is now 1.16; the migration retains the thresholds and discloses the changed findings separately.
 
 ```python
-TYPESAFE_MODEL = "jev-1.14.0"  # the page's model, pinned; an alias such as "jev-latest" moves between releases, and runs live
+TYPESAFE_MODEL = "jev-1.16.0"  # active pin; historical regressions explicitly select jev-1.14.0
 
 YES = 0.7  # a Noul at or above this is a yes
 NO = 0.3  # a Noul at or below this is a no; between the two, a person decides
@@ -494,7 +494,7 @@ All development, the four sets and their regressions took 2,858 requests and 2,3
 
 ## The real candidate
 
-The current worksheet verifies one of the author’s 19 claims and meets one of ten requirements (0.09 weighted coverage). The prior worksheet verified nine. The saved commit counts still appear as provenance hints. The current rule needs substantive authorship evidence before they can verify a contribution. Private work is open for discussion. Below is the replay with the commit-hint lines omitted.
+The historical Jev 1.14 worksheet verifies one of the author’s 19 claims and meets one of ten requirements (0.09 weighted coverage). The active 1.16 unreviewed example meets two requirements (0.17); this historical worksheet remains below for comparison. The prior worksheet verified nine. The saved commit counts still appear as provenance hints. The current rule needs substantive authorship evidence before they can verify a contribution. Private work is open for discussion. Below is the replay with the commit-hint lines omitted.
 
 ```text
 sam_rogers | Reviewer worksheet
@@ -609,4 +609,4 @@ Keep these three design choices when you adapt it:
 
 ## How this was made
 
-Sam Rogers set the brief and supplied his own evidence. Fable 5.2 and Opus 5.5 helped draft the cookbook. GPT 6.1 Sol Codex conducted the first red-team pass. Codex conducted the second pass after helping design the reviewer worksheet. The second pass used 26 new synthetic cases with expectations recorded before execution. The subsequent runs on those same cases are regressions. Jev 1.14 supplied the model judgments.
+Sam Rogers set the brief and supplied his own evidence. Fable 5.2 and Opus 5.5 helped draft the cookbook. GPT 6.1 Sol Codex conducted the first red-team pass. Codex conducted the second pass after helping design the reviewer worksheet. The second pass used 26 new synthetic cases with expectations recorded before execution. The subsequent runs on those same cases are regressions. Jev 1.14 supplied the historical model judgments. The active default and reviewed Sam examples use retained Jev 1.16 comparison answers; the older held-out and red-team fixtures still replay on 1.14.

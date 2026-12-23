@@ -30,7 +30,7 @@ In scope: the recipe, its script and notebook, the invented test candidates, Sam
 
 Out of scope: use as a production hiring tool, any claim of hiring accuracy, legal advice (`notes/legal-check.md` is a reference check for a docs page), and maintenance as a library. Saved pages under `evidence/` belong to their authors.
 
-Model version, decided 2026-12-19: the cookbook stays on `jev-1.14.0`. `evals/jev-1.16-comparison-v1/` compares `jev-1.16.0` on seen cases as a diagnostic and changes no threshold, weight, saved answer or baseline. Moving the pin would need its own declared change and a cache refresh.
+Model version: the December 19 decision retained `jev-1.14.0` after the seen-case diagnostic in `evals/jev-1.16-comparison-v1/`. The subsequent migration authorized by Sam activates `jev-1.16.0` for the default and reviewed Sam examples, using the already saved, model-keyed comparison answers as the refreshed active caches. `evals/jev-1.16-migration-v1/criteria.json` declares this change after seeing the comparison. Thresholds and weights remain unchanged; the three known requirement-status differences remain disclosed. Original 1.14 caches and baselines are preserved, and older held-out and red-team fixtures explicitly replay on 1.14. No claim is made that those fixtures have been evaluated on 1.16. See `VALIDATION.md` for the migration checks and limits.
 
 ## Conformance philosophy
 
@@ -51,5 +51,7 @@ Rows not yet assessed for this repository are unassessed, not excepted. One exce
 - Local paths in retained evidence, decided 2026-12-19. `evidence/ai_incident_law_readme.md` is a copy of a public README as retrieved on 2026-11-24, and that page linked ten files by an absolute local path (`/Users/snap/Git/ai-incident-law/...`). Sixteen retained result files quote the passage. They are kept as retrieved. The text is part of the requests the saved answers belong to, so changing it would break the credential-free replay, the source-review fingerprint and the declared baselines, and would mean rewriting historical run evidence (invariants 5 and 7). The path discloses a local account name and a public repository's folder, and it would remain in this repository's public history either way. A full scan of tracked files on 2026-12-19 found no credential, private address or private system name. Reopen if that text ever needs to be removed: it takes a history rewrite and fresh answers from both models, not an edit.
 
 ## Changelog
+
+- 2026-12-23: Activated Jev 1.16 for default and reviewed Sam examples using retained comparison answers, with declared migration criteria and separate active-model checks. Preserved historical data and explicit 1.14 regressions; thresholds unchanged.
 
 - 2026-12-19: Created from existing documented decisions. Recorded the model-version decision, added the offline validation workflow in `.github/workflows/validate.yml`, and declared the Jev 1.16 comparison. Its first run passed five of six checks and found three changed requirement statuses; the pin did not move. Recorded the retained-evidence path exception after a full leak scan, and shortened five absolute paths in `evals/regression-baseline-v1/manifest.json`.

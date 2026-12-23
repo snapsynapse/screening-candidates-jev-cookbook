@@ -30,7 +30,7 @@ from pathlib import Path
 from cooksafe import JsonCache
 from typesafe_sdk import Box, Choice, Image, Noul, NoulCriteria, Score, TypeSafeClient
 
-TYPESAFE_MODEL = "jev-1.14.0"  # the page's model, pinned; an alias such as "jev-latest" moves between releases, and runs live
+TYPESAFE_MODEL = "jev-1.16.0"  # active pin; historical regressions explicitly select jev-1.14.0
 
 YES = 0.7  # a Noul at or above this is a yes
 NO = 0.3  # a Noul at or below this is a no; between the two, a person decides
@@ -52,25 +52,27 @@ UNIT_CHARS = 600  # longest unit the find step offers as one option
 WINDOW_CHARS = 12000  # longest document one find request reads; longer ones are windowed
 MAX_UNITS = 255  # a Choice takes at most 255 options
 
-PRICE_PER_MILLION_INPUT = 0.042  # USD, jev-1.14.0
+PRICE_PER_MILLION_INPUT = 0.042  # USD, standard-rate ceiling for jev-1.16.0
 BUDGET_REQUESTS = 600
 BUDGET_USD = 1.00
 
 HERE = Path(__file__).parent if "__file__" in globals() else Path.cwd()  # a notebook runs from its folder
 DEFAULT_POSTING = HERE / "posting.json"
 DEFAULT_CANDIDATES = HERE / "candidates.json"
-DEFAULT_CACHE = HERE / "screening_candidates_cache.json"
+DEFAULT_CACHE = HERE / "caches/jev-1.16.0/default.json"
 LEDGER = HERE / "ledger.json"  # live requests only; a replay writes nothing here
 IMAGES_HEADER = {"TypeSafe-Danger-Zone-Images": "true"}
 
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Screen candidates against a posting.")
+    parser.add_argument("--model", choices=("jev-1.16.0", "jev-1.14.0"), default=TYPESAFE_MODEL,
+                        help="active model by default; select 1.14 explicitly for historical caches")
     parser.add_argument("--posting", type=Path, default=DEFAULT_POSTING)
     parser.add_argument("--candidates", type=Path, default=DEFAULT_CANDIDATES)
     parser.add_argument("--prepare-source-review", type=Path, help="write an unfilled reviewer packet and stop; no model requests")
     parser.add_argument("--source-review", type=Path, help="separate reviewer findings for this posting and input")
-    parser.add_argument("--cache", type=Path, help="defaults to a cache named after --candidates")
+    parser.add_argument("--cache", type=Path, help="model-specific saved cache for built-in examples; otherwise named after --candidates")
     parser.add_argument("--out", type=Path, help="where to write the results JSON")
     parser.add_argument("--consistency", action="store_true", help="ask every question a second time")
     parser.add_argument("--box", type=Path, nargs="+", metavar="IMAGE", help="resume image(s), in page order")
@@ -80,11 +82,16 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     args = parser.parse_args(argv)
     if args.cache is None:
         same = args.candidates.resolve() == DEFAULT_CANDIDATES.resolve()
-        args.cache = DEFAULT_CACHE if same else args.candidates.with_name(args.candidates.stem + "_cache.json")
+        reviewed_sam = args.candidates.resolve() == (HERE / "sam/candidate.json").resolve()
+        if args.model == "jev-1.16.0" and (same or reviewed_sam):
+            args.cache = DEFAULT_CACHE if same else HERE / "caches/jev-1.16.0/sam.json"
+        else:
+            args.cache = HERE / "screening_candidates_cache.json" if same else args.candidates.with_name(args.candidates.stem + "_cache.json")
     return args
 
 
 ARGS = parse_args(sys.argv[1:] if __name__ == "__main__" and "__file__" in globals() else [])
+TYPESAFE_MODEL = ARGS.model
 POSTING = json.loads(ARGS.posting.read_text())
 DATA = json.loads(ARGS.candidates.read_text())
 
@@ -1912,7 +1919,7 @@ def main() -> int:
         failed = [cid for cid, result in results.items() if "error" in result]
         for candidate in CANDIDATES:
             print_candidate(results[candidate["id"]], candidate)
-        output = {"posting": POSTING["id"], "candidates": ARGS.candidates.name, "results": results}
+        output = {"model": TYPESAFE_MODEL, "posting": POSTING["id"], "candidates": ARGS.candidates.name, "results": results}
         same, total = find_order_agreement(results)
         print(f"\nfind step: both option orders picked the same unit for {same} of {total} claims")
         output["find_order_agreement"] = {"same": same, "asked": total}

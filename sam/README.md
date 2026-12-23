@@ -3,20 +3,28 @@
 The cookbook screens its author too. This folder holds that screen's full record, so the result quoted on the companion page can be checked rather than trusted.
 
 - `candidate.json`: Sam's 32 claims, each pointing at a saved source in `../evidence/`.
-- `cache.json`: the saved Jev answers for every request this record makes.
+- `cache.json`: the historical Jev 1.14 answers, preserved unchanged. The active Jev 1.16 answers are in `../caches/jev-1.16.0/sam.json`.
 - `source-review.json`: the reviewer's documentary checks: authorship, publication, tenure dates and one finding per requirement, bound to this exact record by fingerprint.
 - `review-notes.md`: the reviewer's notes, requirement by requirement.
-- `worksheet.txt`: the worksheet the command below prints.
+- `worksheet.txt`: the historical Jev 1.14 worksheet, reproduced by the explicit 1.14 command below.
 
 ## Replay it
 
-From the repository root, with no API key:
+From the repository root, with no API key, replay the active Jev 1.16 example:
 
+Literal
 ```bash
-COOKSAFE_REPLAY=1 python screening_candidates.py --candidates sam/candidate.json --cache sam/cache.json --source-review sam/source-review.json
+COOKSAFE_REPLAY=1 python screening_candidates.py --candidates sam/candidate.json --source-review sam/source-review.json --out "$(mktemp -d)/sam.json"
 ```
 
-Expected: `Reviewed outcome: review` and `weight met 0.78, ask 0.22, not shown 0.00`. That is 8 of 10 requirements met. The open must-have is more than three years of code-facing work, with 9 months evidenced from dated public sources.
+To reproduce the historical Jev 1.14 worksheet instead:
+
+Literal
+```bash
+COOKSAFE_REPLAY=1 python screening_candidates.py --model jev-1.14.0 --candidates sam/candidate.json --cache sam/cache.json --source-review sam/source-review.json --out "$(mktemp -d)/sam.json"
+```
+
+Both versions report `Reviewed outcome: review` and `weight met 0.78, ask 0.22, not shown 0.00`. That is 8 of 10 requirements met. The open must-have is more than three years of code-facing work, with 9 months evidenced from dated public sources.
 
 ## What the replay proves, and what it does not
 

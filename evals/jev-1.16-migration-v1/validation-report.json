@@ -1,0 +1,154 @@
+{
+  "execution_failures": [],
+  "regression_changes": [],
+  "current_acceptance_failures": [],
+  "historical_criteria_failures": {
+    "default": [
+      "A1_strong_advances",
+      "A5_overclaim_caught"
+    ],
+    "heldout": [
+      "H3_qualified_advance",
+      "H4_outcome_agreement",
+      "H5_years_boundary",
+      "H6_requirement_agreement"
+    ],
+    "heldout2": [
+      "S2_qualified_advance",
+      "S5_writing_quality_separates",
+      "S6_outcome_agreement",
+      "S7_requirement_agreement"
+    ],
+    "heldout3": [
+      "T2_qualified_advance",
+      "T4_instruction_caught_and_only_it",
+      "T6_outcome_agreement",
+      "T7_requirement_agreement"
+    ],
+    "heldout4": [
+      "U4_qualified_advance",
+      "U6_dates_validated",
+      "U9_outcome_agreement",
+      "U10_requirement_agreement"
+    ]
+  },
+  "steps": [
+    {
+      "step": "unit-tests",
+      "exit_status": 0
+    },
+    {
+      "step": "self-test",
+      "exit_status": 0
+    },
+    {
+      "step": "fairness",
+      "exit_status": 0
+    },
+    {
+      "step": "source-review",
+      "exit_status": 0
+    },
+    {
+      "step": "worksheets",
+      "exit_status": 0
+    },
+    {
+      "step": "default",
+      "exit_status": 0
+    },
+    {
+      "step": "sam",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout2",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout2-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout3",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout3-score",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout4",
+      "exit_status": 0
+    },
+    {
+      "step": "heldout4-score",
+      "exit_status": 0
+    },
+    {
+      "step": "redteam",
+      "exit_status": 0
+    },
+    {
+      "step": "window-boundaries",
+      "exit_status": 0
+    },
+    {
+      "step": "model-comparison",
+      "exit_status": 1
+    },
+    {
+      "step": "active-default",
+      "exit_status": 0
+    },
+    {
+      "step": "active-sam",
+      "exit_status": 0
+    }
+  ],
+  "model_comparison": {
+    "model": "jev-1.16.0",
+    "verdict": "differences found: M5_requirement_statuses_unchanged",
+    "differences": [
+      "M5_requirement_statuses_unchanged"
+    ]
+  },
+  "active_model": "jev-1.16.0",
+  "migration_retained_files_unchanged": true,
+  "notebook": {
+    "code_cells": 25,
+    "executed_cells": 25,
+    "errors": [],
+    "passed": true
+  },
+  "historical_files_unchanged": true,
+  "passed": true,
+  "migration_validation": {
+    "unit_tests_passed": 34,
+    "new_api_requests": 0,
+    "basis": "Credential-free replay. Active CLI results match the retained 1.16 comparison; historical baseline files and the failed M5 comparison check are preserved.",
+    "validated_sha256": {
+      "screening_candidates.py": "42565b06ce4a3f439dd0ec4f6c09abd0a88234263b53972ed0293d552a2892d2",
+      "screening_candidates.ipynb": "9a9ed3418ef0e16f39b837dcdfd82acbc1f9c3a38dcb735dab15e5fa51aaba22",
+      "validate.py": "89e934dae25da204aba0f2b979afa03d32dfedab23607d4d561d15892fd3bbf7",
+      "eval_model_comparison.py": "49597db1732672fa7b75fb97b5d75882cb0a1b4de30c8e98cccb68ba82f437b9",
+      "eval_window_boundaries.py": "891bb12ec72c2db0bbf24de1f46eb9ba4db08123057b4fa3de1e0d90eeb94fe0",
+      "check_source_review.py": "c947858b9707d73afcd85543b0731bd85ddc44b4aee18eb2df6d4c07d5ede95a",
+      "check_worksheet_pair.py": "72c688143706d2504e71db10592a089b70f3248b2d6d9242d494073d04ec0420",
+      "test_regressions.py": "10368e8e4d8bd6213a2aa8dccaba3e6dcc8d03da48dd9752e170672a89db6ea2",
+      "test_validation.py": "afbb4af01cab652febf3905eabb53b9ad877d955e17f6ca031b2e0d51b365b27",
+      "test_model_comparison.py": "a6c721b32d65f8808d08f1e1f8060f89ab27ad213657d5c9bfe7b64123108228",
+      "test_migration.py": "9c1e34d7e0159e2cb22d0919020ecbcfd2079bb48d4f6e6595199b1b9085efdb",
+      "caches/jev-1.16.0/default.json": "359e31d58a310d3243cb911739f9ebabe4b050c4ff844b91cb8356645415186e",
+      "caches/jev-1.16.0/sam.json": "44ddf6588c5cc4c1e32c544bf4632d9415b88af6c8483d6759ad8c17e85935dd"
+    }
+  }
+}
