@@ -25,3 +25,11 @@ Expected: `Reviewed outcome: review` and `weight met 0.78, ask 0.22, not shown 0
 - Every requirement marked met rests on public sources. The two LinkedIn recommendations and the testimonial in `../evidence/` were added later and changed no requirement's status.
 
 Sam's public evidence ledger, which these claims will cite, is https://github.com/snapsynapse/resume/blob/main/EVIDENCE.md.
+
+## Clarification for a future tenure review
+
+The saved follow-up in `source-review.json` lists employment records as possible ways to settle the tenure gap. Employment dates and code-facing duties need separate support. A W-2, employment verification or offer or separation letter can establish employment or dates to the extent its contents support them; it does not by itself establish coding responsibilities throughout that period. A title alone is not enough. Dated project records, role descriptions or a reference describing the work and when it happened can connect those duties to a supported interval. Multiple records can be used together.
+
+For a future review, count only supported code-facing intervals, union overlapping months, and apply the posting's requirement of more than three years strictly: at least 37 months. The saved review credits 9 months, so at least 28 additional nonoverlapping months are needed. Private or confidential work can be assessed through an authorized private review without publishing the underlying records here; record the review basis and its limits.
+
+This clarification changes no finding. The saved review, worksheet, evidence, caches and 0.78 baseline remain unchanged. Any new evidence needs a fresh source review bound to the updated packet, with its result recorded separately from the historical baseline.
