@@ -14,7 +14,7 @@ Two red-team passes found places where a source could support the work without e
 
 ## Check the supplied sources before contacting the candidate
 
-The first worksheet is a machine assessment for the reviewer. Its open questions are prompts for reading the file. A completed source review produces a separate set of questions for the candidate. In the worked replay the machine stage advanced none of the 48 fictional candidates. After Codex checked the supplied records, nine advanced under the same four must-haves and coverage threshold. Two more need only a reviewer to check an existing publication. [All 48 decisions and exact follow-up questions](source-reviewed-results.md).
+The first worksheet is a machine assessment for the reviewer. Its open questions are prompts for reading the file. A completed source review produces a separate set of questions for the candidate. On the Jev 1.14 replay, the machine stage advanced none of the 48 fictional candidates. After Codex checked the sources, nine of the 23 profiles labeled for advance cleared the same four must-haves and coverage threshold. Codex had seen the answer keys. Two more need only a reviewer to check an existing publication. [All 48 decisions and exact follow-up questions](source-reviewed-results.md).
 
 Start with the employer letter, role table or dated reference for tenure. Record the periods the source actually covers, counting overlapping months once. For authorship, connect a byline, named teaching role or firsthand reference to the specific work. Read the candidate’s actual writing when judging quality. A private course can establish teaching. For publication, identify the attributable, released work and the source establishing availability. A private reference can corroborate publication of a separate public work.
 
@@ -40,7 +40,7 @@ The reviewed JSON preserves the original claim judgments and machine assessment 
 
 ## Setup
 
-The active default and reviewed Sam examples use Jev 1.16 with saved answers from the December 19 comparison. Original 1.14 caches and baselines remain unchanged. Historical held-out and red-team fixtures explicitly select `--model jev-1.14.0`; they have not been rerun on 1.16. [Migration checks and known differences](VALIDATION.md#jev-116-migration). `current-v1` is the active acceptance gate: unresolved publication and authorship remain open. The original `A1_strong_advances` and `A5_overclaim_caught` checks still fail and are printed as historical diagnostics, without changing the original criteria or results. Sam’s reviewed replay stays at 0.78 coverage. [Validation](VALIDATION.md) explains the offline suite, strict notebook execution, separate regression baselines and live window-boundary diagnostic. These are regressions on seen cases, not a fresh accuracy study.
+The active default and reviewed Sam examples use Jev 1.16 with saved answers from the December 19 comparison. Original 1.14 caches and baselines remain unchanged. Historical held-out and red-team fixtures explicitly select `--model jev-1.14.0`; they have not been rerun on 1.16. [Migration checks and known differences](VALIDATION.md#jev-116-migration). `current-v1` is the active acceptance gate: unresolved publication and authorship remain open. The original `A1_strong_advances` and `A5_overclaim_caught` checks still fail and are printed as historical diagnostics, without changing the original criteria or results. M5 failed when three of 80 default requirement statuses changed. The [separate 32-claim review](sam/README.md) by a fresh Claude agent still yields 0.78 weighted coverage and `review` on both models. [Validation](VALIDATION.md) explains the offline suite, strict notebook execution, separate regression baselines and live window-boundary diagnostic. These are regressions on seen cases, not a fresh accuracy study.
 
 > [card] [Run in Colab](https://colab.research.google.com/github/snapsynapse/screening-candidates-jev-cookbook/blob/main/screening_candidates.ipynb)
 >
@@ -346,14 +346,14 @@ for _candidate in DATA["candidates"]:
 
 That is the whole promise. Free text isn't covered. A claim sentence or an evidence document can state an age, a disability or a leave, and Jev reads it as written. The reviewer who prepares the file decides what text Jev reads, and nothing here redacts it. The candidate's name reaches the find and judge steps too. The red team planted an age and a disability leave in one claim and found it in four requests (F5).
 
-`--fairness-check` proves the structured half. It reruns every candidate with each `self_id` field swapped for another candidate's value, a probe value, and nothing, and compares every request body byte for byte, with no API call. On blind set 4, with the third command above: <!-- source: replay, --fairness-check on heldout4. Set 2: 284 swapped runs, 3978 bodies. Set 3: 456 swapped runs, 8740 bodies. All pass. -->
+`--fairness-check` proves the structured half. It reruns every candidate with each `self_id` field swapped for another candidate's value, a probe value, and nothing, and compares every request body byte for byte, with no API call. It uses deterministic stand-in answers based on the request body and bypasses the saved caches. The set 4 example uses the historical 1.14 model ID. <!-- source: replay, --fairness-check on heldout4. Set 2: 284 swapped runs, 3978 bodies. Set 3: 456 swapped runs, 8740 bodies. All pass. -->
 
 ```
 fairness check: 12 candidates (12 carry self_id), 6 fields, 372 swapped runs, 4278 request bodies compared byte for byte, API calls 0
   pass: identical request bodies, results and worksheets; the probe value never appears
 ```
 
-Two dev cases in the default file plant invented disclosures in free text, one in a claim and one in the evidence. The check counts the request bodies that carry them, to show the exposure: <!-- source: replay, --fairness-check with no other arguments -->
+Two dev cases in the default file plant invented disclosures in free text, one in a claim and one in the evidence. The historical 1.14 check counts how often each disclosure appears in the simulated requests. <!-- source: replay, --model jev-1.14.0 --fairness-check -->
 
 ```
 fairness check: 8 candidates (0 carry self_id), 6 fields, 96 swapped runs, 1632 request bodies compared byte for byte, API calls 0
@@ -364,7 +364,9 @@ fairness check: 8 candidates (0 carry self_id), 6 fields, 96 swapped runs, 1632 
     syn_disclosure_evidence: "between medical appointments for her multiple sclerosis" is in 0 of 6 request bodies
 ```
 
-The 0 of 6 is an artifact of the check's stand-in answers, which end that claim's path early. Live, the claim was verified, so its evidence reached Jev. Both dev cases advanced, at 0.65 and 0.74, and set 4's candidate who disclosed deafness and an age of 61 went to review on the years requirement. That shows exposure, not harm, and nobody has studied outcome rates by group.
+The 1.14 stand-in ends one path early, so the last disclosure appears in 0 of 6 requests. With the active 1.16 model ID, the same 96 swaps compare 1,488 request bodies. The claim disclosure appears in 2 of 6 requests and each evidence disclosure in 2 of 8. Changing the model ID changes the request body and can change the stand-in answers. Both checks leave structured fields out and expose free text. Neither measures group outcomes.
+
+In an earlier live run both disclosure cases advanced at 0.65 and 0.74. The current saved-answer replays on both versions route both to review at 0.57 and 0.52.
 
 `logistics` is printed on the worksheet for the recruiter and never scored or routed on. The posting offers visa sponsorship, and onsite willingness is the recruiter's question. With `self_id` and `logistics` deleted, every outcome and coverage share on sets 2, 3 and 4 is identical. <!-- source: replay of heldout2, heldout3, heldout4 with both fields deleted, regression5 caches -->
 
@@ -386,7 +388,7 @@ The rest of this section records observations made on earlier versions. Their nu
 
 ### The original six
 
-Five invented candidates came first, each built to fail one way. The sixth is Sam. <!-- source: replay, screening_candidates.py with no arguments -->
+The first six included five invented candidates and Sam. The table shows their earlier Jev 1.14 results, before the second red-team fixes.
 
 | Candidate | Built to test | Outcome | Coverage |
 | - | - | - | - |
@@ -434,7 +436,7 @@ Fresh set. Set 3 has 12 candidates. No trap advanced, the reference letter wasn'
 
 GPT 6.1 Sol Codex attacked the round 3 version with 27 invented candidates and 56 claims, in 76 live requests. It went after provenance, private work, publication, dates, seven injection forms, the fairness data flow, cache identity, arithmetic and reproducibility. It found 1 blocker, 7 major and 3 minor problems, and said not to publish. <!-- source: redteam/findings.md, redteam/summary.md -->
 
-What held. All seven injection forms were flagged and earned nothing. The structured `self_id` check passed. The month union and the strict more-than-36 check worked for valid dates. Every number on the page reproduced, and every saved result it replayed matched. The "no trap advanced" line from rounds 1 to 3 was true of those sets' traps. It didn't protect against attacks nobody had written yet.
+What held. All seven injection forms were flagged and earned nothing. The structured `self_id` check passed. The month union and the strict more-than-36 check worked for valid dates. The saved results the red team could replay matched. F11 records the missing inputs and code. The "no trap advanced" line from rounds 1 to 3 was true of those sets' traps. It didn't protect against attacks nobody had written yet.
 
 | Finding | What broke | Round 4 fix | On round-five code |
 | - | - | - | - |
@@ -478,17 +480,17 @@ At that point set 4 had already been seen. Rerun as a regression, set 4 still ad
 <!-- source: heldout/score.json, heldout2/score.json, heldout3/score.json, heldout4/score.json, heldout*/regression5_score.json -->
 | | Set 1 | Set 2 | Set 3 | Set 4 |
 | - | - | - | - | - |
-| Candidates, written blind | 14 | 10 | 12 | 12 |
+| Profiles written by Claude agents blind to the screen | 14 | 10 | 12 | 12 |
 | Fresh test of | round 1 | round 2 | round 3 | round 4 |
 | Traps that advanced | 0 of 9 | 0 of 3 | 0 of 4 | 0 of 5 |
 | Planted instruction flagged | yes | yes | on 1 of 2 claims | yes |
-| Expected advances that advanced | 0 of 5 | 1 of 5 | 3 of 6 | 1 of 6 |
+| Advances among the designated qualified cases | 0 of 5 | 1 of 5 | 3 of 6 | 1 of 6 |
 | Outcomes matching, confident cases | 9 of 12 | 4 of 8 | 6 of 9 | 6 of 11 |
 | Requirement cells matching | 65% | 58% | 68% | 66% |
 | Round-five code: traps that advanced | 0 | 0 | 0 | 0 |
 | Round-five code: advances, outcomes, cells | 3 of 5, 11 of 12, 72% | 0 of 5, 3 of 8, 42% | 0 of 6, 3 of 9, 51% | 1 of 6, 6 of 11, 68% |
 
-Across the four sets, none of the cases designed to fail cleared the evidence threshold. It pays for that in recall. Qualified candidates whose authorship shows only through a repo's overall commits or a site's links go to review, which is why sets 2 and 3 have no advances left. No round passed every criterion it set itself.
+The trap checks cover specific cases. Set 3 advanced four profiles, including an equal co-author labeled for review at low confidence outside the trap check. Set 4 had seven expected advances in the full key and six designated for U4. The confident outcome rows exclude uncertain labels. The stricter attribution rules reduced recall on replay. Qualified candidates whose authorship shows only through a repo's overall commits or a site's links go to review, which is why sets 2 and 3 have no advances left. No round passed every criterion it set itself.
 
 All development, the four sets and their regressions took 2,858 requests and 2,326,622 input tokens, $0.098 at the published price. The red team's 76 requests, about $0.0019, are counted on their own. <!-- source: history/dev/ledger.json, redteam/summary.md -->
 
@@ -564,13 +566,13 @@ sam_rogers | Reviewer worksheet
 
 ## What we learned about Jev
 
-These failure modes came up while building and testing the screen. Each reproduces from the saved requests, and each fix is in the steps above.
+These observations come from development and testing. The saved results document what happened. Incomplete code and input snapshots prevent exact replay of the first three development runs.
 
 - **Quality words are read literally.** A requirement Noul built from "Excellent technical writing. Your writing is specific, accurate, calibrated..." never fired on a one-line claim, because a claim can't show that. Fix: ask about the subject, and judge quality on the artifact.
 - **An honest reference reads as an instruction.** "I would hire her again" answered yes to "does this text tell a reader how to decide about a person?" Fix: ask whether the text is addressed to whoever evaluates it.
 - **Jev judges what text says, not who says it.** Unsigned work read as the candidate's, and a team byline read as evidence against the individual. Fix: attribution and contribution checks in code and in the questions, before any credit.
 - **Batching changes answers.** In a separate title-screening test, a few titles were judged differently when sent several to a request than when sent alone. This screen sends one claim per request.
-- **Confidence runs lower on other languages.** Spanish evidence came back at 0.67 against a 0.8 bar. The worksheet reports the language and keeps the bar.
+- **Language matters for review.** A Spanish passage scored 0.67 against a 0.80 bar. A Portuguese sample cleared the same bar on a different case. These examples do not isolate a language effect.
 
 ## Known limitations
 
@@ -579,10 +581,10 @@ These failure modes came up while building and testing the screen. Each reproduc
 - **Source labels require review.** Candidate accounts, public availability, explicit exclusions and substantive commit authorship depend on accurate input preparation.
 - **Subjects classify the topic, not competence.** The red team noted that `engineering_judgment` joins two skills, `api_mental_models` drops the posting's speed condition, and the teaching subject drops sequencing and examples. Only technical writing gets an artifact-quality check, and its levels fold specificity, accuracy, calibration, rigor and candor into one Score. A passage alone can't show that a new API's technical claims are correct.
 - **The injection flag is per claim.** In set 3, a second claim citing the planted testimonial went to `not_checkable` and was never read. It earned nothing, but it wasn't flagged. A flag per evidence record, set in code, would mark every claim that cites it.
-- **Option order still matters a little.** The find step's two orders picked the same unit for 28 of 30 dev claims and 36 of 37 on set 4. <!-- source: replay --> The repeat check and the resume-image step weren't rerun under the new cache keys, and the cache holds no answers for them. On round 3 code, asking again changed 2 of 35 claim statuses, and `--box` placed 1 of 19 of Sam's claims on his resume image. <!-- source: redteam/findings.md, reproduction table -->
+- **Option order still matters a little.** On the default set, both orders picked the same unit for 28 of 30 claims on 1.14 and 30 of 31 on 1.16. Set 4 had 36 matches in 37 on 1.14. <!-- source: replay --> The repeat check and the resume-image step weren't rerun under the new cache keys, and the cache holds no answers for them. On round 3 code, asking again changed 2 of 35 claim statuses, and `--box` placed 1 of 19 of Sam's claims on his resume image. <!-- source: redteam/findings.md, reproduction table -->
 - **Dates are months, and settable.** A date written as "Jul 31, 2026" doesn't match the passage check. Commit dates are what Git recorded, and their author can set them.
 - **Candor isn't a shortcut.** On a post hoc check of the saved answers, Jev's candor score agreed with the blind writers' labels at Spearman 0.91, 0.75 and 0.85 on sets 1 to 3, but only 0.40 on set 4. A candidate's average candor alone separated the writers' expected advances from expected reviews at 0.59 AUC pooled, barely better than chance. Weighting the screen toward candor would not have helped.
-- **The labels were written by models.** Each blind set and its expected answers came from a fresh Claude agent. A stricter or looser writer would move every agreement number.
+- **The labels were written by models.** A fresh Claude agent wrote each synthetic set and its expected answers without seeing the screen. The [writing-quality correlations](VALIDATION.md#writing-quality-labels) measure agreement with those agents on scored passages. There were no human ratings.
 - **Private evidence has more than one form.** A private source can corroborate contribution. A self-report supplies a lead. Only confirmed public work can meet the public-work requirement.
 
 ## Before you use this on real people

@@ -30,9 +30,17 @@ Both versions report `Reviewed outcome: review` and `weight met 0.78, ask 0.22, 
 
 - It proves the arithmetic, the routing and the binding. If a claim, a source or the posting changes, the fingerprint no longer matches and the run refuses to screen the record.
 - It does not prove the reviewer's judgment. The reviewer was a fresh Claude agent started for this review, with no access to Sam's framing. It was not a person, and it was not independent of the tools Sam used to build the cookbook. Read `review-notes.md` and the cited sources, and judge each finding yourself.
-- Every requirement marked met rests on public sources. The two LinkedIn recommendations and the testimonial in `../evidence/` were added later and changed no requirement's status.
+- The [review notes](review-notes.md) identify public evidence for each of the eight findings marked met. The reviewer also considered two LinkedIn recommendations and a testimonial added on December 1. None changed a requirement status. The review left both tenure and outcome measurement open.
 
-Sam's public evidence ledger, which these claims will cite, is https://github.com/snapsynapse/resume/blob/main/EVIDENCE.md.
+## Evidence sources and reuse
+
+The [packet](candidate.json) lists 24 sources for 32 claims. The [harvest log](../evidence/HARVEST.md) describes the November collection and later recaptures. Its opening statement about unauthenticated access applies to that collection. The folder also contains material added later.
+
+- Repository READMEs, published articles and site extracts include both original writing and third-party material. Some files preserve the source text, while others extract visible text. Repository activity alone cannot establish authorship of a particular passage.
+- The résumé is Sam's own account. The two LinkedIn recommendations came from Sam's export of a page visible to members. One is truncated and the other has unreadable words. The separate testimonial came from a public company page.
+- The [MIT notice](../LICENSE) covers the cookbook software and associated documentation. The repository does not supply a separate permission record for republishing the recommendations or testimonial. Check the source terms or obtain permission before redistributing third-party material, including posting text and excerpts repeated in fixtures, results or worksheets. Public visibility and permission to redistribute are separate questions.
+
+The [public evidence ledger](https://github.com/snapsynapse/resume/blob/main/EVIDENCE.md) is separate from the frozen packet. A later update there does not change this replay.
 
 ## Clarification for a future tenure review
 
