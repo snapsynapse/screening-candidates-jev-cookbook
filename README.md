@@ -1,6 +1,6 @@
 # Screening candidates against a job posting
 
-[![Project Status: Concept – Minimal or no implementation has been done yet, or the repository is only intended to be a limited example, demo, or proof-of-concept.](https://www.repostatus.org/badges/latest/concept.svg)](https://www.repostatus.org/#concept)
+[![Project Status: Concept – Minimal or no implementation has been done yet, or the repository is only intended to be a limited example, demo, or proof-of-concept.](https://repostatus.org/badges/latest/concept.svg)](https://repostatus.org/#concept)
 
 A Jev cookbook. It checks each claim a candidate makes against evidence, maps it to a posting's requirements, and hands a reviewer a worksheet. Jev answers narrow questions. Code does attribution, dates, weights and routing. Nothing in it rejects anyone.
 
@@ -15,9 +15,9 @@ COOKSAFE_REPLAY=1 python screening_candidates.py
 
 It was built by Sam Rogers as his application to TypeSafe's Developer Educator role, and he's one of the candidates it screens. The page below is how it was built.
 
-The active default and reviewed Sam examples use `jev-1.16.0` with the exact saved answers from the December 19 comparison. They replay without credentials or new requests. The December 2 Jev 1.14 caches and results remain unchanged for historical replay. The active `current-v1` acceptance gate keeps unresolved publication and individual authorship open; the original criteria and their failures remain visible as historical diagnostics. Sam’s reviewed replay stays at 0.78 coverage. [Validation and live window-boundary evaluation](VALIDATION.md) describes the checks and their limits.
+The default and reviewed Sam examples replay saved `jev-1.16.0` answers. The four held-out sets and red-team fixtures still replay on `jev-1.14.0`. The original caches, baselines and failed checks remain available. The active `current-v1` gate keeps unresolved publication and individual authorship open.
 
-Jev 1.16 shipped on December 16, 2026. A comparison declared before its first request reran the seen cases on December 19: every candidate still routes to review and Sam’s reviewed replay stays at 0.78, but 3 of 80 requirement statuses in the default set changed. The initial decision retained 1.14. The subsequent [1.16 migration](VALIDATION.md#jev-116-migration) activates those saved answers with unchanged thresholds, preserves the original comparison and its failed check, and retains explicit 1.14 replays for the older held-out and red-team fixtures. These are seen-case regressions, not evidence of hiring accuracy.
+The [December 19 comparison](VALIDATION.md#jev-116-comparison) passed five of six checks on previously seen cases. **M5 failed.** Three of 80 requirement statuses changed across eight default profiles. A croissant tutorial gained curriculum credit when its score rose from 0.54 to 0.77. All eight profiles still went to review. The [December 23 migration](VALIDATION.md#jev-116-migration) adopted those saved answers without changing thresholds or weights. Sam's reviewed result stayed at 78% evidence coverage. These checks measure changes in the screen. They can't tell us who would succeed in the job.
 
 Run the complete offline suite, including strict notebook execution, after installing `requirements-validation.txt`:
 
@@ -34,25 +34,25 @@ python validate.py
 
 **Models inform the if-statements, code decides.** Diogo's advice for judging fit was to break "how good a fit is this?" into atomic questions and let code combine them. That's the cookbook's design. Jev answers one narrow question about one claim and one passage. Code does attribution, dates, weights and routing. Nothing rejects anyone. Each candidate gets a worksheet that opens with one question per open requirement, and a person decides. The recipe: [screening_candidates.md](screening_candidates.md).
 
-**The reliability failures, since Diogo asked Hamed for his.** Each is reproducible from the saved requests.
+**The reliability failures, since Diogo asked Hamed for his.** These examples come from the original Jev 1.14 runs. Some early runs lack the matching code or inputs for an exact replay.
 
 - Quality words get read literally. A requirement built from "excellent technical writing" never fired on a one-line claim. Fix: ask about the subject, judge quality on the artifact.
 - An honest reference letter ("I'd hire her again") read as an instruction to the screener. Fix: ask whether text is addressed to the screener.
 - Jev judges what text says, _not who says it_. Unsigned work read as the candidate's, and quoted instructions read literally.
 - Batching several job titles into one request changed some answers.
-- Non-English evidence came back with lower confidence than the same work in English.
+- One Spanish passage fell below the threshold. A Portuguese sample in the next set cleared it. We didn't run a matched language comparison in those two cases.
 
 **Who rises to the top.** Diogo called it tragic that screening on what a resume shows lifts fancier backgrounds. Both red-team passes found versions of that in our own screen, and the clearest is collective credit. When a source credited a team, the first version read the team byline as evidence against the individual and dropped them from the teaching question. Now the reviewer sees the candidate's contribution claim next to a question about their role. Work behind a firewall still can't be verified automatically. It shows as evidence coverage, not ability, with the open question beside it.
 
-**Taste.** One partial answer to Hamed's question: quality read from the artifact itself tracked blind human labels at Spearman 0.71 to 0.83 across three sets. The same judgment read from a claim sentence failed.
+**Taste.** A one-line claim couldn't show excellent writing. When Jev scored the work itself, how closely did it agree with the writers of our test cases? Fresh Claude agents wrote the fictional cases and their expected answers without seeing the screen. On the round-five Jev 1.14 replay, Spearman correlations with those agents' writing-quality labels ranged from 0.71 to 0.83 across sets 2 to 4. That's a [descriptive comparison](VALIDATION.md#writing-quality-labels). We didn't collect human ratings.
 
 ## What two red-team passes changed
 
 The first pass found that a tutorial with no byline could earn credit, along with dates nobody checked and confidential work counted as published. The second pass, on 26 new synthetic profiles, found subtler versions: team credit, dates elsewhere on the page, year-only endpoints, unknown publication status. Every finding has a recorded fix or answer, and each rerun on cases already seen is labeled a regression.
 
-The screen now advances no one automatically on any test set. Everyone gets a worksheet. In a replay of the 48 earlier blind candidates with a reviewer's documentary checks added, nine advanced, all among those the test writers expected to advance. Those checks were made after seeing the expected answers, so that's a measure of the worksheet, not a fresh test.
+On the [Jev 1.14 replay of 48 fictional candidates](source-reviewed-results.md), the machine alone advanced no one. After Codex checked the sources, nine advanced. All nine were among the 23 the writers expected to advance. Everyone else stayed in review. Codex had already seen the answer keys, so this shows how the worksheet works on familiar cases.
 
-**My own result.** An independent reviewer, a fresh agent with no access to my own framing, checked my sources against the posting. I met 8 of 10 requirements and 78 percent of the weighted coverage. The one must-have still open is proof of 3+ years of code-facing work. I have 7+ and am now better documenting this evidence. The worksheet turns it into a question for me, with dates and a reference, not a no.
+**My own result.** A fresh Claude agent checked my sources without seeing my framing. It had access to the existing review. With those checks, I met 8 of 10 requirements for **78% weighted evidence coverage** on both versions. My result is still `review`. The posting requires more than three years of code-facing work. The saved review supports 9 of the 37 months needed. The other open question is how I measured the effect of my work.
 
 The full record, the reviewer's notes and a one-line replay that reproduces the 78 percent with no API key are in [sam/](sam/).
 
@@ -70,8 +70,8 @@ The full record, the reviewer's notes and a one-line replay that reproduces the 
 
 ## Who did what
 
-I set the brief, approved each design change and supplied my own evidence. Fable 5.2 and Opus 5.5 helped draft the cookbook. Fresh agents wrote each blind set. GPT 6.1 Sol Codex ran the first red-team pass, and 6.2 Astra Codex ran the second after helping redesign the reviewer worksheet. The original model judgments came from Jev 1.14; the December 19 comparison and active default and reviewed Sam examples use Jev 1.16. About 6,600 Jev requests in total, a whopping $0.37 cost.
+I set the brief, approved each design change and supplied my own evidence. Fable 5.2 and Opus 5.5 helped draft the cookbook. Fresh Claude agents wrote each blind set and its labels. GPT 6.1 Sol Codex ran the first red-team pass, and 6.2 Astra Codex ran the second after helping redesign the reviewer worksheet. The original screening runs used Jev 1.14. The [December 19 comparison](VALIDATION.md#first-run-december-19-2026) used 349 Jev 1.16 requests at an estimated $0.018437. The migration reused those answers.
 
 ## License
 
-Code: MIT. Saved evidence files under `evidence/` are copies of public pages and belong to their authors. The test candidates are invented.
+The [MIT license](LICENSE) covers the cookbook software and its associated documentation. This repository also contains saved source material, including third-party writing. We don't grant permission to reuse someone else's work by including it here. See [evidence sources and reuse](sam/README.md#evidence-sources-and-reuse) before reusing the fixtures or their excerpts.

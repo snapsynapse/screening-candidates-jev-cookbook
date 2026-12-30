@@ -56,6 +56,20 @@ python eval_window_boundaries.py --live --out "$(mktemp -d)/boundary.json"
 
 The cache, live usage ledger and successful request-body audit stay beside the frozen inputs. `live-results.json` retains the initial live evaluation. Replaying never changes that result file or makes live calls. A failure is reported against the declared criteria; changing those criteria requires a new evaluation version.
 
+## Writing quality labels
+
+Fresh Claude agents wrote the synthetic profiles and expected answers without seeing the screen. Blindness describes what the writers could see. No human panel rated these passages. Agreement with the writers cannot establish job performance or fairness.
+
+The [set 2 first run](heldout2/score.json) passed [S8](heldout2/acceptance-heldout2.json) with Spearman ρ of 0.83 on nine passages. The range quoted in the README comes from a different calculation on previously seen cases. Apply the [S8 pairing method](heldout2/score_heldout2.py) to each saved Jev 1.14 round-five result. Join technical-writing quality scores to evidence IDs through each candidate's claim IDs, average repeated scores per evidence ID, then correlate those means with `expected_writing_quality` using average ranks for ties.
+
+| Round-five replay | Scored evidence IDs | Spearman ρ | Interpretation |
+| --- | ---: | ---: | --- |
+| [Set 2](heldout2/regression5_results.json) | 5 | 0.71 | S8 untested, below its minimum of six |
+| [Set 3](heldout3/regression5_results.json) | 6 | 0.83 | Descriptive only |
+| [Set 4](heldout4/regression5_results.json) | 17 | 0.79 | Descriptive only |
+
+The scores cover only passages that reached the quality step. The 0.71 to 0.83 range is neither a pooled estimate nor three passing tests. The separate [48-profile review](source-reviewed-results.md) used Codex's documentary judgments after the keys were known. The [review of Sam](sam/README.md) used a fresh Claude agent with access to the existing worksheet and review.
+
 ## Jev 1.16 comparison
 
 `evals/jev-1.16-comparison-v1/criteria.json` was declared on December 19, 2026, after Jev 1.16 was released on December 16 and before any `jev-1.16.0` request was sent from this repository. It asks one question: with the code, thresholds, weights and inputs unchanged, does `jev-1.16.0` route the cases this cookbook has already seen the way `jev-1.14.0` does?
@@ -94,7 +108,7 @@ Five of the six checks passed. One reported a difference.
 | M2 `current-v1` acceptance | Pass. All six checks; option order unchanged for 31 of 31 claims. |
 | M3 window boundaries | Pass. Nine of nine cases. |
 | M4 outcomes unchanged | Pass. Every candidate still routes to review. |
-| M5 requirement statuses unchanged | Difference. 3 of 80 changed in the default set; 0 of 10 in Sam's reviewed replay. |
+| M5 requirement statuses unchanged | **Failed.** 3 of 80 changed in the default set. 0 of 10 changed in Sam's reviewed replay. |
 | M6 Sam's coverage | Pass. 0.78, outcome review. |
 
 The three requirement statuses that changed, all toward more credit:
